@@ -378,12 +378,16 @@ def main() -> None:
         f"Revenue: {format_inr(fdf['Revenue_INR'].sum())} | Open top-left menu (>) for Dropdown Filters"
     )
 
-    page = st.radio(
+    page_options = ["Page 1: Overview (Metrics, Pie & Table)", "Page 2: Bar Chart"]
+    page = st.segmented_control(
         "Select Page",
-        ["Page 1: Overview (Metrics, Pie & Table)", "Page 2: Bar Chart"],
-        horizontal=True,
+        page_options,
+        default=page_options[0],
+        width="stretch",
         label_visibility="collapsed",
     )
+    if page is None:
+        page = page_options[0]
 
     def render_active_page() -> None:
         if page.startswith("Page 1"):
