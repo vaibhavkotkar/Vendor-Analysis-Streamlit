@@ -276,6 +276,62 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
         )
 
 
+def render_bar_chart_page(fdf: pd.DataFrame) -> None:
+    """Render Page 2 with one responsive Bar Chart and simple dropdown controls."""
+    if fdf.empty:
+        st.warning("No orders match the selected dropdown filters.")
+        return
+
+    st.subheader("Bar Chart Analysis")
+    ctrl_col1, ctrl_col2 = st.columns(2)
+    with ctrl_col1:
+        group_by = st.selectbox(
+            "Group Bar Chart By",
+            ["Category", "Product", "Region", "Supplier", "Customer_Segment"],
+            index=0,
+        )
+    with ctrl_col2:
+        metric_label = st.selectbox(
+            "Select Value",
+            ["Revenue (₹)", "Profit (₹)", "Units Sold"],
+            index=0,
+        )
+
+    metric_col_map = {
+        "Revenue (₹)": "Revenue_INR",
+        "Profit (₹)": "Profit_INR",
+        "Units Sold": "Quantity",
+    }
+    value_col = metric_col_map[metric_label]
+
+    bar_df = (
+        fdf.groupby(group_by, as_index=False)[value_col]
+        .sum()
+        .sort_values(value_col, ascending=False)
+    )
+
+    fig_bar = px.bar(
+        bar_df,
+        x=group_by,
+        y=value_col,
+        color=group_by,
+        text_auto=".2s",
+    )
+    fig_bar.update_layout(
+        title=dict(text=f"{metric_label} by {group_by}", x=0.0, font=dict(size=15)),
+        height=430,
+        margin=dict(l=10, r=10, t=46, b=30),
+        showlegend=False,
+        xaxis_title=group_by,
+        yaxis_title=metric_label,
+    )
+    st.plotly_chart(
+        fig_bar,
+        width="stretch",
+        config={"responsive": True, "displayModeBar": False},
+    )
+
+
 # -----------------------------------------------------------------------------
 # 4. MAIN APP & DROPDOWN FILTERS
 # -----------------------------------------------------------------------------
@@ -322,17 +378,30 @@ def main() -> None:
         f"Revenue: {format_inr(fdf['Revenue_INR'].sum())} | Open top-left menu (>) for Dropdown Filters"
     )
 
+    page = st.radio(
+        "Select Page",
+        ["Page 1: Overview (Metrics, Pie & Table)", "Page 2: Bar Chart"],
+        horizontal=True,
+        label_visibility="collapsed",
+    )
+
+    def render_active_page() -> None:
+        if page.startswith("Page 1"):
+            render_dashboard(fdf)
+        else:
+            render_bar_chart_page(fdf)
+
     if show_code:
         left_col, right_col = st.columns([1.4, 1.0], gap="large")
         with left_col:
-            render_dashboard(fdf)
+            render_active_page()
         with right_col:
             st.subheader("Complete Python Code")
             source_code = Path(__file__).read_text(encoding="utf-8")
             with st.container(height=800):
                 st.code(source_code, language="python", line_numbers=True)
     else:
-        render_dashboard(fdf)
+        render_active_page()
 
 
 if __name__ == "__main__":
