@@ -343,7 +343,7 @@ def render_bar_chart_page(fdf: pd.DataFrame) -> None:
 AI_PROVIDERS = {
     "Gemini (Google)": {
         "env_key": "GEMINI_API_KEY",
-        "models": ["gemini-2.5-flash", "gemini-2.5-pro"],
+        "models": ["gemini-3.8-flash", "gemini-2.5-flash"],
     },
     "ChatGPT (OpenAI)": {
         "env_key": "OPENAI_API_KEY",
@@ -577,7 +577,11 @@ def render_code_editor_page() -> None:
         cfg = AI_PROVIDERS[provider]
         env_key_name = cfg["env_key"]
         with ai_c2:
-            model = st.selectbox("Model", cfg["models"])
+            model_choice = st.selectbox("Model", cfg["models"] + ["Custom model..."])
+        if model_choice == "Custom model...":
+            model = st.text_input("Enter Custom Model ID", value=cfg["models"][0]).strip() or cfg["models"][0]
+        else:
+            model = model_choice
 
         saved_key = _get_secret_or_env(env_key_name, "")
         change_flag = f"editing_key_{env_key_name}"
