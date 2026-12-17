@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import re
+import tomllib
 import urllib.error
 import urllib.request
 import pandas as pd
@@ -354,8 +355,39 @@ AI_PROVIDERS = {
 }
 
 
+SECRETS_FILE = Path(__file__).resolve().parent / ".streamlit" / "secrets.toml"
+
+
+def _load_local_secrets() -> dict[str, str]:
+    """Read key/value secrets from local .streamlit/secrets.toml if present."""
+    if not SECRETS_FILE.exists():
+        return {}
+    try:
+        data = tomllib.loads(SECRETS_FILE.read_text(encoding="utf-8"))
+        return {str(k): str(v) for k, v in data.items()}
+    except Exception:
+        return {}
+
+
+def _save_secret_key(key: str, value: str) -> None:
+    """Persist or remove a secret key in local .streamlit/secrets.toml (gitignored)."""
+    secrets_map = _load_local_secrets()
+    clean_val = value.strip()
+    if clean_val:
+        secrets_map[key] = clean_val
+    else:
+        secrets_map.pop(key, None)
+
+    SECRETS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    lines = [f"{k} = {json.dumps(v)}" for k, v in sorted(secrets_map.items())]
+    SECRETS_FILE.write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
+
+
 def _get_secret_or_env(key: str, default: str = "") -> str:
-    """Read a secret from Streamlit Secrets, environment variable, or fallback default."""
+    """Read a secret from local secrets.toml, Streamlit Secrets, env var, or default."""
+    local_secrets = _load_local_secrets()
+    if key in local_secrets and local_secrets[key]:
+        return local_secrets[key]
     try:
         if key in st.secrets:
             return str(st.secrets[key])
@@ -490,20 +522,49 @@ def render_code_editor_page() -> None:
 
     # --- AI Code Assistant (Gemini / ChatGPT / Claude) ---
     with st.expander("AI Code Assistant (Gemini / ChatGPT / Claude)", expanded=True):
-        ai_c1, ai_c2, ai_c3 = st.columns([1.1, 1.1, 1.4])
+        ai_c1, ai_c2 = st.columns(2)
         with ai_c1:
             provider = st.selectbox("AI Provider", list(AI_PROVIDERS.keys()))
         cfg = AI_PROVIDERS[provider]
+        env_key_name = cfg["env_key"]
         with ai_c2:
             model = st.selectbox("Model", cfg["models"])
-        with ai_c3:
-            default_key = _get_secret_or_env(cfg["env_key"], "")
-            api_key = st.text_input(
-                f"{provider.split(' ')[0]} API Key",
-                value=default_key,
-                type="password",
-                placeholder=f"Paste {cfg['env_key']} or set in Streamlit Secrets",
-            )
+
+        saved_key = _get_secret_or_env(env_key_name, "")
+        change_flag = f"editing_key_{env_key_name}"
+
+        if saved_key and not st.session_state.get(change_flag, False):
+            api_key = saved_key
+            k_col1, k_col2, k_col3 = st.columns([2.2, 0.9, 0.9])
+            with k_col1:
+                st.success(f"{provider.split(' ')[0]} API key is saved permanently.")
+            with k_col2:
+                if st.button("Change Key", key=f"chg_{env_key_name}", width="stretch"):
+                    st.session_state[change_flag] = True
+                    st.rerun()
+            with k_col3:
+                if st.button("Remove Key", key=f"rem_{env_key_name}", width="stretch"):
+                    _save_secret_key(env_key_name, "")
+                    st.session_state[change_flag] = False
+                    st.rerun()
+        else:
+            in_col, save_col = st.columns([2.6, 1.0])
+            with in_col:
+                api_key = st.text_input(
+                    f"Enter {provider.split(' ')[0]} API Key (saved permanently after 1st use)",
+                    type="password",
+                    placeholder=f"Paste {env_key_name} once — saved permanently",
+                )
+            with save_col:
+                st.write("")
+                if st.button("Save Key Permanently", key=f"save_{env_key_name}", width="stretch"):
+                    if api_key.strip():
+                        _save_secret_key(env_key_name, api_key.strip())
+                        st.session_state[change_flag] = False
+                        st.success("Saved permanently!")
+                        st.rerun()
+                    else:
+                        st.warning("Paste an API key first.")
 
         ai_prompt = st.text_area(
             "Describe what you want to change on the dashboard",
@@ -515,17 +576,21 @@ def render_code_editor_page() -> None:
             auto_apply = st.checkbox("Auto-save & apply immediately after AI generates valid code", value=False)
         with gen_c2:
             if st.button("Generate Code with AI", type="primary", width="stretch"):
-                if not api_key.strip():
-                    st.error(f"Please enter your {provider} API key (or set {cfg['env_key']} in Secrets).")
+                active_key = api_key.strip() if api_key else ""
+                if not active_key:
+                    st.error(f"Please enter your {provider} API key once.")
                 elif not ai_prompt.strip():
                     st.warning("Please enter what change you want the AI to make.")
                 else:
+                    if not saved_key or st.session_state.get(change_flag, False):
+                        _save_secret_key(env_key_name, active_key)
+                        st.session_state[change_flag] = False
                     with st.spinner(f"Asking {provider} ({model}) to update code..."):
                         try:
                             new_code = _call_ai_code_assistant(
                                 provider=provider,
                                 model=model,
-                                api_key=api_key.strip(),
+                                api_key=active_key,
                                 current_code=st.session_state["editor_code"],
                                 instruction=ai_prompt.strip(),
                             )
