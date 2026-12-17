@@ -378,7 +378,7 @@ def main() -> None:
         f"Revenue: {format_inr(fdf['Revenue_INR'].sum())} | Open top-left menu (>) for Dropdown Filters"
     )
 
-    page_options = ["Page 1: Overview (Metrics, Pie & Table)", "Page 2: Bar Chart"]
+    page_options = ["Overview (Metrics, Pie & Table)", "Bar Chart"]
     page = st.segmented_control(
         "Select Page",
         page_options,
@@ -390,7 +390,7 @@ def main() -> None:
         page = page_options[0]
 
     def render_active_page() -> None:
-        if page.startswith("Page 1"):
+        if page == page_options[0]:
             render_dashboard(fdf)
         else:
             render_bar_chart_page(fdf)
