@@ -343,7 +343,7 @@ def render_bar_chart_page(fdf: pd.DataFrame) -> None:
 AI_PROVIDERS = {
     "Gemini (Google)": {
         "env_key": "GEMINI_API_KEY",
-        "models": ["gemini-3.8-flash", "gemini-2.5-flash"],
+        "models": ["gemini-3.8-flash", "gemini-3.1-pro-preview", "gemini-2.5-flash"],
     },
     "ChatGPT (OpenAI)": {
         "env_key": "OPENAI_API_KEY",
@@ -571,17 +571,59 @@ def render_code_editor_page() -> None:
 
     # --- AI Code Assistant (Gemini / ChatGPT / Claude) ---
     with st.expander("AI Code Assistant (Gemini / ChatGPT / Claude)", expanded=True):
+        provider_list = list(AI_PROVIDERS.keys())
+        saved_provider = _get_secret_or_env("SELECTED_AI_PROVIDER", provider_list[0])
+        if saved_provider not in provider_list:
+            saved_provider = provider_list[0]
+
         ai_c1, ai_c2 = st.columns(2)
         with ai_c1:
-            provider = st.selectbox("AI Provider", list(AI_PROVIDERS.keys()))
+            provider = st.selectbox(
+                "AI Provider",
+                provider_list,
+                index=provider_list.index(saved_provider),
+                key="ai_provider_select",
+            )
         cfg = AI_PROVIDERS[provider]
         env_key_name = cfg["env_key"]
+        model_options = cfg["models"] + ["Custom model..."]
+
+        saved_model = _get_secret_or_env("SELECTED_AI_MODEL", cfg["models"][0])
+        if provider == saved_provider:
+            if saved_model in cfg["models"]:
+                default_model_idx = model_options.index(saved_model)
+                default_custom = cfg["models"][0]
+            else:
+                default_model_idx = model_options.index("Custom model...")
+                default_custom = saved_model
+        else:
+            default_model_idx = 0
+            default_custom = cfg["models"][0]
+
         with ai_c2:
-            model_choice = st.selectbox("Model", cfg["models"] + ["Custom model..."])
+            model_choice = st.selectbox(
+                "Model",
+                model_options,
+                index=default_model_idx,
+                key=f"ai_model_select_{provider}",
+            )
         if model_choice == "Custom model...":
-            model = st.text_input("Enter Custom Model ID", value=cfg["models"][0]).strip() or cfg["models"][0]
+            model = (
+                st.text_input(
+                    "Enter Custom Model ID",
+                    value=default_custom,
+                    key=f"ai_custom_model_{provider}",
+                ).strip()
+                or cfg["models"][0]
+            )
         else:
             model = model_choice
+
+        if provider != saved_provider or model != saved_model:
+            _save_secret_key("SELECTED_AI_PROVIDER", provider)
+            _save_secret_key("SELECTED_AI_MODEL", model)
+
+        st.caption(f"Locked selection: **{provider}** — `{model}` (stays selected until you change it)")
 
         saved_key = _get_secret_or_env(env_key_name, "")
         change_flag = f"editing_key_{env_key_name}"
