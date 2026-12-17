@@ -332,6 +332,60 @@ def render_bar_chart_page(fdf: pd.DataFrame) -> None:
     )
 
 
+def render_code_editor_page() -> None:
+    """Render an in-dashboard Python code editor that saves and applies live changes."""
+    app_path = Path(__file__).resolve()
+    disk_code = app_path.read_text(encoding="utf-8")
+
+    st.subheader("Live Python Code Editor")
+    st.info(
+        "Edit the Python code below and click **Save & Apply Changes**. "
+        "Syntax is checked automatically before saving so the dashboard won't break on typos."
+    )
+
+    if "editor_code" not in st.session_state:
+        st.session_state["editor_code"] = disk_code
+
+    edited_code = st.text_area(
+        "Edit retail_dashboard.py",
+        key="editor_code",
+        height=520,
+        label_visibility="collapsed",
+    )
+
+    b1, b2, b3, b4 = st.columns(4)
+    with b1:
+        if st.button("Save & Apply Changes", type="primary", width="stretch"):
+            try:
+                compile(edited_code, str(app_path), "exec")
+            except SyntaxError as err:
+                st.error(f"Syntax error on line {err.lineno}: {err.msg}")
+            else:
+                st.session_state["previous_saved_code"] = disk_code
+                app_path.write_text(edited_code, encoding="utf-8")
+                st.success("Saved! Updating dashboard...")
+                st.rerun()
+    with b2:
+        if st.button("Reload from Disk", width="stretch"):
+            st.session_state["editor_code"] = disk_code
+            st.rerun()
+    with b3:
+        prev_code = st.session_state.get("previous_saved_code")
+        if st.button("Undo Last Save", disabled=prev_code is None, width="stretch"):
+            app_path.write_text(prev_code, encoding="utf-8")
+            st.session_state["editor_code"] = prev_code
+            st.session_state["previous_saved_code"] = None
+            st.rerun()
+    with b4:
+        st.download_button(
+            "Download .py",
+            data=edited_code.encode("utf-8"),
+            file_name="retail_dashboard.py",
+            mime="text/x-python",
+            width="stretch",
+        )
+
+
 # -----------------------------------------------------------------------------
 # 4. MAIN APP & DROPDOWN FILTERS
 # -----------------------------------------------------------------------------
@@ -378,7 +432,7 @@ def main() -> None:
         f"Revenue: {format_inr(fdf['Revenue_INR'].sum())} | Open top-left menu (>) for Dropdown Filters"
     )
 
-    page_options = ["Overview (Metrics, Pie & Table)", "Bar Chart"]
+    page_options = ["Overview (Metrics, Pie & Table)", "Bar Chart", "Live Code Editor"]
     page = st.segmented_control(
         "Select Page",
         page_options,
@@ -392,8 +446,10 @@ def main() -> None:
     def render_active_page() -> None:
         if page == page_options[0]:
             render_dashboard(fdf)
-        else:
+        elif page == page_options[1]:
             render_bar_chart_page(fdf)
+        else:
+            render_code_editor_page()
 
     if show_code:
         left_col, right_col = st.columns([1.4, 1.0], gap="large")
