@@ -16,3 +16,8 @@ Thumbs.db
 *.log
 *.tmp
 ~$*
+
+# Secrets (never commit API keys)
+.streamlit/secrets.toml
+.env
+.env.*
