@@ -1,0 +1,61 @@
+Project_ID,Project_Name,Project_Type,Site_City,Site_State,Region,Project_Manager,Contract_Budget_INR,Start_Date,Planned_End_Date,Project_Status
+PRJ-001,Kolkata Highway Phase-3 (PRJ-001),Highway & Flyover,Kolkata,West Bengal,East,Deepak Chavan,1008200000.0,2023-09-08,2025-08-24,Completed
+PRJ-002,Mumbai Commercial Phase-2 (PRJ-002),Commercial IT Park,Mumbai,Maharashtra,West,Sneha Joshi,3065300000.0,2024-03-01,2027-01-03,In Progress
+PRJ-003,Jaipur Commercial Phase-3 (PRJ-003),Commercial IT Park,Jaipur,Rajasthan,North,Sandeep Mehta,1133800000.0,2024-10-23,2027-06-20,Delayed
+PRJ-004,Thane Commercial Phase-2 (PRJ-004),Commercial IT Park,Thane,Maharashtra,West,Rohan Gokhale,728000000.0,2023-12-07,2025-12-11,Completed
+PRJ-005,Mumbai Residential Phase-1 (PRJ-005),Residential High-Rise,Mumbai,Maharashtra,West,Amitabh Nair,746300000.0,2025-05-08,2026-09-02,Delayed
+PRJ-006,Chennai Industrial Phase-1 (PRJ-006),Industrial Warehouse,Chennai,Tamil Nadu,South,Prashant Patil,1627200000.0,2025-05-28,2027-04-13,In Progress
+PRJ-007,Delhi NCR Commercial Phase-3 (PRJ-007),Commercial IT Park,Delhi NCR,Delhi,North,Kavita Rao,2724800000.0,2024-03-31,2026-08-06,Completed
+PRJ-008,Nashik Industrial Phase-1 (PRJ-008),Industrial Warehouse,Nashik,Maharashtra,West,Prashant Patil,2469200000.0,2025-01-17,2026-08-03,Completed
+PRJ-009,Mumbai Residential Phase-3 (PRJ-009),Residential High-Rise,Mumbai,Maharashtra,West,Anjali Verma,1499300000.0,2025-01-25,2027-02-21,In Progress
+PRJ-010,Pune Integrated Phase-1 (PRJ-010),Integrated Township,Pune,Maharashtra,West,Vikram Kulkarni,810400000.0,2024-11-27,2027-03-22,In Progress
+PRJ-011,Surat Industrial Phase-2 (PRJ-011),Industrial Warehouse,Surat,Gujarat,West,Manish Tiwari,319100000.0,2023-10-28,2024-12-28,Completed
+PRJ-012,Pune Integrated Phase-2 (PRJ-012),Integrated Township,Pune,Maharashtra,West,Anjali Verma,1577100000.0,2023-07-10,2025-08-28,Completed
+PRJ-013,Delhi NCR Residential Phase-2 (PRJ-013),Residential High-Rise,Delhi NCR,Delhi,North,Deepak Chavan,2640600000.0,2024-03-04,2026-08-24,Completed
+PRJ-014,Pune Industrial Phase-1 (PRJ-014),Industrial Warehouse,Pune,Maharashtra,West,Anjali Verma,2383600000.0,2023-09-13,2025-02-15,Completed
+PRJ-015,Noida Hospital Phase-1 (PRJ-015),Hospital & Healthcare,Noida,Uttar Pradesh,North,Prashant Patil,1414000000.0,2024-01-20,2026-02-23,Completed
+PRJ-016,Indore Commercial Phase-2 (PRJ-016),Commercial IT Park,Indore,Madhya Pradesh,Central,Prashant Patil,1976000000.0,2024-10-23,2027-03-24,Delayed
+PRJ-017,Delhi NCR Residential Phase-2 (PRJ-017),Residential High-Rise,Delhi NCR,Delhi,North,Rohan Gokhale,1497500000.0,2024-09-14,2025-10-16,Completed
+PRJ-018,Kolkata Residential Phase-3 (PRJ-018),Residential High-Rise,Kolkata,West Bengal,East,Kavita Rao,1928600000.0,2023-11-15,2026-02-27,Completed
+PRJ-019,Kolkata Residential Phase-2 (PRJ-019),Residential High-Rise,Kolkata,West Bengal,East,Vikram Kulkarni,1742900000.0,2023-06-15,2024-12-20,Completed
+PRJ-020,Mumbai Commercial Phase-1 (PRJ-020),Commercial IT Park,Mumbai,Maharashtra,West,Kavita Rao,2236500000.0,2023-11-28,2025-09-13,Completed
+PRJ-021,Ahmedabad Commercial Phase-1 (PRJ-021),Commercial IT Park,Ahmedabad,Gujarat,West,Deepak Chavan,1713300000.0,2024-05-29,2026-09-14,In Progress
+PRJ-022,Noida Residential Phase-2 (PRJ-022),Residential High-Rise,Noida,Uttar Pradesh,North,Vikram Kulkarni,3020600000.0,2025-02-13,2026-02-16,Completed
+PRJ-023,Ahmedabad Industrial Phase-2 (PRJ-023),Industrial Warehouse,Ahmedabad,Gujarat,West,Vikram Kulkarni,1472600000.0,2024-03-19,2025-03-31,Completed
+PRJ-024,Noida Residential Phase-3 (PRJ-024),Residential High-Rise,Noida,Uttar Pradesh,North,Rohan Gokhale,228100000.0,2024-01-15,2025-12-06,Completed
+PRJ-025,Noida Commercial Phase-2 (PRJ-025),Commercial IT Park,Noida,Uttar Pradesh,North,Kavita Rao,893800000.0,2024-08-15,2027-07-09,In Progress
+PRJ-026,Kolkata Highway Phase-2 (PRJ-026),Highway & Flyover,Kolkata,West Bengal,East,Prashant Patil,1691800000.0,2023-07-28,2024-07-31,Completed
+PRJ-027,Thane Residential Phase-1 (PRJ-027),Residential High-Rise,Thane,Maharashtra,West,Anjali Verma,1812500000.0,2023-11-28,2026-06-25,Completed
+PRJ-028,Ahmedabad Residential Phase-1 (PRJ-028),Residential High-Rise,Ahmedabad,Gujarat,West,Manish Tiwari,1848200000.0,2023-06-30,2024-08-22,Completed
+PRJ-029,Mumbai Residential Phase-3 (PRJ-029),Residential High-Rise,Mumbai,Maharashtra,West,Amitabh Nair,2337900000.0,2024-07-25,2026-07-16,Completed
+PRJ-030,Thane Residential Phase-2 (PRJ-030),Residential High-Rise,Thane,Maharashtra,West,Sneha Joshi,1009400000.0,2024-05-20,2026-03-30,Completed
+PRJ-031,Thane Commercial Phase-2 (PRJ-031),Commercial IT Park,Thane,Maharashtra,West,Manish Tiwari,2188000000.0,2024-09-09,2026-08-16,Completed
+PRJ-032,Surat Residential Phase-2 (PRJ-032),Residential High-Rise,Surat,Gujarat,West,Amitabh Nair,2306200000.0,2024-10-06,2025-12-04,Completed
+PRJ-033,Surat Residential Phase-1 (PRJ-033),Residential High-Rise,Surat,Gujarat,West,Neha Sharma,1422100000.0,2024-04-12,2026-10-14,In Progress
+PRJ-034,Jaipur Integrated Phase-2 (PRJ-034),Integrated Township,Jaipur,Rajasthan,North,Neha Sharma,1394600000.0,2025-04-26,2026-11-13,In Progress
+PRJ-035,Noida Integrated Phase-2 (PRJ-035),Integrated Township,Noida,Uttar Pradesh,North,Sandeep Mehta,720400000.0,2025-06-04,2027-12-18,In Progress
+PRJ-036,Delhi NCR Residential Phase-1 (PRJ-036),Residential High-Rise,Delhi NCR,Delhi,North,Amitabh Nair,1430200000.0,2023-08-28,2025-12-18,Completed
+PRJ-037,Mumbai Commercial Phase-2 (PRJ-037),Commercial IT Park,Mumbai,Maharashtra,West,Rohan Gokhale,2556200000.0,2025-06-06,2027-07-13,In Progress
+PRJ-038,Bengaluru Commercial Phase-2 (PRJ-038),Commercial IT Park,Bengaluru,Karnataka,South,Rohan Gokhale,2925100000.0,2023-11-05,2025-06-17,Completed
+PRJ-039,Delhi NCR Hospital Phase-1 (PRJ-039),Hospital & Healthcare,Delhi NCR,Delhi,North,Sneha Joshi,1972700000.0,2023-12-16,2026-04-05,Completed
+PRJ-040,Nagpur Hospital Phase-2 (PRJ-040),Hospital & Healthcare,Nagpur,Maharashtra,West,Neha Sharma,1084100000.0,2024-07-28,2027-07-26,Delayed
+PRJ-041,Surat Residential Phase-3 (PRJ-041),Residential High-Rise,Surat,Gujarat,West,Rajesh Deshmukh,2240500000.0,2023-06-24,2026-04-27,Completed
+PRJ-042,Delhi NCR Residential Phase-1 (PRJ-042),Residential High-Rise,Delhi NCR,Delhi,North,Sneha Joshi,2415200000.0,2024-03-18,2027-01-15,In Progress
+PRJ-043,Noida Commercial Phase-3 (PRJ-043),Commercial IT Park,Noida,Uttar Pradesh,North,Manish Tiwari,1183300000.0,2023-11-03,2025-04-11,Completed
+PRJ-044,Jaipur Hospital Phase-2 (PRJ-044),Hospital & Healthcare,Jaipur,Rajasthan,North,Sandeep Mehta,2676200000.0,2024-06-21,2026-08-22,Completed
+PRJ-045,Surat Integrated Phase-3 (PRJ-045),Integrated Township,Surat,Gujarat,West,Anjali Verma,402600000.0,2025-03-13,2026-12-28,Delayed
+PRJ-046,Ahmedabad Residential Phase-1 (PRJ-046),Residential High-Rise,Ahmedabad,Gujarat,West,Kavita Rao,212500000.0,2025-06-09,2028-05-14,In Progress
+PRJ-047,Ahmedabad Industrial Phase-3 (PRJ-047),Industrial Warehouse,Ahmedabad,Gujarat,West,Rohan Gokhale,551400000.0,2023-11-17,2026-10-10,In Progress
+PRJ-048,Delhi NCR Residential Phase-2 (PRJ-048),Residential High-Rise,Delhi NCR,Delhi,North,Deepak Chavan,651100000.0,2024-08-09,2027-05-04,In Progress
+PRJ-049,Surat Highway Phase-3 (PRJ-049),Highway & Flyover,Surat,Gujarat,West,Rohan Gokhale,2834400000.0,2024-06-14,2025-10-10,Completed
+PRJ-050,Surat Integrated Phase-3 (PRJ-050),Integrated Township,Surat,Gujarat,West,Neha Sharma,1463400000.0,2024-04-28,2025-12-16,Completed
+PRJ-051,Nashik Commercial Phase-1 (PRJ-051),Commercial IT Park,Nashik,Maharashtra,West,Anjali Verma,1010300000.0,2024-10-19,2027-03-22,Delayed
+PRJ-052,Bengaluru Residential Phase-1 (PRJ-052),Residential High-Rise,Bengaluru,Karnataka,South,Amitabh Nair,1475800000.0,2025-07-31,2028-01-29,In Progress
+PRJ-053,Nagpur Industrial Phase-1 (PRJ-053),Industrial Warehouse,Nagpur,Maharashtra,West,Kavita Rao,1372400000.0,2024-04-20,2025-12-31,Completed
+PRJ-054,Bengaluru Commercial Phase-2 (PRJ-054),Commercial IT Park,Bengaluru,Karnataka,South,Sneha Joshi,1090400000.0,2023-07-23,2024-10-29,Completed
+PRJ-055,Indore Hospital Phase-3 (PRJ-055),Hospital & Healthcare,Indore,Madhya Pradesh,Central,Kavita Rao,596500000.0,2025-06-02,2026-09-09,In Progress
+PRJ-056,Noida Commercial Phase-2 (PRJ-056),Commercial IT Park,Noida,Uttar Pradesh,North,Kavita Rao,2160900000.0,2025-06-15,2027-10-27,In Progress
+PRJ-057,Bengaluru Hospital Phase-1 (PRJ-057),Hospital & Healthcare,Bengaluru,Karnataka,South,Vikram Kulkarni,592500000.0,2024-02-13,2026-01-09,Completed
+PRJ-058,Kolkata Residential Phase-1 (PRJ-058),Residential High-Rise,Kolkata,West Bengal,East,Rohan Gokhale,2521800000.0,2024-07-06,2026-06-29,Completed
+PRJ-059,Kolkata Residential Phase-2 (PRJ-059),Residential High-Rise,Kolkata,West Bengal,East,Manish Tiwari,789100000.0,2025-04-21,2027-12-07,In Progress
+PRJ-060,Surat Commercial Phase-3 (PRJ-060),Commercial IT Park,Surat,Gujarat,West,Sandeep Mehta,2388700000.0,2024-07-08,2025-07-20,Completed

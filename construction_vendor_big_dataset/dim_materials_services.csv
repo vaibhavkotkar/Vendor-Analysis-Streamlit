@@ -1,0 +1,145 @@
+Item_ID,Item_Name,Category,Unit_Of_Measure,Benchmark_Unit_Price_INR,GST_Rate_Pct,Standard_Lead_Time_Days
+ITM-0001,TMT Bar Fe500D 8mm,Steel & TMT Bars,MT,58500.0,18,5
+ITM-0002,TMT Bar Fe500D 12mm,Steel & TMT Bars,MT,57800.0,18,5
+ITM-0003,TMT Bar Fe500D 16mm,Steel & TMT Bars,MT,57500.0,18,5
+ITM-0004,TMT Bar Fe550D 20mm,Steel & TMT Bars,MT,59200.0,18,6
+ITM-0005,Structural Steel I-Beam ISMB 250,Steel & TMT Bars,MT,64000.0,18,7
+ITM-0006,MS Binding Wire 18 Gauge,Steel & TMT Bars,Kg,78.0,18,3
+ITM-0007,MS Plates 12mm Grade E250,Steel & TMT Bars,MT,63500.0,18,7
+ITM-0008,Galvanized Steel Angles,Steel & TMT Bars,MT,68000.0,18,8
+ITM-0009,Pre-stressed High Tensile Wire,Steel & TMT Bars,MT,72000.0,18,10
+ITM-0010,Steel Mesh Welded Fabric,Steel & TMT Bars,SqM,420.0,18,6
+ITM-0011,MS Chequered Plates 6mm,Steel & TMT Bars,MT,65000.0,18,7
+ITM-0012,TMT Bar Fe550D 25mm,Steel & TMT Bars,MT,59800.0,18,6
+ITM-0013,OPC 53 Grade Cement (50kg Bag),Cement & Ready-Mix Concrete,Bag,395.0,28,3
+ITM-0014,PPC Cement (50kg Bag),Cement & Ready-Mix Concrete,Bag,375.0,28,3
+ITM-0015,RMC Concrete M20 Grade,Cement & Ready-Mix Concrete,CuM,4800.0,18,2
+ITM-0016,RMC Concrete M25 Grade,Cement & Ready-Mix Concrete,CuM,5150.0,18,2
+ITM-0017,RMC Concrete M30 Grade,Cement & Ready-Mix Concrete,CuM,5500.0,18,2
+ITM-0018,RMC Concrete M40 Grade,Cement & Ready-Mix Concrete,CuM,6200.0,18,2
+ITM-0019,White Cement (25kg Bag),Cement & Ready-Mix Concrete,Bag,620.0,28,4
+ITM-0020,Concrete Admixture Superplasticizer,Cement & Ready-Mix Concrete,Litre,145.0,18,4
+ITM-0021,Non-Shrink Grout Compound,Cement & Ready-Mix Concrete,Bag,680.0,18,5
+ITM-0022,Rapid Hardening Cement,Cement & Ready-Mix Concrete,Bag,480.0,28,4
+ITM-0023,RMC Concrete M35 Self-Compacting,Cement & Ready-Mix Concrete,CuM,6050.0,18,3
+ITM-0024,Dry Ready-Mix Plaster (40kg Bag),Cement & Ready-Mix Concrete,Bag,310.0,18,3
+ITM-0025,Crushed Stone Aggregate 20mm,"Aggregates, Sand & Bricks",Brass,4600.0,5,2
+ITM-0026,Crushed Stone Aggregate 10mm,"Aggregates, Sand & Bricks",Brass,4800.0,5,2
+ITM-0027,M-Sand (Manufactured Sand),"Aggregates, Sand & Bricks",Brass,4200.0,5,2
+ITM-0028,Plastering River/Washed Sand,"Aggregates, Sand & Bricks",Brass,5800.0,5,3
+ITM-0029,AAC Blocks 600x200x150mm,"Aggregates, Sand & Bricks",CuM,3900.0,12,4
+ITM-0030,AAC Blocks 600x200x200mm,"Aggregates, Sand & Bricks",CuM,3950.0,12,4
+ITM-0031,Fly Ash Bricks Standard,"Aggregates, Sand & Bricks",Nos,8.5,12,3
+ITM-0032,Red Clay Burnt Bricks Class-A,"Aggregates, Sand & Bricks",Nos,10.5,12,4
+ITM-0033,Granular Sub-Base (GSB) Material,"Aggregates, Sand & Bricks",MT,920.0,5,3
+ITM-0034,Wet Mix Macadam (WMM),"Aggregates, Sand & Bricks",MT,1050.0,5,3
+ITM-0035,Solid Concrete Blocks 200mm,"Aggregates, Sand & Bricks",Nos,46.0,12,4
+ITM-0036,Murrum Earth Filling Material,"Aggregates, Sand & Bricks",Brass,2400.0,5,2
+ITM-0037,FR-LSH Copper Wire 2.5 sqmm (90m Coil),Electrical & MEP,Coil,2450.0,18,5
+ITM-0038,FR-LSH Copper Wire 4.0 sqmm (90m Coil),Electrical & MEP,Coil,3750.0,18,5
+ITM-0039,XLPE Armoured Power Cable 4C x 50sqmm,Electrical & MEP,Meter,1680.0,18,10
+ITM-0040,Main LT Distribution Panel 400A,Electrical & MEP,Nos,145000.0,18,21
+ITM-0041,Modular Switch & Socket Set 16A,Electrical & MEP,Nos,290.0,18,5
+ITM-0042,LED High-Bay Industrial Light 150W,Electrical & MEP,Nos,4200.0,18,7
+ITM-0043,GI Perforated Cable Tray 300mm,Electrical & MEP,Meter,640.0,18,8
+ITM-0044,PVC Rigid Conduit Pipe 25mm,Electrical & MEP,Meter,42.0,18,4
+ITM-0045,MCB Distribution Board 12-Way TPN,Electrical & MEP,Nos,6800.0,18,6
+ITM-0046,Copper Earthing Plate & Pit Kit,Electrical & MEP,Set,9500.0,18,7
+ITM-0047,DG Set 250 kVA Acoustic Enclosure,Electrical & MEP,Nos,1850000.0,18,30
+ITM-0048,Busbar Trunking System 800A,Electrical & MEP,Meter,8900.0,18,18
+ITM-0049,CPVC Pipe SDR-11 25mm (3m Length),Plumbing & Sanitary,Length,360.0,18,4
+ITM-0050,CPVC Pipe SDR-11 40mm (3m Length),Plumbing & Sanitary,Length,780.0,18,4
+ITM-0051,UPVC SWR Drainage Pipe 110mm,Plumbing & Sanitary,Length,890.0,18,4
+ITM-0052,HDPE Water Supply Pipe 63mm PN10,Plumbing & Sanitary,Meter,215.0,18,6
+ITM-0053,Wall-Hung Western Water Closet,Plumbing & Sanitary,Nos,8400.0,18,7
+ITM-0054,Concealed Flush Cistern & Plate,Plumbing & Sanitary,Set,5600.0,18,7
+ITM-0055,CP Brass Pillar Cock & Mixer,Plumbing & Sanitary,Nos,3200.0,18,6
+ITM-0056,Submersible Dewatering Pump 5HP,Plumbing & Sanitary,Nos,42000.0,18,10
+ITM-0057,Overhead HDPE Water Tank 5000L,Plumbing & Sanitary,Nos,29500.0,18,6
+ITM-0058,Butterfly Valve CI PN16 100mm,Plumbing & Sanitary,Nos,4400.0,18,8
+ITM-0059,SS Floor Drain Trap 150x150mm,Plumbing & Sanitary,Nos,480.0,18,4
+ITM-0060,Hydro-Pneumatic Pressure Booster System,Plumbing & Sanitary,Set,240000.0,18,18
+ITM-0061,VRV/VRF Outdoor Condensing Unit 16HP,HVAC & Fire Fighting,Nos,465000.0,28,21
+ITM-0062,Cassette Indoor AC Unit 3.0 TR,HVAC & Fire Fighting,Nos,58000.0,28,14
+ITM-0063,GI Ducting Sheet 22 Gauge Fabricated,HVAC & Fire Fighting,SqM,1180.0,18,8
+ITM-0064,Nitrile Rubber Thermal Insulation 19mm,HVAC & Fire Fighting,SqM,540.0,18,6
+ITM-0065,MS Seamless Fire Hydrant Pipe 100mm,HVAC & Fire Fighting,Meter,1420.0,18,9
+ITM-0066,Fire Sprinkler Head Pendent 68C,HVAC & Fire Fighting,Nos,320.0,18,5
+ITM-0067,Fire Hose Reel Drum & Landing Valve,HVAC & Fire Fighting,Set,16500.0,18,7
+ITM-0068,Addressable Fire Alarm Control Panel,HVAC & Fire Fighting,Nos,85000.0,18,15
+ITM-0069,Smoke & Heat Optical Detector,HVAC & Fire Fighting,Nos,1450.0,18,6
+ITM-0070,Axial Flow Basement Exhaust Fan,HVAC & Fire Fighting,Nos,68000.0,18,14
+ITM-0071,Chilled Water AHU 15000 CFM,HVAC & Fire Fighting,Nos,390000.0,28,25
+ITM-0072,CO2 Fire Extinguisher 4.5kg ISI,HVAC & Fire Fighting,Nos,6400.0,18,4
+ITM-0073,Tower Crane 5-Ton Monthly Rental,Equipment & Scaffolding Rental,Month,285000.0,18,7
+ITM-0074,Excavator 20-Ton JCB/Hitachi Rental,Equipment & Scaffolding Rental,Day,14500.0,18,2
+ITM-0075,Concrete Boom Placer Pump Rental,Equipment & Scaffolding Rental,Day,24000.0,18,2
+ITM-0076,MS Cuplock Scaffolding System Rental,Equipment & Scaffolding Rental,MT-Month,4800.0,18,4
+ITM-0077,Transit Mixer 6 CuM Monthly Hire,Equipment & Scaffolding Rental,Month,165000.0,18,3
+ITM-0078,Passenger & Material Hoist Rental,Equipment & Scaffolding Rental,Month,95000.0,18,6
+ITM-0079,Vibratory Soil Compactor Roller,Equipment & Scaffolding Rental,Day,8500.0,18,2
+ITM-0080,Mobile Hydraulic Crane 15T Hydra,Equipment & Scaffolding Rental,Shift,7200.0,18,1
+ITM-0081,DG Set 125 kVA Site Power Rental,Equipment & Scaffolding Rental,Month,78000.0,18,3
+ITM-0082,Bar Bending & Cutting Machine Hire,Equipment & Scaffolding Rental,Month,22000.0,18,3
+ITM-0083,Aluminium Formwork Shuttering Hire,Equipment & Scaffolding Rental,SqM-Month,390.0,18,7
+ITM-0084,Concrete Vibrator Needle & Unit Hire,Equipment & Scaffolding Rental,Month,9500.0,18,2
+ITM-0085,Bulk Excavation in Hard Rock/Soil,Civil & Earthwork Subcontractor,CuM,340.0,18,5
+ITM-0086,RCC Structural Concreting Labour,Civil & Earthwork Subcontractor,CuM,1850.0,18,5
+ITM-0087,Steel Reinforcement Cutting & Tying,Civil & Earthwork Subcontractor,MT,7200.0,18,5
+ITM-0088,Shuttering & Centering Work,Civil & Earthwork Subcontractor,SqM,460.0,18,5
+ITM-0089,AAC Block Masonry Work 150mm,Civil & Earthwork Subcontractor,SqM,490.0,18,4
+ITM-0090,Internal Gypsum/Cement Plastering,Civil & Earthwork Subcontractor,SqM,295.0,18,4
+ITM-0091,External Double-Coat Sand-Face Plaster,Civil & Earthwork Subcontractor,SqM,420.0,18,5
+ITM-0092,Piling Foundation Work 600mm Dia,Civil & Earthwork Subcontractor,Rmt,4800.0,18,10
+ITM-0093,Anti-Termite Soil Treatment Service,Civil & Earthwork Subcontractor,SqM,95.0,18,3
+ITM-0094,Trimix Industrial Concrete Flooring,Civil & Earthwork Subcontractor,SqM,680.0,18,5
+ITM-0095,Compound Wall Construction Turnkey,Civil & Earthwork Subcontractor,Rmt,6400.0,18,7
+ITM-0096,Road Bituminous Macadam Laying,Civil & Earthwork Subcontractor,SqM,1250.0,18,7
+ITM-0097,Exterior Weatherproof Emulsion (20L),"Paint, Waterproofing & Finishing",Bucket,5400.0,18,4
+ITM-0098,Interior Luxury Acrylic Emulsion (20L),"Paint, Waterproofing & Finishing",Bucket,4900.0,18,4
+ITM-0099,Wall Putty Acrylic Base (40kg Bag),"Paint, Waterproofing & Finishing",Bag,860.0,18,3
+ITM-0100,Exterior Alkali-Resistant Primer (20L),"Paint, Waterproofing & Finishing",Bucket,2950.0,18,4
+ITM-0101,APP Waterproofing Membrane 4mm Roll,"Paint, Waterproofing & Finishing",SqM,340.0,18,5
+ITM-0102,Crystalline Waterproofing Coating,"Paint, Waterproofing & Finishing",Kg,260.0,18,5
+ITM-0103,PU Elastomeric Terrace Waterproofing,"Paint, Waterproofing & Finishing",Litre,490.0,18,5
+ITM-0104,Epoxy Industrial Floor Coating,"Paint, Waterproofing & Finishing",SqM,720.0,18,6
+ITM-0105,Texture Exterior Wall Finish Coat,"Paint, Waterproofing & Finishing",SqM,380.0,18,5
+ITM-0106,Bitumen Primer & Sealant,"Paint, Waterproofing & Finishing",Litre,185.0,18,4
+ITM-0107,Anti-Corrosive Red Oxide Metal Primer,"Paint, Waterproofing & Finishing",Litre,240.0,18,4
+ITM-0108,Silicone Weather Sealant Cartridge,"Paint, Waterproofing & Finishing",Nos,340.0,18,4
+ITM-0109,DGU Toughened Structural Glazing 24mm,"Glass, Aluminum & Facade",SqM,6800.0,18,14
+ITM-0110,Powder-Coated Aluminum Sliding Window,"Glass, Aluminum & Facade",SqM,4900.0,18,12
+ITM-0111,ACP Exterior Cladding 4mm PVDF,"Glass, Aluminum & Facade",SqM,2650.0,18,10
+ITM-0112,Toughened Clear Glass 12mm Partition,"Glass, Aluminum & Facade",SqM,3100.0,18,9
+ITM-0113,SS 304 Glass Balcony Railing System,"Glass, Aluminum & Facade",Rmt,5400.0,18,12
+ITM-0114,UPVC Casement Soundproof Window,"Glass, Aluminum & Facade",SqM,5800.0,18,14
+ITM-0115,Fire-Rated Steel Door 120 Min,"Glass, Aluminum & Facade",Nos,28500.0,18,18
+ITM-0116,Flush Wooden Door Shutter 35mm BWP,"Glass, Aluminum & Facade",SqM,2200.0,18,10
+ITM-0117,Spider Fitting Structural Glass Facade,"Glass, Aluminum & Facade",SqM,9200.0,18,18
+ITM-0118,Aluminum Louvers Architectural Fin,"Glass, Aluminum & Facade",SqM,3900.0,18,12
+ITM-0119,Automatic Sliding Glass Sensor Door,"Glass, Aluminum & Facade",Set,135000.0,18,20
+ITM-0120,Mortise Lock & SS Hardware Kit,"Glass, Aluminum & Facade",Set,2450.0,18,6
+ITM-0121,GVT Vitrified Floor Tile 600x1200mm,"Tiles, Marble & Flooring",SqFt,68.0,18,6
+ITM-0122,Double-Charge Vitrified Tile 800x800mm,"Tiles, Marble & Flooring",SqFt,62.0,18,6
+ITM-0123,Anti-Skid Ceramic Bathroom Tile,"Tiles, Marble & Flooring",SqFt,48.0,18,5
+ITM-0124,Italian Statuario Marble Slab 18mm,"Tiles, Marble & Flooring",SqFt,385.0,18,12
+ITM-0125,Black Galaxy Granite Slab 18mm,"Tiles, Marble & Flooring",SqFt,195.0,18,8
+ITM-0126,Kota Stone Polished Flooring,"Tiles, Marble & Flooring",SqFt,55.0,18,6
+ITM-0127,Polymer-Modified Tile Adhesive (20kg),"Tiles, Marble & Flooring",Bag,520.0,18,4
+ITM-0128,Epoxy Tile Grout Kit (5kg),"Tiles, Marble & Flooring",Kit,1650.0,18,4
+ITM-0129,Heavy-Duty Interlocking Paver Block 80mm,"Tiles, Marble & Flooring",SqFt,64.0,12,5
+ITM-0130,Engineered Wooden Laminated Flooring,"Tiles, Marble & Flooring",SqFt,145.0,18,8
+ITM-0131,Acoustic Carpet Tiles Commercial,"Tiles, Marble & Flooring",SqFt,115.0,18,9
+ITM-0132,Parking Chequered Concrete Tile,"Tiles, Marble & Flooring",SqFt,44.0,18,5
+ITM-0133,IS-Marked HDPE Safety Helmet,"Safety, PPE & Site Consumables",Nos,240.0,18,3
+ITM-0134,Steel-Toe Industrial Safety Shoes,"Safety, PPE & Site Consumables",Pair,1150.0,18,4
+ITM-0135,Full-Body Safety Harness Double Lanyard,"Safety, PPE & Site Consumables",Set,2450.0,18,4
+ITM-0136,Green Shade Agro Safety Net (3x50m),"Safety, PPE & Site Consumables",Roll,4800.0,12,4
+ITM-0137,High-Visibility Reflective Safety Jacket,"Safety, PPE & Site Consumables",Nos,165.0,12,3
+ITM-0138,Barricading Tape & Cones Kit,"Safety, PPE & Site Consumables",Set,3200.0,18,3
+ITM-0139,Cutting Wheel Abrasive 14-inch,"Safety, PPE & Site Consumables",Nos,145.0,18,3
+ITM-0140,Welding Electrodes 3.15mm (Box),"Safety, PPE & Site Consumables",Box,620.0,18,3
+ITM-0141,Curing Hessian Cloth Gunny Roll,"Safety, PPE & Site Consumables",Roll,1850.0,5,3
+ITM-0142,Shuttering Plywood 12mm Film-Faced,"Safety, PPE & Site Consumables",Sheet,1780.0,18,5
+ITM-0143,Nylon Safety Fall Arrest Net,"Safety, PPE & Site Consumables",SqM,185.0,12,5
+ITM-0144,First-Aid Trauma & Site Safety Kit,"Safety, PPE & Site Consumables",Kit,3600.0,12,3

@@ -1,0 +1,801 @@
+Order_ID,Order_Date,Region,Customer_Segment,Category,Product,Supplier,Quantity,Unit_Price_INR,Discount_Pct,Revenue_INR,Profit_INR,Delivery_Days,Customer_Rating,Order_Status
+ORD-1001,2025-01-04,North,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2948.6,0,17691.6,6739.15,6,4.3,Delivered
+ORD-1002,2025-01-04,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3148.08,5,5981.35,1077.94,4,3.4,Delivered
+ORD-1003,2025-01-05,North,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,6,5429.91,0,32579.46,9699.65,5,3.8,Delivered
+ORD-1004,2025-01-06,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,6,4768.55,10,25750.17,6282.26,3,3.9,Delivered
+ORD-1005,2025-01-06,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,6,16092.76,10,86900.9,15952.26,2,4.5,Delivered
+ORD-1006,2025-01-06,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,1,5525.42,5,5249.15,1603.31,3,4.5,Delivered
+ORD-1007,2025-01-08,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,2,12666.38,10,22799.48,6153.9,6,3.7,Delivered
+ORD-1008,2025-01-09,East,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,6,21608.08,5,123166.06,21689.97,4,4.1,Delivered
+ORD-1009,2025-01-10,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,1,59550.31,5,56572.79,5117.04,8,5.0,Delivered
+ORD-1010,2025-01-13,North,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,6,5313.59,5,30287.46,7880.61,1,5.0,Delivered
+ORD-1011,2025-01-13,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,24208.07,5,137986.0,23280.46,4,5.0,Delivered
+ORD-1012,2025-01-14,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,3,21514.42,5,61316.1,11690.97,5,3.9,Returned
+ORD-1013,2025-01-16,South,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,3,11624.32,0,34872.96,8921.61,4,3.9,Delivered
+ORD-1014,2025-01-16,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2683.6,5,7648.26,2219.07,3,5.0,Delivered
+ORD-1015,2025-01-16,North,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2417.48,10,8702.93,2607.03,4,5.0,Delivered
+ORD-1016,2025-01-17,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,6,15522.64,5,88479.05,17570.08,10,4.8,Delivered
+ORD-1017,2025-01-17,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,5,15312.6,0,76563.0,22863.16,5,3.2,Delivered
+ORD-1018,2025-01-18,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1225.55,5,1164.27,397.34,2,5.0,Delivered
+ORD-1019,2025-01-18,West,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,4,16060.6,5,61030.28,15652.11,3,5.0,Delivered
+ORD-1020,2025-01-22,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,59485.74,10,267685.83,3848.64,5,3.8,Delivered
+ORD-1021,2025-01-23,West,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,6,22952.31,0,137713.86,20111.98,4,4.6,Delivered
+ORD-1022,2025-01-23,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,2,14397.76,0,28795.52,7871.17,5,4.2,Delivered
+ORD-1023,2025-01-25,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,3,23656.43,0,70969.29,12102.31,5,4.6,Delivered
+ORD-1024,2025-01-25,North,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,5,11408.86,0,57044.3,15582.55,6,4.1,Delivered
+ORD-1025,2025-01-27,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,1,4395.84,10,3956.26,720.12,5,4.1,Delivered
+ORD-1026,2025-01-27,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,4,5302.97,10,19090.69,4379.99,5,4.3,Delivered
+ORD-1027,2025-01-30,North,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,7,23456.5,0,164195.5,32928.35,8,4.7,Delivered
+ORD-1028,2025-01-31,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,6,5434.46,0,32606.76,10743.1,5,4.7,Delivered
+ORD-1029,2025-02-01,North,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,5,25280.4,0,126402.0,33730.08,4,4.2,Delivered
+ORD-1030,2025-02-01,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,5,14729.65,20,58918.6,4125.89,6,3.9,Delivered
+ORD-1031,2025-02-01,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,62685.17,0,438796.19,91144.91,4,5.0,Delivered
+ORD-1032,2025-02-04,West,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,2,2323.08,0,4646.16,1405.88,5,4.7,Delivered
+ORD-1033,2025-02-05,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,61573.73,5,409465.3,41302.75,5,4.3,Delivered
+ORD-1034,2025-02-06,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,3,16180.03,5,46113.09,11968.15,5,5.0,Delivered
+ORD-1035,2025-02-07,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1228.69,0,3686.07,1382.51,5,2.8,Delivered
+ORD-1036,2025-02-09,West,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,5,22888.69,5,108721.28,28063.87,4,5.0,Delivered
+ORD-1037,2025-02-11,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,3,25110.78,0,75332.34,19984.51,4,4.3,Delivered
+ORD-1038,2025-02-13,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,4,21038.67,20,67323.74,-497.69,8,3.2,Delivered
+ORD-1039,2025-02-15,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4593.37,0,18373.48,5270.11,4,4.6,Delivered
+ORD-1040,2025-02-16,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,6,16271.5,0,97629.0,29863.07,6,5.0,Returned
+ORD-1041,2025-02-17,North,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,1,4325.38,15,3676.57,371.4,5,5.0,Delivered
+ORD-1042,2025-02-18,North,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,23352.89,0,140117.34,31181.86,2,5.0,Delivered
+ORD-1043,2025-02-18,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,63858.21,0,447007.47,95148.61,4,3.9,Delivered
+ORD-1044,2025-02-21,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,4,5237.37,20,16759.58,1586.58,1,5.0,Delivered
+ORD-1045,2025-02-24,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,7,16838.05,0,117866.35,32077.99,4,3.3,Delivered
+ORD-1046,2025-02-26,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,3,4613.58,20,11072.59,1107.87,2,4.6,Returned
+ORD-1047,2025-02-26,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,1,5798.63,5,5508.7,1872.51,9,4.0,Delivered
+ORD-1048,2025-02-27,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,7,23737.74,0,166164.18,38915.51,3,5.0,In Transit
+ORD-1049,2025-02-28,South,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2350.57,5,8932.17,2450.57,1,3.4,Delivered
+ORD-1050,2025-03-01,West,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,65552.26,5,186823.94,26749.27,3,4.8,Delivered
+ORD-1051,2025-03-01,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,1,2795.32,5,2655.55,782.74,2,4.1,Delivered
+ORD-1052,2025-03-01,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,5,15224.94,15,64706.0,11774.33,3,3.9,Delivered
+ORD-1053,2025-03-03,South,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,61142.28,0,244569.12,32519.55,4,4.3,Delivered
+ORD-1054,2025-03-03,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1185.41,10,5334.34,1604.47,3,3.9,Delivered
+ORD-1055,2025-03-04,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5511.1,10,9919.98,2080.76,3,4.7,Delivered
+ORD-1056,2025-03-04,East,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,3,2320.53,10,6265.43,1682.57,4,4.7,Delivered
+ORD-1057,2025-03-05,South,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,65707.92,0,328539.6,66250.78,4,3.9,Delivered
+ORD-1058,2025-03-05,West,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,63338.54,20,152012.5,-6436.11,5,4.8,Delivered
+ORD-1059,2025-03-05,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,6,15427.28,10,83307.31,9755.96,5,5.0,Delivered
+ORD-1060,2025-03-06,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,7,16191.12,5,107670.95,24369.15,2,4.5,Delivered
+ORD-1061,2025-03-06,North,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,1,16812.21,0,16812.21,5530.86,3,4.2,Delivered
+ORD-1062,2025-03-07,East,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,62056.29,5,176860.43,19029.29,5,5.0,Delivered
+ORD-1063,2025-03-08,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,6,11618.79,0,69712.74,20587.42,2,4.5,Delivered
+ORD-1064,2025-03-08,West,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3140.93,10,5653.67,718.95,4,4.4,Delivered
+ORD-1065,2025-03-09,North,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1240.94,10,3350.54,1112.65,5,4.1,Delivered
+ORD-1066,2025-03-09,West,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,2,20997.24,0,41994.48,9666.36,7,4.9,Delivered
+ORD-1067,2025-03-09,West,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,2,2388.11,15,4059.79,922.58,5,4.3,Delivered
+ORD-1068,2025-03-09,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,1,4697.83,10,4228.05,866.34,4,4.6,Delivered
+ORD-1069,2025-03-09,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3322.97,0,3322.97,920.02,7,4.7,In Transit
+ORD-1070,2025-03-10,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,4,23041.72,0,92166.88,16580.12,4,4.6,Delivered
+ORD-1071,2025-03-11,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,59065.24,0,295326.2,33544.74,5,4.3,Delivered
+ORD-1072,2025-03-12,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,65341.69,0,457391.83,109672.81,6,4.3,Delivered
+ORD-1073,2025-03-14,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,65408.11,15,222387.57,10433.49,1,4.4,Returned
+ORD-1074,2025-03-15,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,6,11600.2,5,66121.14,17250.13,6,4.7,Delivered
+ORD-1075,2025-03-16,West,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1148.44,0,4593.76,1518.54,6,4.5,In Transit
+ORD-1076,2025-03-17,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,24038.51,15,122596.4,11701.76,6,4.0,Delivered
+ORD-1077,2025-03-17,South,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,2,21004.0,10,37807.2,4865.99,3,4.5,Delivered
+ORD-1078,2025-03-17,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,12617.55,10,34067.38,9170.62,5,4.8,In Transit
+ORD-1079,2025-03-18,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,5,5426.09,15,23060.88,4194.9,1,3.9,Delivered
+ORD-1080,2025-03-19,South,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,2,23169.25,10,41704.65,8559.7,2,4.4,Delivered
+ORD-1081,2025-03-19,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,2,13942.89,5,26491.49,4900.0,5,4.7,Returned
+ORD-1082,2025-03-22,South,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,1,16858.82,0,16858.82,5121.65,3,4.7,Delivered
+ORD-1083,2025-03-23,West,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,4,4625.89,5,17578.38,4850.7,4,4.4,Delivered
+ORD-1084,2025-03-23,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,5,16754.3,15,71205.77,11334.53,6,3.4,Delivered
+ORD-1085,2025-03-24,West,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,3,14733.28,0,44199.84,11592.57,2,4.3,Delivered
+ORD-1086,2025-03-25,East,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,6,11677.32,10,63057.53,13848.82,3,4.3,Returned
+ORD-1087,2025-03-25,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,1,5486.56,5,5212.23,1607.74,5,4.7,Delivered
+ORD-1088,2025-03-26,West,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,7,24677.47,15,146830.95,13816.11,4,4.2,Delivered
+ORD-1089,2025-03-26,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,1,64057.93,5,60855.03,11037.98,5,4.4,Delivered
+ORD-1090,2025-03-26,South,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,7,15651.75,0,109562.25,31041.14,3,4.5,Delivered
+ORD-1091,2025-03-27,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,7,4463.57,0,31244.99,8340.76,3,4.8,Delivered
+ORD-1092,2025-03-28,South,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,5,11417.15,5,54231.46,12019.17,6,3.7,Delivered
+ORD-1093,2025-03-28,North,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1235.37,5,1173.6,414.24,6,5.0,Delivered
+ORD-1094,2025-03-29,South,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,5,15341.76,0,76708.8,16082.5,2,4.1,Delivered
+ORD-1095,2025-03-29,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2700.82,0,18905.74,5524.88,1,4.3,Delivered
+ORD-1096,2025-03-29,North,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,5,23860.48,0,119302.4,29419.38,7,3.3,Delivered
+ORD-1097,2025-03-31,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,2,15476.36,0,30952.72,6908.8,8,4.5,Delivered
+ORD-1098,2025-04-01,East,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,3,12187.68,0,36563.04,12339.35,5,4.3,Delivered
+ORD-1099,2025-04-01,East,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,7,11919.09,10,75090.27,17502.6,4,3.8,In Transit
+ORD-1100,2025-04-01,South,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,4,5601.73,5,21286.57,6312.05,1,4.2,Returned
+ORD-1101,2025-04-02,North,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,4,16463.99,0,65855.96,17533.83,1,4.1,Delivered
+ORD-1102,2025-04-03,North,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2736.86,0,13684.3,4780.22,7,3.0,Delivered
+ORD-1103,2025-04-04,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,5,16238.78,0,81193.9,20186.05,4,4.0,Delivered
+ORD-1104,2025-04-04,East,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,2,11531.91,5,21910.63,4663.53,5,4.6,Delivered
+ORD-1105,2025-04-04,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,7,16817.72,0,117724.04,37211.38,2,4.8,Delivered
+ORD-1106,2025-04-04,South,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,2,5809.89,10,10457.8,2938.26,1,4.3,Delivered
+ORD-1107,2025-04-06,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1259.75,5,4787.05,1885.46,3,4.2,Delivered
+ORD-1108,2025-04-08,West,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3288.24,0,3288.24,891.06,5,4.1,Delivered
+ORD-1109,2025-04-09,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,4,14605.77,10,52580.77,8383.17,5,4.2,Delivered
+ORD-1110,2025-04-10,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,5,23909.02,5,113567.84,17220.65,8,4.1,Delivered
+ORD-1111,2025-04-10,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,2,12527.8,10,22550.04,5970.64,7,3.8,Delivered
+ORD-1112,2025-04-10,East,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,3,23802.46,10,64266.64,9338.79,7,3.7,Delivered
+ORD-1113,2025-04-10,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1229.23,10,5531.54,1860.92,3,3.2,Returned
+ORD-1114,2025-04-10,East,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,1,24637.75,10,22173.98,2709.68,5,5.0,Delivered
+ORD-1115,2025-04-10,South,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,5,2504.47,10,11270.12,3475.03,5,4.3,Delivered
+ORD-1116,2025-04-10,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,12505.11,0,37515.33,13041.76,6,4.3,Delivered
+ORD-1117,2025-04-11,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,5,4616.0,0,23080.0,6645.65,6,3.4,Delivered
+ORD-1118,2025-04-13,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,62279.55,0,435956.85,66443.59,5,4.8,Delivered
+ORD-1119,2025-04-13,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3062.03,0,18372.18,3972.04,6,4.5,Delivered
+ORD-1120,2025-04-13,West,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,2,12520.38,5,23788.72,6927.46,4,4.2,Delivered
+ORD-1121,2025-04-14,West,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,6,15963.9,10,86205.06,17913.13,5,3.7,In Transit
+ORD-1122,2025-04-15,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,12130.22,0,36390.66,11999.16,3,4.0,Delivered
+ORD-1123,2025-04-16,East,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,1,21145.47,0,21145.47,4397.48,4,3.3,Delivered
+ORD-1124,2025-04-18,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2911.26,0,5822.52,2262.75,4,5.0,Delivered
+ORD-1125,2025-04-18,South,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2681.63,20,15017.13,2115.27,6,5.0,Returned
+ORD-1126,2025-04-19,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,7,23534.49,10,148267.29,13144.85,2,4.2,Delivered
+ORD-1127,2025-04-19,East,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,3,21597.73,20,51834.55,590.61,6,4.5,Delivered
+ORD-1128,2025-04-20,South,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,5,14463.53,5,68701.77,13643.51,3,3.4,Delivered
+ORD-1129,2025-04-20,North,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14335.4,0,14335.4,3744.93,3,3.7,In Transit
+ORD-1130,2025-04-21,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,3,15246.11,5,43451.41,7329.35,5,3.9,Delivered
+ORD-1131,2025-04-22,West,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,6,25049.19,10,135265.63,24640.28,6,4.6,Delivered
+ORD-1132,2025-04-25,East,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1212.56,5,4607.73,1539.07,1,5.0,Returned
+ORD-1133,2025-04-25,East,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,1,16449.6,0,16449.6,5153.68,6,4.2,Delivered
+ORD-1134,2025-04-25,South,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,6,15561.26,20,74694.05,5616.49,4,4.0,Delivered
+ORD-1135,2025-04-27,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,4,23285.21,0,93140.84,20509.31,3,4.3,Delivered
+ORD-1136,2025-04-28,West,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,64266.94,0,385601.64,91641.21,4,4.4,Delivered
+ORD-1137,2025-04-28,West,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1164.92,0,4659.68,1724.14,2,3.9,Delivered
+ORD-1138,2025-04-28,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,6,11762.96,5,67048.87,15808.15,5,3.7,Delivered
+ORD-1139,2025-04-28,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1226.99,0,1226.99,453.88,1,5.0,Delivered
+ORD-1140,2025-04-29,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,3,3139.78,0,9419.34,2575.74,6,4.7,Delivered
+ORD-1141,2025-04-29,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,59314.02,20,332158.51,-25685.32,5,4.6,Delivered
+ORD-1142,2025-04-30,West,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,1,13776.02,20,11020.82,558.5,3,4.6,Delivered
+ORD-1143,2025-05-01,West,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,4,14891.47,15,50631.0,5218.01,5,3.3,Delivered
+ORD-1144,2025-05-02,West,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,5,3195.55,0,15977.75,3634.8,5,4.2,Delivered
+ORD-1145,2025-05-02,West,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,6,2450.25,0,14701.5,5198.33,4,3.2,Delivered
+ORD-1146,2025-05-04,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,1,11864.25,0,11864.25,3409.02,3,3.8,In Transit
+ORD-1147,2025-05-04,South,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,4,21150.49,0,84601.96,14475.35,9,4.3,Delivered
+ORD-1148,2025-05-05,East,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,2,21421.68,10,38559.02,4728.21,2,4.3,Delivered
+ORD-1149,2025-05-05,North,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2879.01,0,11516.04,3760.29,3,4.4,Delivered
+ORD-1150,2025-05-06,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,2,4462.1,5,8477.99,2102.63,4,4.2,Delivered
+ORD-1151,2025-05-06,West,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1199.55,20,6717.48,1638.77,5,3.7,Delivered
+ORD-1152,2025-05-08,South,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,4,5761.37,5,21893.21,6394.69,3,4.6,Delivered
+ORD-1153,2025-05-08,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1143.54,5,7604.54,2596.97,5,4.3,Delivered
+ORD-1154,2025-05-09,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1253.31,15,3195.94,878.68,3,4.1,Returned
+ORD-1155,2025-05-09,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,5,2531.21,15,10757.64,2958.99,7,5.0,Delivered
+ORD-1156,2025-05-09,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3249.94,0,19499.64,5548.34,3,4.6,Delivered
+ORD-1157,2025-05-10,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,7,13861.22,5,92177.11,14893.22,2,4.5,Delivered
+ORD-1158,2025-05-10,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,4,11500.25,0,46001.0,11885.28,1,3.9,In Transit
+ORD-1159,2025-05-14,East,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2859.72,0,20018.04,7452.5,5,4.2,Delivered
+ORD-1160,2025-05-15,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1200.42,5,7982.79,2852.52,4,4.9,Delivered
+ORD-1161,2025-05-17,East,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,5,14903.75,15,63340.94,9791.43,4,4.7,In Transit
+ORD-1162,2025-05-19,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,23938.68,0,143632.08,25962.3,5,4.6,Delivered
+ORD-1163,2025-05-19,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2708.54,0,10834.16,3341.85,5,4.2,Delivered
+ORD-1164,2025-05-20,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,59541.76,5,395952.7,38959.08,5,4.2,Delivered
+ORD-1165,2025-05-22,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2946.82,0,14734.1,5485.3,1,4.0,Delivered
+ORD-1166,2025-05-22,North,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2493.27,15,8477.12,2260.86,2,4.2,Delivered
+ORD-1167,2025-05-24,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,3,3104.7,0,9314.1,1934.81,7,5.0,Delivered
+ORD-1168,2025-05-24,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,3,14685.32,0,44055.96,10094.51,3,4.1,Delivered
+ORD-1169,2025-05-24,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,1,16567.36,5,15738.99,4388.27,1,4.1,Delivered
+ORD-1170,2025-05-24,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,58906.77,0,353440.62,45267.63,2,3.0,Delivered
+ORD-1171,2025-05-24,East,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,3,23560.85,10,63614.29,8968.24,6,3.4,Delivered
+ORD-1172,2025-05-28,West,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1233.08,10,1109.77,336.97,5,3.7,Delivered
+ORD-1173,2025-06-02,South,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2338.74,0,9354.96,3347.92,6,4.9,Delivered
+ORD-1174,2025-06-08,North,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,3,5311.26,10,14340.4,2638.2,5,4.0,Delivered
+ORD-1175,2025-06-11,East,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14494.69,20,11595.75,272.96,4,4.7,Delivered
+ORD-1176,2025-06-11,East,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,4,21871.16,5,83110.41,17474.03,5,4.2,Delivered
+ORD-1177,2025-06-11,West,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,1,16421.52,0,16421.52,4819.3,7,4.3,Delivered
+ORD-1178,2025-06-13,North,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,23309.54,5,132864.38,21634.49,2,4.4,Delivered
+ORD-1179,2025-06-13,North,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,2,22597.08,0,45194.16,11042.32,2,4.3,Delivered
+ORD-1180,2025-06-15,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,5,24486.25,15,104066.56,7088.42,5,4.2,Delivered
+ORD-1181,2025-06-15,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,2,24195.67,15,41132.64,3137.48,5,5.0,Delivered
+ORD-1182,2025-06-16,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2490.76,15,8468.58,2336.52,6,3.6,Delivered
+ORD-1183,2025-06-17,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,2,2423.02,5,4603.74,1382.7,4,4.2,Delivered
+ORD-1184,2025-06-17,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1183.4,0,3550.2,1227.55,9,4.2,Delivered
+ORD-1185,2025-06-17,North,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,4,24234.45,15,82397.13,10149.93,5,4.0,Delivered
+ORD-1186,2025-06-18,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2682.04,5,10191.75,2951.26,3,5.0,Delivered
+ORD-1187,2025-06-18,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,2,23672.04,0,47344.08,11370.55,5,5.0,Delivered
+ORD-1188,2025-06-19,North,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,7,4354.37,0,30480.59,7393.75,4,4.5,Delivered
+ORD-1189,2025-06-20,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,6,15329.33,0,91975.98,26523.53,2,4.3,Delivered
+ORD-1190,2025-06-20,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,6,4757.18,5,27115.93,7222.21,5,5.0,In Transit
+ORD-1191,2025-06-21,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,7,14052.17,0,98365.19,21275.09,5,4.0,Delivered
+ORD-1192,2025-06-23,West,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,2,1199.57,0,2399.14,894.74,2,4.8,Delivered
+ORD-1193,2025-06-24,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3052.13,15,15565.86,950.28,6,3.5,Delivered
+ORD-1194,2025-06-25,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,6,20961.71,10,113193.23,15787.31,3,4.6,Delivered
+ORD-1195,2025-06-27,West,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,6,2352.77,10,12704.96,3211.68,2,3.8,Delivered
+ORD-1196,2025-06-27,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,5,16339.44,5,77612.34,19875.62,6,4.3,Delivered
+ORD-1197,2025-06-27,East,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,63128.62,10,170447.27,17074.83,7,4.3,In Transit
+ORD-1198,2025-06-29,South,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,2,2495.52,5,4741.49,1590.27,4,5.0,Delivered
+ORD-1199,2025-07-01,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,6,14794.99,15,75454.45,12600.5,4,4.3,Delivered
+ORD-1200,2025-07-05,South,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,6,11786.68,5,67184.08,14880.35,3,4.7,Delivered
+ORD-1201,2025-07-06,West,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2816.23,10,7603.82,1954.52,1,3.7,Delivered
+ORD-1202,2025-07-07,East,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3067.99,15,15646.75,1871.04,5,3.5,Delivered
+ORD-1203,2025-07-08,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1242.22,0,8695.54,3545.01,2,4.5,Delivered
+ORD-1204,2025-07-09,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2942.15,10,7943.81,2499.54,4,4.3,Delivered
+ORD-1205,2025-07-09,West,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,2,22804.02,0,45608.04,12040.84,5,4.4,Returned
+ORD-1206,2025-07-10,North,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,1,62989.4,15,53540.99,1611.79,4,5.0,Delivered
+ORD-1207,2025-07-12,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,60436.19,0,362617.14,44262.67,4,4.2,Delivered
+ORD-1208,2025-07-12,North,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,4,12383.77,15,42104.82,8324.09,4,5.0,Delivered
+ORD-1209,2025-07-13,East,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2878.35,0,20148.45,7396.02,5,4.1,Delivered
+ORD-1210,2025-07-14,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,2,4630.75,15,7872.28,1237.31,5,3.8,Delivered
+ORD-1211,2025-07-15,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,3,5359.28,10,14470.06,2745.49,4,4.1,Delivered
+ORD-1212,2025-07-16,East,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,61435.07,10,331749.38,30774.08,5,4.5,Returned
+ORD-1213,2025-07-16,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,7,4623.68,15,27510.9,4535.86,4,4.0,Delivered
+ORD-1214,2025-07-16,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,6,12475.64,15,63625.76,10752.67,5,4.2,Delivered
+ORD-1215,2025-07-18,West,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,4,24887.31,15,84616.85,9310.5,3,3.8,Delivered
+ORD-1216,2025-07-19,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,1,15013.82,5,14263.13,3154.37,5,4.8,Delivered
+ORD-1217,2025-07-19,West,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,1,12266.51,0,12266.51,3521.22,7,4.2,Delivered
+ORD-1218,2025-07-19,East,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,4,4351.38,0,17405.52,3981.05,2,4.2,Returned
+ORD-1219,2025-07-20,North,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,3,5742.37,20,13781.69,2690.34,4,5.0,Delivered
+ORD-1220,2025-07-22,East,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,7,4402.56,0,30817.92,7973.67,6,4.4,Delivered
+ORD-1221,2025-07-22,East,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1172.03,5,7794.0,2676.71,6,5.0,Delivered
+ORD-1222,2025-07-23,West,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2404.76,10,8657.14,2231.26,5,4.2,Delivered
+ORD-1223,2025-07-24,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,3,13916.06,5,39660.77,7290.77,3,4.2,Delivered
+ORD-1224,2025-07-24,South,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,5,5627.11,0,28135.55,9931.55,5,4.7,Delivered
+ORD-1225,2025-07-24,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,7,5704.07,0,39928.49,14664.95,5,3.7,Returned
+ORD-1226,2025-07-25,East,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,62221.22,0,435548.54,71739.75,4,5.0,Delivered
+ORD-1227,2025-07-26,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,1,5329.68,0,5329.68,1663.33,4,4.8,Delivered
+ORD-1228,2025-07-28,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2941.32,10,5294.38,1521.44,6,4.5,Delivered
+ORD-1229,2025-07-29,North,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1142.15,0,7995.05,2921.54,7,3.9,Delivered
+ORD-1230,2025-07-29,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,3,3391.18,5,9664.86,2222.14,5,3.6,Delivered
+ORD-1231,2025-07-30,East,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,1,15693.84,0,15693.84,3912.79,5,3.3,Delivered
+ORD-1232,2025-07-30,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,1,5420.01,15,4607.01,952.62,1,3.2,Delivered
+ORD-1233,2025-08-01,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,60567.33,10,272552.99,18116.78,6,5.0,Delivered
+ORD-1234,2025-08-01,North,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,2,14339.4,15,24376.98,2784.24,8,4.2,Delivered
+ORD-1235,2025-08-02,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,7,24286.23,10,153003.25,22192.79,6,3.8,Delivered
+ORD-1236,2025-08-03,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,7,2441.15,10,15379.24,4027.69,1,4.7,Delivered
+ORD-1237,2025-08-03,West,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,6,15783.39,10,85230.31,17408.27,5,4.1,Delivered
+ORD-1238,2025-08-04,North,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2805.31,20,11221.24,2275.95,3,4.7,Delivered
+ORD-1239,2025-08-06,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3089.73,5,2935.24,529.22,6,4.0,Delivered
+ORD-1240,2025-08-08,East,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1164.33,10,7335.28,2253.18,6,5.0,Delivered
+ORD-1241,2025-08-09,North,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2305.96,5,8762.65,2579.47,5,4.0,Delivered
+ORD-1242,2025-08-09,East,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,7,23154.94,0,162084.58,41741.69,3,4.7,Delivered
+ORD-1243,2025-08-09,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,3,5737.36,0,17212.08,6096.18,5,4.3,Delivered
+ORD-1244,2025-08-10,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2949.94,20,9439.81,2268.91,3,5.0,Delivered
+ORD-1245,2025-08-11,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,61256.56,0,306282.8,59095.93,6,4.0,Delivered
+ORD-1246,2025-08-11,South,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,2,2310.21,5,4389.4,1143.08,5,4.2,Delivered
+ORD-1247,2025-08-12,West,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,1,65703.96,15,55848.37,4830.42,1,3.9,Delivered
+ORD-1248,2025-08-12,South,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,6,25311.38,0,151868.28,36426.02,6,3.9,Delivered
+ORD-1249,2025-08-13,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1164.64,5,3319.22,1142.88,6,3.5,Delivered
+ORD-1250,2025-08-13,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,2,11648.9,0,23297.8,6308.5,6,5.0,Delivered
+ORD-1251,2025-08-14,South,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,59287.5,5,281615.62,36450.36,7,4.7,Delivered
+ORD-1252,2025-08-14,North,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,4,14299.67,5,54338.75,8739.54,1,3.8,Delivered
+ORD-1253,2025-08-15,North,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1219.77,20,6830.71,1608.68,7,3.8,Delivered
+ORD-1254,2025-08-16,South,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,6,21292.48,0,127754.88,27413.65,6,4.6,Delivered
+ORD-1255,2025-08-16,West,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,6,25220.04,15,128622.2,20329.34,2,3.1,Delivered
+ORD-1256,2025-08-16,West,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,4,22691.88,0,90767.52,22978.29,5,4.4,Delivered
+ORD-1257,2025-08-17,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5418.88,5,10295.87,2606.79,6,3.6,Delivered
+ORD-1258,2025-08-18,West,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3221.6,0,19329.6,4700.16,3,5.0,Delivered
+ORD-1259,2025-08-20,East,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,5,23126.98,5,109853.15,18722.53,3,4.7,Delivered
+ORD-1260,2025-08-21,East,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,62702.82,0,125405.64,19999.3,5,3.9,Delivered
+ORD-1261,2025-08-22,South,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,3,23688.81,0,71066.43,12104.03,4,4.9,Delivered
+ORD-1262,2025-08-23,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2744.57,0,8233.71,2643.87,7,4.5,Delivered
+ORD-1263,2025-08-23,North,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,7,24866.69,0,174066.83,46800.73,5,4.2,Delivered
+ORD-1264,2025-08-24,South,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,7,12673.25,5,84277.11,23306.95,6,5.0,Delivered
+ORD-1265,2025-08-25,South,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,6,24363.35,0,146180.1,37949.7,6,5.0,Delivered
+ORD-1266,2025-08-26,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14690.28,10,13221.25,2239.26,4,4.3,Returned
+ORD-1267,2025-08-26,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,3,14777.42,5,42115.65,10475.44,2,4.3,Delivered
+ORD-1268,2025-08-27,North,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,5,15348.61,20,61394.44,6042.44,4,4.0,Delivered
+ORD-1269,2025-08-29,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2961.61,5,14067.65,4921.6,1,2.9,Returned
+ORD-1270,2025-08-29,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,6,4317.75,5,24611.18,5187.91,4,4.7,Delivered
+ORD-1271,2025-09-01,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,6,14819.91,5,84473.49,19281.24,5,4.5,Delivered
+ORD-1272,2025-09-04,North,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,3,2344.58,10,6330.37,1778.0,3,3.8,Delivered
+ORD-1273,2025-09-04,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,1,2716.04,0,2716.04,885.35,4,4.8,Delivered
+ORD-1274,2025-09-09,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,2,11723.87,0,23447.74,5940.81,5,4.2,Delivered
+ORD-1275,2025-09-12,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2663.84,20,6393.22,876.55,3,3.6,Delivered
+ORD-1276,2025-09-14,East,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4546.73,0,18186.92,5508.87,6,3.7,Delivered
+ORD-1277,2025-09-14,North,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,1,5813.88,10,5232.49,1423.69,4,4.2,Delivered
+ORD-1278,2025-09-16,East,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1247.59,0,1247.59,489.6,4,4.4,In Transit
+ORD-1279,2025-09-16,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,65400.85,0,261603.4,48487.09,4,4.3,Delivered
+ORD-1280,2025-09-16,South,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,62111.89,15,369565.75,1178.35,4,5.0,Delivered
+ORD-1281,2025-09-18,West,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,7,21668.89,15,128929.9,13125.21,5,4.6,Delivered
+ORD-1282,2025-09-18,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,2,16659.43,0,33318.86,9583.29,3,3.8,Delivered
+ORD-1283,2025-09-18,South,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,4,4548.95,0,18195.8,5434.34,6,4.2,Delivered
+ORD-1284,2025-09-18,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3349.22,0,3349.22,1007.29,2,4.4,Delivered
+ORD-1285,2025-09-18,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,7,24969.06,0,174783.42,48683.91,6,4.0,Delivered
+ORD-1286,2025-09-21,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,5,4611.18,0,23055.9,7241.01,2,4.5,Delivered
+ORD-1287,2025-09-21,West,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,3,5561.94,0,16685.82,5249.64,1,5.0,Delivered
+ORD-1288,2025-09-21,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,65045.54,5,185379.79,26385.03,2,4.9,In Transit
+ORD-1289,2025-09-23,West,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1269.97,0,3809.91,1577.48,4,4.2,Delivered
+ORD-1290,2025-09-23,North,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,5,24112.03,5,114532.14,20410.44,6,3.9,Delivered
+ORD-1291,2025-09-23,East,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1196.01,5,5681.05,1971.92,6,4.1,Delivered
+ORD-1292,2025-09-25,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,2,4426.85,5,8411.02,1996.71,6,3.9,Delivered
+ORD-1293,2025-09-27,East,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,1,11405.76,5,10835.47,2563.07,5,4.8,Delivered
+ORD-1294,2025-09-27,West,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,4,3127.26,10,11258.14,1717.64,6,3.9,Delivered
+ORD-1295,2025-09-28,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,7,3233.21,0,22632.47,5357.85,2,5.0,Delivered
+ORD-1296,2025-09-30,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,2,12622.11,0,25244.22,8224.85,4,4.3,In Transit
+ORD-1297,2025-10-01,West,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,7,13861.74,0,97032.18,18976.61,7,4.9,Delivered
+ORD-1298,2025-10-03,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,1,5594.23,5,5314.52,1688.03,6,4.5,Delivered
+ORD-1299,2025-10-07,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4332.47,5,16463.39,3156.53,5,5.0,Returned
+ORD-1300,2025-10-10,South,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,61096.59,10,384908.52,38266.9,4,4.3,Delivered
+ORD-1301,2025-10-13,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3203.75,15,5446.38,820.22,4,4.4,Delivered
+ORD-1302,2025-10-14,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,1,21390.48,15,18181.91,1668.43,5,4.8,Delivered
+ORD-1303,2025-10-16,East,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3248.45,0,6496.9,1603.58,6,5.0,Delivered
+ORD-1304,2025-10-16,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2868.33,15,4876.16,1067.23,8,4.1,Delivered
+ORD-1305,2025-10-18,West,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,7,5327.03,5,35424.75,9129.23,6,4.2,Delivered
+ORD-1306,2025-10-18,West,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,7,13935.71,0,97549.97,22591.09,4,4.7,Delivered
+ORD-1307,2025-10-19,South,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1194.76,0,8363.32,3281.65,1,3.5,Delivered
+ORD-1308,2025-10-19,East,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,7,3290.19,5,21879.76,5960.23,4,4.4,Delivered
+ORD-1309,2025-10-20,West,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,6,23238.44,0,139430.64,38781.42,1,4.1,Delivered
+ORD-1310,2025-10-23,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,5,3266.17,10,14697.77,3102.19,4,4.1,Delivered
+ORD-1311,2025-10-23,North,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,6,11447.92,10,61818.77,13113.62,1,4.1,Delivered
+ORD-1312,2025-10-23,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,2,4474.29,0,8948.58,2360.65,4,5.0,Delivered
+ORD-1313,2025-10-24,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,7,15652.58,0,109568.06,29898.2,3,4.3,Returned
+ORD-1314,2025-10-24,East,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,2,4705.2,20,7528.32,922.54,5,3.9,Delivered
+ORD-1315,2025-10-24,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,59848.01,10,215452.84,12699.82,1,3.9,In Transit
+ORD-1316,2025-10-25,South,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,4,22054.54,5,83807.25,14936.42,4,4.2,Delivered
+ORD-1317,2025-10-25,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,7,15229.02,15,90612.67,10833.99,3,4.6,Delivered
+ORD-1318,2025-10-28,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,5,24965.08,10,112342.86,20868.49,2,3.7,Delivered
+ORD-1319,2025-10-30,South,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,6,22869.9,15,116636.49,799.12,5,3.3,Delivered
+ORD-1320,2025-11-01,East,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,4,22825.17,0,91300.68,23513.37,1,4.4,Delivered
+ORD-1321,2025-11-03,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,4,11406.58,0,45626.32,11284.51,4,4.5,Delivered
+ORD-1322,2025-11-03,West,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,2,5613.2,5,10665.08,3015.81,2,4.3,Delivered
+ORD-1323,2025-11-03,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,22917.21,0,137503.26,20776.73,9,4.6,In Transit
+ORD-1324,2025-11-04,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1155.71,15,4911.77,1183.77,3,4.1,Delivered
+ORD-1325,2025-11-04,East,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,58924.66,5,279892.14,26512.17,7,3.7,Delivered
+ORD-1326,2025-11-04,West,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,6,22983.06,0,137898.36,33289.42,3,4.8,Delivered
+ORD-1327,2025-11-05,North,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,3,3222.29,5,9183.53,2203.61,1,5.0,In Transit
+ORD-1328,2025-11-05,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,5,23126.8,10,104070.6,10149.7,1,4.3,Delivered
+ORD-1329,2025-11-05,East,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,3,21297.49,0,63892.47,14239.13,4,5.0,Delivered
+ORD-1330,2025-11-05,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,65615.02,10,177160.55,30104.1,3,4.5,In Transit
+ORD-1331,2025-11-06,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,6,15457.92,0,92747.52,22159.93,2,4.3,Delivered
+ORD-1332,2025-11-07,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,59538.12,0,416766.84,54754.05,3,3.5,Delivered
+ORD-1333,2025-11-07,West,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,3,13792.84,5,39309.59,6914.61,3,4.9,Delivered
+ORD-1334,2025-11-07,North,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,4,22833.84,10,82201.82,17974.6,5,4.1,Delivered
+ORD-1335,2025-11-08,North,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,6,5585.49,0,33512.94,11418.92,2,4.9,Returned
+ORD-1336,2025-11-08,East,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1191.52,5,3395.83,1156.99,4,5.0,Delivered
+ORD-1337,2025-11-09,West,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,7,16958.93,5,112776.88,33663.47,2,5.0,Delivered
+ORD-1338,2025-11-10,East,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,4,12404.46,20,39694.27,4423.62,4,3.9,Delivered
+ORD-1339,2025-11-11,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,4,24743.97,0,98975.88,26890.04,6,4.3,Delivered
+ORD-1340,2025-11-11,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,6,14474.11,10,78160.19,12332.16,3,4.2,Delivered
+ORD-1341,2025-11-13,West,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,6,5365.69,0,32194.14,9881.57,4,3.6,Delivered
+ORD-1342,2025-11-13,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14159.86,15,12035.88,843.16,5,4.4,Delivered
+ORD-1343,2025-11-13,South,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,7,4378.28,20,24518.37,832.23,4,4.6,Returned
+ORD-1344,2025-11-14,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,6,14295.23,10,77194.24,11931.6,7,4.9,Delivered
+ORD-1345,2025-11-14,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,4,23881.61,5,90750.12,13400.51,1,4.3,Delivered
+ORD-1346,2025-11-16,West,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,7,16825.03,20,94220.17,11972.92,6,4.6,Delivered
+ORD-1347,2025-11-16,West,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,3,14129.02,0,42387.06,10162.32,4,3.8,Delivered
+ORD-1348,2025-11-16,West,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,7,16428.81,0,115001.67,33075.56,5,4.4,Delivered
+ORD-1349,2025-11-19,East,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,6,22925.04,0,137550.24,23939.16,7,4.7,Returned
+ORD-1350,2025-11-19,South,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2761.05,10,12424.72,2987.49,5,4.2,Delivered
+ORD-1351,2025-11-20,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,4,14959.02,5,56844.28,11409.62,5,4.8,Delivered
+ORD-1352,2025-11-20,West,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,6,4534.71,5,25847.85,6548.95,7,4.1,Delivered
+ORD-1353,2025-11-21,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,59476.16,0,356856.96,44803.17,5,3.1,Delivered
+ORD-1354,2025-11-22,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2867.44,10,12903.48,3931.61,4,3.1,Delivered
+ORD-1355,2025-11-22,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,12565.36,10,56544.12,14921.89,2,5.0,Delivered
+ORD-1356,2025-11-23,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2882.18,5,16428.43,4876.54,7,5.0,Delivered
+ORD-1357,2025-11-23,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,5,16395.17,15,69679.47,12408.42,10,4.6,Delivered
+ORD-1358,2025-11-24,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,24963.55,5,142292.23,32537.86,7,3.6,Delivered
+ORD-1359,2025-11-25,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,1,2285.35,0,2285.35,696.78,2,5.0,Delivered
+ORD-1360,2025-11-25,West,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,3,4666.0,5,13298.1,3728.14,4,5.0,Returned
+ORD-1361,2025-11-25,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,7,5340.39,5,35513.59,8354.81,9,5.0,Delivered
+ORD-1362,2025-11-25,East,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,59813.72,0,239254.88,34296.45,5,3.9,Delivered
+ORD-1363,2025-11-27,North,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,7,5393.23,5,35864.98,8760.79,5,4.8,Delivered
+ORD-1364,2025-11-28,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1182.35,0,1182.35,423.89,3,4.6,Delivered
+ORD-1365,2025-11-28,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,3,4442.06,0,13326.18,3897.56,3,4.2,Delivered
+ORD-1366,2025-11-28,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,4,12337.1,0,49348.4,15324.96,5,4.5,Delivered
+ORD-1367,2025-11-30,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,11447.81,5,54377.1,13167.0,7,4.8,Delivered
+ORD-1368,2025-11-30,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,6,11526.97,5,65703.73,14331.34,4,5.0,Delivered
+ORD-1369,2025-12-01,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,6,15246.97,5,86907.73,19826.32,5,4.6,Delivered
+ORD-1370,2025-12-01,East,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,63497.66,5,301613.88,38122.72,5,4.4,Delivered
+ORD-1371,2025-12-03,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,65168.17,0,260672.68,52112.07,3,4.7,Delivered
+ORD-1372,2025-12-04,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,5,4382.31,15,18624.82,2118.46,4,3.3,Delivered
+ORD-1373,2025-12-04,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,6,15350.58,0,92103.48,19021.53,5,4.2,Delivered
+ORD-1374,2025-12-04,West,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1229.94,15,4181.8,1188.24,7,4.1,In Transit
+ORD-1375,2025-12-06,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2765.42,0,19357.94,5961.5,3,4.5,Delivered
+ORD-1376,2025-12-06,North,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2521.6,10,9077.76,3056.87,6,5.0,Delivered
+ORD-1377,2025-12-07,South,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,3,4514.04,5,12865.01,2880.96,7,4.0,Delivered
+ORD-1378,2025-12-08,East,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,6,4455.36,5,25395.55,6036.9,4,4.9,In Transit
+ORD-1379,2025-12-09,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1259.7,5,3590.14,1418.84,6,3.7,Returned
+ORD-1380,2025-12-12,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2310.07,15,7854.24,1837.69,3,3.7,Delivered
+ORD-1381,2025-12-13,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,7,5406.45,15,32168.38,6024.59,5,3.5,Delivered
+ORD-1382,2025-12-13,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,1,12505.65,10,11255.08,2498.06,4,3.6,Returned
+ORD-1383,2025-12-14,East,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,2,24626.56,0,49253.12,12550.8,3,4.5,Delivered
+ORD-1384,2025-12-15,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,4,5697.46,5,21650.35,6296.25,3,4.5,Delivered
+ORD-1385,2025-12-16,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,1,65620.19,0,65620.19,13846.46,2,4.2,Delivered
+ORD-1386,2025-12-16,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2713.03,10,12208.64,2700.65,2,4.0,Delivered
+ORD-1387,2025-12-17,West,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,2,23057.52,0,46115.04,7468.04,5,5.0,Delivered
+ORD-1388,2025-12-17,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,5,4564.65,15,19399.76,3138.65,5,5.0,Delivered
+ORD-1389,2025-12-18,West,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,2,4307.84,5,8184.9,1572.18,6,3.8,Delivered
+ORD-1390,2025-12-18,West,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,5,23446.42,0,117232.1,19065.07,8,3.5,Delivered
+ORD-1391,2025-12-20,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,1,4650.23,0,4650.23,1385.87,4,3.9,Delivered
+ORD-1392,2025-12-20,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,2,11531.35,15,19603.3,2190.31,5,4.9,In Transit
+ORD-1393,2025-12-21,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,65230.59,5,247876.24,37738.3,3,5.0,Delivered
+ORD-1394,2025-12-21,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,5,5388.91,5,25597.32,6289.52,4,4.4,Delivered
+ORD-1395,2025-12-22,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,4,11779.91,5,44763.66,11585.47,8,5.0,Delivered
+ORD-1396,2025-12-22,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,5,5754.44,20,23017.76,4938.98,5,4.0,Delivered
+ORD-1397,2025-12-22,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2390.01,0,9560.04,3159.85,4,4.6,Delivered
+ORD-1398,2025-12-24,South,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,1,63126.45,5,59970.13,8310.5,5,4.9,Delivered
+ORD-1399,2025-12-25,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,62011.61,15,316259.21,20283.88,5,4.8,Delivered
+ORD-1400,2025-12-25,East,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,7,3127.28,15,18607.32,2657.83,4,4.0,Delivered
+ORD-1401,2025-12-25,West,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3165.42,0,18992.52,5050.19,1,4.2,Delivered
+ORD-1402,2025-12-25,East,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1262.01,5,1198.91,445.03,5,4.8,Delivered
+ORD-1403,2025-12-26,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,11836.39,10,31958.25,6513.44,3,3.6,Delivered
+ORD-1404,2025-12-27,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,3,15402.11,5,43896.01,9012.44,5,4.2,Delivered
+ORD-1405,2025-12-31,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,60826.88,0,425788.16,67016.81,4,5.0,Delivered
+ORD-1406,2026-01-01,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,59334.19,5,225469.92,25011.21,6,5.0,Delivered
+ORD-1407,2026-01-01,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,6,5377.28,0,32263.68,9406.97,2,4.7,Returned
+ORD-1408,2026-01-02,West,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,3,15009.29,5,42776.48,9531.49,6,5.0,In Transit
+ORD-1409,2026-01-03,North,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2440.89,15,8299.03,1970.85,6,5.0,Delivered
+ORD-1410,2026-01-04,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,1,2462.33,0,2462.33,926.47,6,4.0,Delivered
+ORD-1411,2026-01-05,South,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2674.62,5,5081.78,1311.22,4,4.1,Delivered
+ORD-1412,2026-01-05,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,7,15177.68,0,106243.76,32227.85,2,5.0,Returned
+ORD-1413,2026-01-05,North,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,7,2389.3,5,15888.84,4852.07,5,3.3,Delivered
+ORD-1414,2026-01-07,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3362.22,20,5379.55,744.21,3,4.3,Delivered
+ORD-1415,2026-01-07,East,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,1,23155.71,0,23155.71,6577.83,5,4.3,Delivered
+ORD-1416,2026-01-07,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,6,1233.36,10,6660.14,2128.76,3,3.9,Delivered
+ORD-1417,2026-01-09,East,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,2,22918.71,10,41253.68,4060.21,3,5.0,Delivered
+ORD-1418,2026-01-12,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,61771.59,5,410781.07,46874.75,3,4.0,Delivered
+ORD-1419,2026-01-13,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,59322.06,10,160169.56,1678.54,2,3.7,Delivered
+ORD-1420,2026-01-13,East,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,2,1203.37,10,2166.07,617.61,4,4.5,Delivered
+ORD-1421,2026-01-14,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,2,20902.0,5,39713.8,7019.49,4,4.8,Delivered
+ORD-1422,2026-01-14,East,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3315.36,0,3315.36,983.54,7,4.9,Delivered
+ORD-1423,2026-01-16,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,5,5417.43,5,25732.79,7513.62,6,4.9,Delivered
+ORD-1424,2026-01-16,South,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,3,5716.57,10,15434.74,4219.64,4,4.1,Delivered
+ORD-1425,2026-01-16,East,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,3,4649.49,0,13948.47,3890.63,4,4.4,In Transit
+ORD-1426,2026-01-19,West,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,3,2357.18,10,6364.39,1605.53,3,3.7,Delivered
+ORD-1427,2026-01-20,East,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1212.18,15,1030.35,258.75,8,4.6,Delivered
+ORD-1428,2026-01-21,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,1,16328.06,0,16328.06,4974.52,3,4.8,Delivered
+ORD-1429,2026-01-22,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2803.37,15,9531.46,2169.06,5,3.3,Delivered
+ORD-1430,2026-01-22,North,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,64215.22,10,346762.19,29355.07,1,4.2,Delivered
+ORD-1431,2026-01-23,North,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,7,16630.03,5,110589.7,30357.18,3,4.2,Delivered
+ORD-1432,2026-01-24,West,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,6,2454.47,0,14726.82,5615.72,2,4.3,Delivered
+ORD-1433,2026-01-24,South,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,5,24390.38,15,103659.12,12159.23,7,4.4,Delivered
+ORD-1434,2026-01-24,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,3,3190.23,5,9092.16,2069.99,4,3.9,Returned
+ORD-1435,2026-01-28,South,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,3,12707.94,10,34311.44,8266.89,4,4.1,Delivered
+ORD-1436,2026-01-28,East,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,1,2413.04,5,2292.39,662.88,4,4.7,Delivered
+ORD-1437,2026-01-29,West,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,64536.12,5,122618.63,21601.55,4,5.0,Delivered
+ORD-1438,2026-01-29,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2723.95,15,13892.14,2931.2,3,4.2,Delivered
+ORD-1439,2026-01-29,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1225.33,15,7290.71,2090.47,7,4.9,Delivered
+ORD-1440,2026-01-29,South,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,5,2529.2,15,10749.1,2973.26,1,5.0,Delivered
+ORD-1441,2026-01-30,North,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,1,12104.07,20,9683.26,955.93,2,4.0,In Transit
+ORD-1442,2026-01-30,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,3,4672.98,10,12617.05,2455.16,4,4.2,Delivered
+ORD-1443,2026-01-30,South,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,4,3142.95,15,10686.03,1539.41,5,4.1,Returned
+ORD-1444,2026-01-31,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,58980.54,0,176941.62,20582.74,3,4.1,In Transit
+ORD-1445,2026-02-02,East,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,6,15181.64,5,86535.35,21067.86,5,3.4,Returned
+ORD-1446,2026-02-05,East,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,5,3226.22,0,16131.1,3881.85,3,4.4,Delivered
+ORD-1447,2026-02-06,South,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14715.72,10,13244.15,2258.12,3,4.8,Delivered
+ORD-1448,2026-02-06,East,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,1,4569.18,15,3883.8,548.69,2,3.5,Delivered
+ORD-1449,2026-02-06,East,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3239.62,0,19437.72,5221.93,2,4.4,Delivered
+ORD-1450,2026-02-07,East,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,4,23208.94,0,92835.76,28187.37,3,4.6,Delivered
+ORD-1451,2026-02-08,North,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,1,5318.77,10,4786.89,1095.4,5,4.4,Delivered
+ORD-1452,2026-02-10,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,2,1199.88,10,2159.78,670.62,5,5.0,Delivered
+ORD-1453,2026-02-10,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3195.25,5,6070.98,1259.63,1,5.0,Delivered
+ORD-1454,2026-02-11,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,1,15066.85,0,15066.85,4344.89,4,4.2,Delivered
+ORD-1455,2026-02-12,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,2,14357.47,10,25843.45,4504.68,4,4.6,Delivered
+ORD-1456,2026-02-14,East,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,5,4456.51,5,21168.42,4696.38,3,4.3,Delivered
+ORD-1457,2026-02-16,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,1,22980.43,0,22980.43,6431.26,7,4.5,Delivered
+ORD-1458,2026-02-16,East,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,7,2299.74,0,16098.18,5449.49,4,3.7,Delivered
+ORD-1459,2026-02-17,East,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2797.38,0,13986.9,4776.78,4,5.0,Delivered
+ORD-1460,2026-02-17,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,6,5645.81,15,28793.63,5829.37,3,5.0,Delivered
+ORD-1461,2026-02-17,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,2,15093.61,5,28677.86,6842.65,6,4.2,Delivered
+ORD-1462,2026-02-19,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,65203.59,5,123886.82,26265.55,1,4.0,Delivered
+ORD-1463,2026-02-22,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,5,4408.6,0,22043.0,6264.03,6,3.7,Delivered
+ORD-1464,2026-02-22,West,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,6,24913.88,15,127060.79,10477.65,2,2.8,Delivered
+ORD-1465,2026-02-23,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,4,12400.96,5,47123.65,12921.82,9,4.0,Delivered
+ORD-1466,2026-02-24,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,7,14490.29,5,96360.43,21405.24,2,4.0,Delivered
+ORD-1467,2026-02-24,West,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2435.66,10,8768.38,2338.2,3,4.3,Delivered
+ORD-1468,2026-02-26,East,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,63988.63,0,383931.78,79664.08,4,5.0,Delivered
+ORD-1469,2026-02-27,South,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,2,5413.29,5,10285.25,2829.84,4,4.9,Delivered
+ORD-1470,2026-02-28,North,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,3,20990.29,10,56673.78,8128.57,5,4.4,Delivered
+ORD-1471,2026-02-28,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2895.13,10,13028.08,3959.87,4,3.8,Delivered
+ORD-1472,2026-03-01,South,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,4,4742.35,10,17072.46,3747.06,4,4.2,Returned
+ORD-1473,2026-03-01,South,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,64024.03,10,115243.25,9193.76,6,4.7,Delivered
+ORD-1474,2026-03-02,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,1,4621.46,0,4621.46,1232.47,4,4.5,Delivered
+ORD-1475,2026-03-02,West,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,4,12410.3,0,49641.2,15854.61,8,4.2,Delivered
+ORD-1476,2026-03-05,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2759.05,0,19313.35,6119.15,3,4.3,Delivered
+ORD-1477,2026-03-05,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,62252.48,0,373514.88,73299.28,6,4.6,Delivered
+ORD-1478,2026-03-05,East,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,3,23207.06,0,69621.18,12498.0,6,5.0,Delivered
+ORD-1479,2026-03-07,East,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,3,23944.11,0,71832.33,12865.77,7,5.0,Delivered
+ORD-1480,2026-03-08,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,7,15744.8,0,110213.6,26353.7,3,3.8,In Transit
+ORD-1481,2026-03-11,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,1,4637.16,5,4405.3,1039.78,3,4.1,In Transit
+ORD-1482,2026-03-11,West,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,2,15147.87,5,28780.95,7183.78,5,3.7,Delivered
+ORD-1483,2026-03-13,North,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,5,5425.41,0,27127.05,8725.13,6,4.4,Delivered
+ORD-1484,2026-03-13,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,4,15986.94,5,60750.37,14454.21,3,2.7,Delivered
+ORD-1485,2026-03-14,North,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2681.2,0,16087.2,5225.02,5,3.1,Delivered
+ORD-1486,2026-03-14,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,2,4557.4,10,8203.32,1810.73,7,3.4,Delivered
+ORD-1487,2026-03-18,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,5,5827.59,0,29137.95,9874.66,2,3.9,Delivered
+ORD-1488,2026-03-18,West,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1212.95,0,1212.95,432.8,5,3.7,Delivered
+ORD-1489,2026-03-22,West,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3263.71,0,6527.42,1886.69,6,3.6,Delivered
+ORD-1490,2026-03-22,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2873.12,0,20111.84,7282.08,3,3.8,Delivered
+ORD-1491,2026-03-23,East,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,24778.72,20,118937.86,8351.57,1,4.9,Delivered
+ORD-1492,2026-03-24,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14649.69,0,14649.69,3363.61,2,3.5,Delivered
+ORD-1493,2026-03-24,South,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,4,24969.77,0,99879.08,24646.66,6,3.7,Delivered
+ORD-1494,2026-03-25,East,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,7,22920.55,5,152421.66,23064.12,6,4.3,Delivered
+ORD-1495,2026-03-26,North,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,3,15214.17,5,43360.38,10426.52,4,3.5,Delivered
+ORD-1496,2026-03-27,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5646.86,10,10164.35,2612.78,2,3.7,Delivered
+ORD-1497,2026-03-27,North,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,3,4425.15,0,13275.45,3761.04,6,3.9,Delivered
+ORD-1498,2026-03-27,West,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,3,4427.83,20,10626.79,744.26,5,3.4,Delivered
+ORD-1499,2026-03-27,East,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,5,2465.89,0,12329.45,4476.89,4,3.9,Delivered
+ORD-1500,2026-03-27,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,3,5760.96,5,16418.74,5325.44,5,4.0,Delivered
+ORD-1501,2026-03-28,South,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3234.42,10,17465.87,3247.25,4,3.8,Delivered
+ORD-1502,2026-03-29,South,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,6,1222.25,0,7333.5,2704.08,4,4.3,Delivered
+ORD-1503,2026-03-29,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,6,22816.7,0,136900.2,37117.7,6,4.9,Delivered
+ORD-1504,2026-03-31,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5365.41,0,10730.82,3353.94,4,3.7,Delivered
+ORD-1505,2026-04-02,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,59821.05,5,284149.99,39405.21,1,5.0,Delivered
+ORD-1506,2026-04-02,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,7,16340.42,0,114382.94,31366.23,1,4.3,Delivered
+ORD-1507,2026-04-03,West,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,3,12375.58,5,35270.4,10218.22,6,4.2,Delivered
+ORD-1508,2026-04-07,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4496.46,5,17086.55,4599.51,5,5.0,Delivered
+ORD-1509,2026-04-08,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,7,14284.08,10,89989.7,14933.17,3,4.5,Delivered
+ORD-1510,2026-04-08,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,64096.49,0,384578.94,72071.87,7,4.4,Delivered
+ORD-1511,2026-04-09,North,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2832.25,0,16993.5,5928.21,6,5.0,Delivered
+ORD-1512,2026-04-10,West,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,2,4305.35,5,8180.16,1948.03,3,4.9,Returned
+ORD-1513,2026-04-10,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2709.6,15,9212.64,1601.81,4,3.5,Delivered
+ORD-1514,2026-04-13,West,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,1,22072.21,15,18761.38,1240.62,2,4.2,In Transit
+ORD-1515,2026-04-14,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,63213.28,0,126426.56,27040.33,1,3.6,Delivered
+ORD-1516,2026-04-15,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3158.41,0,6316.82,1452.24,3,5.0,Delivered
+ORD-1517,2026-04-15,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,1,24422.56,5,23201.43,4528.12,5,4.4,Delivered
+ORD-1518,2026-04-15,South,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,4,3276.54,0,13106.16,3674.32,7,5.0,Delivered
+ORD-1519,2026-04-16,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2850.28,10,17956.76,5141.93,4,3.9,Delivered
+ORD-1520,2026-04-16,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,2,24268.42,0,48536.84,11578.63,3,4.4,Delivered
+ORD-1521,2026-04-17,North,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,4,25360.26,0,101441.04,27921.14,3,3.9,Delivered
+ORD-1522,2026-04-17,East,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,3,2365.49,0,7096.47,2440.45,4,4.2,Delivered
+ORD-1523,2026-04-18,West,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,6,2295.21,10,12394.13,3250.4,2,2.9,Delivered
+ORD-1524,2026-04-18,West,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,4,14256.36,5,54174.17,9307.31,4,4.3,Returned
+ORD-1525,2026-04-20,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2662.3,5,17704.3,4803.98,3,4.4,Delivered
+ORD-1526,2026-04-21,South,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,6,1140.13,0,6840.78,2165.58,3,3.8,Delivered
+ORD-1527,2026-04-22,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3272.08,10,2944.87,509.6,4,4.8,Delivered
+ORD-1528,2026-04-22,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2349.7,10,8458.92,2333.32,3,3.8,Delivered
+ORD-1529,2026-04-22,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,5,5706.17,0,28530.85,9737.29,5,4.3,Delivered
+ORD-1530,2026-04-23,East,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,5,2347.37,5,11150.01,3489.37,3,5.0,Delivered
+ORD-1531,2026-04-27,North,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,2,24826.22,0,49652.44,11840.86,7,3.8,Delivered
+ORD-1532,2026-04-27,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,63110.31,10,397594.95,27697.67,7,3.5,Delivered
+ORD-1533,2026-04-27,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5677.48,5,10787.21,3595.7,4,4.4,Delivered
+ORD-1534,2026-04-28,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,65440.88,5,186506.51,37729.69,3,4.5,Delivered
+ORD-1535,2026-04-29,South,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,5,2383.68,5,11322.48,3349.31,5,4.8,Delivered
+ORD-1536,2026-04-30,East,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,6,22008.11,0,132048.66,28297.19,5,3.7,Delivered
+ORD-1537,2026-04-30,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,11669.3,0,58346.5,16159.52,8,5.0,Delivered
+ORD-1538,2026-05-01,West,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,5,5703.47,0,28517.35,10169.08,1,4.7,Delivered
+ORD-1539,2026-05-02,East,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1214.18,0,8499.26,3406.69,5,4.5,Delivered
+ORD-1540,2026-05-03,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,59708.07,10,107474.53,5325.9,4,4.7,Delivered
+ORD-1541,2026-05-03,South,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,3,14252.72,5,40620.25,8721.91,4,4.1,Delivered
+ORD-1542,2026-05-03,West,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,7,4514.69,0,31602.83,8747.22,3,3.9,Delivered
+ORD-1543,2026-05-05,South,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3233.24,0,6466.48,1650.07,5,4.7,Delivered
+ORD-1544,2026-05-08,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2910.06,0,20370.42,7632.1,6,4.8,In Transit
+ORD-1545,2026-05-09,West,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1244.68,5,4729.78,1735.43,5,4.7,Delivered
+ORD-1546,2026-05-10,West,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,6,24135.11,10,130329.59,13923.37,7,4.1,Returned
+ORD-1547,2026-05-10,South,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,3,2440.05,0,7320.15,2414.04,5,4.0,Delivered
+ORD-1548,2026-05-11,West,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,7,22669.09,0,158683.63,42368.75,5,4.7,Delivered
+ORD-1549,2026-05-12,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,12384.29,0,61921.45,19138.03,1,3.9,Returned
+ORD-1550,2026-05-13,East,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1197.85,10,1078.06,305.03,5,4.1,Delivered
+ORD-1551,2026-05-13,South,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,2,21436.81,0,42873.62,9927.93,7,5.0,Delivered
+ORD-1552,2026-05-15,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1202.6,5,5712.35,1927.35,5,4.3,Delivered
+ORD-1553,2026-05-16,North,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,62772.47,10,282476.12,31091.12,5,4.2,Delivered
+ORD-1554,2026-05-19,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,3,21723.14,0,65169.42,13140.92,4,4.2,Delivered
+ORD-1555,2026-05-23,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2808.92,15,4775.16,924.64,3,3.3,Delivered
+ORD-1556,2026-05-24,East,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,1,16765.17,0,16765.17,5233.18,6,5.0,Delivered
+ORD-1557,2026-05-25,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,59092.95,5,336829.81,36935.29,5,5.0,In Transit
+ORD-1558,2026-05-25,West,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,63359.64,10,285118.38,22294.98,7,5.0,Delivered
+ORD-1559,2026-05-25,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2797.29,0,13986.45,5077.08,6,4.8,Delivered
+ORD-1560,2026-05-26,North,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,2,4624.52,5,8786.59,2534.86,5,4.4,Delivered
+ORD-1561,2026-05-27,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,3,14808.36,0,44425.08,12177.72,3,3.2,Delivered
+ORD-1562,2026-05-28,East,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,6,25256.77,10,136386.56,24877.79,4,3.9,Returned
+ORD-1563,2026-05-28,West,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1181.47,10,7443.26,2392.36,3,3.9,Delivered
+ORD-1564,2026-05-28,North,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,6,4629.94,5,26390.66,6522.12,6,3.7,Returned
+ORD-1565,2026-05-28,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,11543.33,0,57716.65,15735.41,6,4.4,Delivered
+ORD-1566,2026-05-29,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,7,11504.7,20,64426.32,5303.76,1,3.6,Delivered
+ORD-1567,2026-05-29,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,61915.45,0,433408.15,86175.47,4,4.2,Delivered
+ORD-1568,2026-05-29,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2908.25,5,11051.35,3873.59,8,3.8,Delivered
+ORD-1569,2026-05-31,South,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,4,23941.37,0,95765.48,22375.66,6,4.2,Delivered
+ORD-1570,2026-06-01,North,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,4,24577.59,5,93394.84,17531.42,5,4.0,In Transit
+ORD-1571,2026-06-01,East,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,7,2540.82,0,17785.74,6562.13,7,4.3,In Transit
+ORD-1572,2026-06-02,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2675.01,0,13375.05,4255.46,4,4.3,Delivered
+ORD-1573,2026-06-03,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2709.12,5,5147.33,1484.49,3,4.2,Delivered
+ORD-1574,2026-06-03,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,1,4388.01,0,4388.01,1261.46,6,4.3,Delivered
+ORD-1575,2026-06-03,East,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,1,16105.2,10,14494.68,2964.66,6,4.1,Delivered
+ORD-1576,2026-06-06,East,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,1,15034.35,15,12779.2,2181.43,1,4.2,Delivered
+ORD-1577,2026-06-07,North,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,4,16420.57,5,62398.17,14424.95,8,4.2,Delivered
+ORD-1578,2026-06-07,East,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,64812.98,0,129625.96,28072.56,2,4.0,Delivered
+ORD-1579,2026-06-07,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,12139.99,15,51594.96,8029.18,6,5.0,Delivered
+ORD-1580,2026-06-08,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,5,15690.35,5,74529.16,16766.8,3,3.6,Delivered
+ORD-1581,2026-06-08,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,7,12142.54,20,67998.22,11510.76,5,4.4,Delivered
+ORD-1582,2026-06-08,North,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14569.76,20,11655.81,897.96,3,3.6,Delivered
+ORD-1583,2026-06-09,South,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,4,11548.0,0,46192.0,13030.7,5,5.0,Delivered
+ORD-1584,2026-06-09,East,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,2,25333.56,0,50667.12,13264.27,6,4.2,Returned
+ORD-1585,2026-06-09,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,62469.75,0,312348.75,50772.49,6,4.2,Delivered
+ORD-1586,2026-06-09,North,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,23207.73,5,132284.06,22158.21,3,4.6,Delivered
+ORD-1587,2026-06-12,West,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3303.22,15,5615.47,1049.75,4,3.7,Delivered
+ORD-1588,2026-06-13,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,6,4535.02,15,23128.6,3740.55,3,4.4,Returned
+ORD-1589,2026-06-14,West,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,7,15269.37,10,96197.03,19927.03,4,4.0,Delivered
+ORD-1590,2026-06-15,North,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,61387.11,0,245548.44,48823.51,3,4.4,Delivered
+ORD-1591,2026-06-15,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3108.65,20,14921.52,653.88,7,4.9,Delivered
+ORD-1592,2026-06-16,South,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2756.13,0,19292.91,5789.15,3,4.2,Delivered
+ORD-1593,2026-06-16,West,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,5,21073.7,0,105368.5,23070.19,2,4.3,Delivered
+ORD-1594,2026-06-19,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,3,16219.09,10,43791.54,8758.91,5,5.0,In Transit
+ORD-1595,2026-06-22,North,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,62043.89,10,335037.01,16985.33,3,4.2,Delivered
+ORD-1596,2026-06-23,North,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,1,21947.86,0,21947.86,5423.12,3,4.5,Delivered
+ORD-1597,2026-06-23,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,60469.3,5,114891.67,14796.39,2,4.1,Delivered
+ORD-1598,2026-06-24,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,61493.21,0,430452.47,61831.32,7,4.8,Delivered
+ORD-1599,2026-06-25,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,4,5249.17,15,17847.18,3282.74,5,4.8,Delivered
+ORD-1600,2026-06-26,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5554.18,0,11108.36,3548.58,5,4.9,Delivered
+ORD-1601,2026-06-27,West,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,4,2435.76,10,8768.74,2296.96,6,3.7,Delivered
+ORD-1602,2026-06-27,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,7,5812.61,10,36619.44,9281.12,6,4.5,In Transit
+ORD-1603,2026-06-28,West,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,5,12176.35,0,60881.75,17986.1,1,2.7,Delivered
+ORD-1604,2026-06-28,South,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1240.31,0,8682.17,3370.84,3,4.0,Delivered
+ORD-1605,2026-06-28,North,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,2,21118.22,0,42236.44,8948.75,5,4.1,In Transit
+ORD-1606,2026-06-29,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,2,12637.59,0,25275.18,8316.68,4,5.0,Delivered
+ORD-1607,2026-06-30,South,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2693.36,5,7676.08,2209.95,3,5.0,Delivered
+ORD-1608,2026-06-30,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,1,4410.05,5,4189.55,1035.81,5,4.8,Delivered
+ORD-1609,2026-07-01,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,2,4710.09,10,8478.16,2114.02,6,4.7,Returned
+ORD-1610,2026-07-02,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,6,13979.45,10,75489.03,11893.28,3,4.2,Delivered
+ORD-1611,2026-07-03,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,1,14738.59,0,14738.59,3604.25,1,3.8,Delivered
+ORD-1612,2026-07-04,West,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,5,2410.01,0,12050.05,4037.94,6,5.0,Delivered
+ORD-1613,2026-07-04,East,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,60021.06,5,228080.03,24110.42,8,2.9,Delivered
+ORD-1614,2026-07-06,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,12618.02,0,37854.06,13188.67,6,4.8,Delivered
+ORD-1615,2026-07-07,East,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,7,5452.76,15,32443.92,7263.39,5,4.2,In Transit
+ORD-1616,2026-07-07,South,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,2,22717.02,10,40890.64,5859.13,2,4.7,Delivered
+ORD-1617,2026-07-08,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,3,4329.53,15,11040.3,1296.94,4,3.3,Delivered
+ORD-1618,2026-07-08,South,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2917.0,10,13126.5,3704.81,5,4.0,Delivered
+ORD-1619,2026-07-09,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,4,5818.36,10,20946.1,5787.15,7,4.1,Delivered
+ORD-1620,2026-07-09,South,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,2,12677.64,0,25355.28,8604.86,10,4.7,Delivered
+ORD-1621,2026-07-09,West,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,4,5315.26,10,19134.94,4078.96,4,4.4,Delivered
+ORD-1622,2026-07-09,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,12472.09,0,62360.45,19267.85,4,4.0,Delivered
+ORD-1623,2026-07-10,South,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1220.65,20,976.52,253.42,4,5.0,Delivered
+ORD-1624,2026-07-10,South,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,3,16077.14,5,45819.85,11265.42,3,4.9,Delivered
+ORD-1625,2026-07-11,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,7,4727.44,0,33092.08,9882.81,3,4.1,Delivered
+ORD-1626,2026-07-11,South,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1207.47,5,4588.39,1676.69,3,3.9,Delivered
+ORD-1627,2026-07-12,West,Enterprise,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,64491.11,5,122533.11,19846.71,5,5.0,Delivered
+ORD-1628,2026-07-13,North,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,12137.45,10,32771.12,6820.89,2,5.0,Delivered
+ORD-1629,2026-07-13,West,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,5,5617.51,0,28087.55,9466.6,4,4.2,Delivered
+ORD-1630,2026-07-13,East,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,3,2522.53,0,7567.59,2944.22,7,3.5,Delivered
+ORD-1631,2026-07-13,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,62350.68,0,311753.4,55080.21,2,4.1,In Transit
+ORD-1632,2026-07-15,West,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,5,24811.87,5,117856.38,22312.74,7,3.9,Delivered
+ORD-1633,2026-07-17,South,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1229.49,5,1168.02,429.61,1,4.4,Delivered
+ORD-1634,2026-07-17,South,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,3,20917.15,5,59613.88,7467.23,4,3.5,Delivered
+ORD-1635,2026-07-18,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,4,3250.42,5,12351.6,2673.57,6,3.2,Delivered
+ORD-1636,2026-07-19,South,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,2,12220.33,0,24440.66,6943.37,3,3.8,Delivered
+ORD-1637,2026-07-19,North,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2865.38,0,8596.14,3022.84,6,4.7,Returned
+ORD-1638,2026-07-19,East,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,6,4276.23,0,25657.38,5667.27,4,4.1,Delivered
+ORD-1639,2026-07-19,South,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,2,15780.84,10,28405.51,5283.64,2,3.7,In Transit
+ORD-1640,2026-07-20,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,2,4462.67,0,8925.34,2628.35,4,5.0,Returned
+ORD-1641,2026-07-20,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,6,4321.64,0,25929.84,6672.05,7,4.9,Delivered
+ORD-1642,2026-07-22,North,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,5,14979.82,5,71154.14,14420.61,3,4.7,Delivered
+ORD-1643,2026-07-23,East,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,2,15443.39,0,30886.78,8446.72,4,4.4,Delivered
+ORD-1644,2026-07-23,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,2,16519.52,0,33039.04,9743.88,3,4.6,Delivered
+ORD-1645,2026-07-24,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,1,4733.83,5,4497.14,1321.55,4,4.4,Delivered
+ORD-1646,2026-07-25,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,6,5342.88,10,28851.55,6473.06,4,4.8,Delivered
+ORD-1647,2026-07-25,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,2,4291.27,0,8582.54,2228.88,1,3.7,Delivered
+ORD-1648,2026-07-26,East,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,5,4760.73,5,22613.47,5821.54,6,4.4,Delivered
+ORD-1649,2026-07-26,West,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,5,3092.53,5,14689.52,2664.5,3,3.5,In Transit
+ORD-1650,2026-07-26,North,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,4,2437.02,5,9260.68,3132.95,5,4.7,Delivered
+ORD-1651,2026-07-26,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3052.35,5,17398.39,3604.9,1,4.1,Delivered
+ORD-1652,2026-07-28,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,7,4708.04,0,32956.28,10220.8,7,2.8,Delivered
+ORD-1653,2026-07-28,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,1,5685.42,0,5685.42,1843.94,3,4.8,Delivered
+ORD-1654,2026-07-29,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5386.49,0,10772.98,3020.32,6,5.0,Delivered
+ORD-1655,2026-08-01,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,1,16155.58,10,14540.02,2632.81,6,3.6,Delivered
+ORD-1656,2026-08-03,West,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,3,2442.79,5,6961.95,2072.73,4,4.3,Delivered
+ORD-1657,2026-08-04,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,64961.59,0,129923.18,26623.09,4,4.3,Returned
+ORD-1658,2026-08-07,East,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,2,2532.83,0,5065.66,1866.68,5,4.6,Delivered
+ORD-1659,2026-08-08,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,4,5358.1,10,19289.16,4741.62,4,5.0,Delivered
+ORD-1660,2026-08-09,South,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,3,2906.82,0,8720.46,2959.25,7,4.9,Delivered
+ORD-1661,2026-08-10,South,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,4,21372.92,10,76942.51,10062.98,4,2.9,Delivered
+ORD-1662,2026-08-10,South,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,3,2416.83,5,6887.97,2107.79,5,3.5,Delivered
+ORD-1663,2026-08-10,East,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3349.05,10,3014.15,731.52,8,3.9,Delivered
+ORD-1664,2026-08-10,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,59491.98,10,267713.91,8240.93,5,4.2,Delivered
+ORD-1665,2026-08-11,South,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,1,21554.54,0,21554.54,5147.77,7,4.6,In Transit
+ORD-1666,2026-08-12,East,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,59129.22,0,354775.32,45551.59,3,4.9,Delivered
+ORD-1667,2026-08-12,North,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,1,11451.11,5,10878.55,2634.69,8,4.2,Delivered
+ORD-1668,2026-08-13,South,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,1,2291.34,0,2291.34,760.51,6,4.0,Delivered
+ORD-1669,2026-08-14,South,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2699.07,0,10796.28,3344.95,1,3.9,In Transit
+ORD-1670,2026-08-14,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,1,4702.72,5,4467.58,1138.6,2,4.3,Delivered
+ORD-1671,2026-08-14,South,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,2,5529.31,5,10505.69,2967.08,5,4.7,Delivered
+ORD-1672,2026-08-15,South,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,2,1183.44,5,2248.54,787.72,4,4.1,Delivered
+ORD-1673,2026-08-15,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,11906.82,15,30362.39,6127.63,7,4.0,Delivered
+ORD-1674,2026-08-15,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2926.81,0,20487.67,7808.4,4,4.1,Delivered
+ORD-1675,2026-08-15,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,1,12269.68,10,11042.71,2801.09,7,4.3,Delivered
+ORD-1676,2026-08-18,South,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,4,21963.04,0,87852.16,18113.33,4,3.6,Delivered
+ORD-1677,2026-08-20,North,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,4,3192.98,0,12771.92,3676.89,4,4.2,Delivered
+ORD-1678,2026-08-20,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,12146.22,0,60731.1,20323.18,2,3.3,Delivered
+ORD-1679,2026-08-21,East,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,1,24430.62,0,24430.62,4781.14,8,5.0,Delivered
+ORD-1680,2026-08-21,West,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,2,12120.79,10,21817.42,5103.68,2,4.5,Delivered
+ORD-1681,2026-08-22,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,60731.26,5,403862.88,58915.89,5,4.7,Delivered
+ORD-1682,2026-08-23,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2693.77,5,15354.49,4279.26,5,5.0,Returned
+ORD-1683,2026-08-24,East,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,3,4761.2,0,14283.6,4513.55,4,3.6,Delivered
+ORD-1684,2026-08-24,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,61098.22,5,290216.54,42194.81,6,4.0,Delivered
+ORD-1685,2026-08-25,South,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2808.91,5,5336.93,1714.96,3,4.0,In Transit
+ORD-1686,2026-08-26,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,64503.59,10,116106.46,9523.25,1,4.8,Delivered
+ORD-1687,2026-08-27,East,Enterprise,Computers,Mechanical Keyboard,NovaPC Corp,5,5275.56,0,26377.8,7752.24,3,3.6,Delivered
+ORD-1688,2026-08-27,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,3,4311.49,0,12934.47,3141.1,6,4.1,In Transit
+ORD-1689,2026-08-28,South,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,3,22514.05,0,67542.15,16162.38,5,4.8,Returned
+ORD-1690,2026-08-29,South,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,61752.65,10,333464.31,33079.54,7,4.2,In Transit
+ORD-1691,2026-08-30,East,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,7,2672.45,5,17771.79,4985.06,5,4.4,Delivered
+ORD-1692,2026-08-31,North,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1147.92,10,3099.38,809.35,3,4.3,Delivered
+ORD-1693,2026-08-31,South,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,59947.4,0,179842.2,32455.4,4,3.9,Delivered
+ORD-1694,2026-09-01,West,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2679.85,5,15275.14,4184.39,7,5.0,Delivered
+ORD-1695,2026-09-01,South,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,5,5285.99,0,26429.95,7799.97,7,4.3,Delivered
+ORD-1696,2026-09-02,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2735.39,0,16412.34,5173.55,4,4.3,Delivered
+ORD-1697,2026-09-02,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,1,16343.7,10,14709.33,2625.36,6,4.2,Delivered
+ORD-1698,2026-09-04,East,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,3,11797.66,10,31853.68,6850.9,5,4.1,Delivered
+ORD-1699,2026-09-06,East,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,63518.34,10,171499.52,22624.26,3,3.7,Delivered
+ORD-1700,2026-09-08,South,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1271.92,0,3815.76,1496.59,5,4.1,Delivered
+ORD-1701,2026-09-09,West,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,7,3293.6,10,20749.68,4418.22,4,3.8,Delivered
+ORD-1702,2026-09-13,South,Small Business,Home Appliances,Air Purifier HEPA,PureAir Systems,3,14393.95,0,43181.85,11329.05,5,4.6,Delivered
+ORD-1703,2026-09-14,South,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,6,2406.88,0,14441.28,5250.99,4,4.5,Delivered
+ORD-1704,2026-09-16,East,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,4,2482.16,5,9432.21,3072.34,4,4.2,In Transit
+ORD-1705,2026-09-18,North,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,4,24746.9,5,94038.22,17106.93,5,4.3,Delivered
+ORD-1706,2026-09-22,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,2,63524.04,0,127048.08,29379.84,3,4.7,Delivered
+ORD-1707,2026-09-23,North,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,7,5638.73,5,37497.55,11007.97,4,4.4,Delivered
+ORD-1708,2026-09-24,West,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,2,2363.08,5,4489.85,1428.48,1,4.4,Delivered
+ORD-1709,2026-09-25,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,1,1267.3,0,1267.3,519.33,5,3.7,Delivered
+ORD-1710,2026-09-26,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,1,59288.15,15,50394.93,-2938.75,3,4.2,Delivered
+ORD-1711,2026-09-26,West,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,6,23178.31,20,111255.89,2045.48,5,3.7,Delivered
+ORD-1712,2026-09-27,East,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3062.6,0,3062.6,685.03,3,3.6,Delivered
+ORD-1713,2026-09-27,North,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2880.2,0,17281.2,6130.45,4,4.9,Delivered
+ORD-1714,2026-09-27,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,62002.59,10,223209.32,13124.34,4,3.9,Delivered
+ORD-1715,2026-09-29,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4651.62,5,17676.16,4798.8,6,4.3,Delivered
+ORD-1716,2026-09-30,West,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2963.9,10,10670.04,3393.17,4,4.4,Delivered
+ORD-1717,2026-09-30,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,7,14259.21,10,89833.02,10978.98,5,4.3,Delivered
+ORD-1718,2026-10-02,West,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,7,5658.26,10,35647.04,9361.52,2,4.7,Delivered
+ORD-1719,2026-10-03,North,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,5,11709.77,10,52693.96,10437.9,3,4.8,Delivered
+ORD-1720,2026-10-03,East,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,2,4620.82,10,8317.48,1598.08,3,5.0,Delivered
+ORD-1721,2026-10-05,East,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2388.36,0,9553.44,3470.08,6,2.8,Delivered
+ORD-1722,2026-10-05,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,5,24983.3,0,124916.5,34457.45,2,4.1,Delivered
+ORD-1723,2026-10-08,East,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,1,16245.61,0,16245.61,4062.54,3,5.0,Delivered
+ORD-1724,2026-10-12,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,2,5531.42,10,9956.56,2293.3,2,4.8,Delivered
+ORD-1725,2026-10-13,West,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,5,61997.5,15,263489.38,5445.85,4,5.0,Delivered
+ORD-1726,2026-10-13,East,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,4,4367.99,10,15724.76,3107.33,6,4.5,Delivered
+ORD-1727,2026-10-14,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,6,2319.06,5,13218.64,4231.67,4,3.1,Delivered
+ORD-1728,2026-10-15,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,4,15746.24,10,56686.46,10673.7,6,4.3,Delivered
+ORD-1729,2026-10-16,East,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,4,14130.74,15,48044.52,5162.12,4,4.1,Delivered
+ORD-1730,2026-10-16,West,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4729.86,0,18919.44,6341.72,4,5.0,Delivered
+ORD-1731,2026-10-17,South,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,1,11947.04,0,11947.04,3564.83,5,4.7,Delivered
+ORD-1732,2026-10-17,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1202.5,0,4810.0,1894.25,2,4.0,Delivered
+ORD-1733,2026-10-18,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4476.22,5,17009.64,4315.97,5,3.5,Delivered
+ORD-1734,2026-10-19,North,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1256.53,0,6282.65,2683.63,5,5.0,Returned
+ORD-1735,2026-10-19,North,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,62671.55,10,169213.19,12754.6,4,4.9,In Transit
+ORD-1736,2026-10-19,West,Enterprise,Home Appliances,Robot Vacuum,SmartHome Labs,7,22558.3,10,142117.29,26253.25,4,4.1,Delivered
+ORD-1737,2026-10-20,North,Enterprise,Electronics,Bluetooth Speaker,AudioTech Ltd,2,3208.69,10,5775.64,850.24,4,4.4,Delivered
+ORD-1738,2026-10-20,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,2,4280.01,5,8132.02,1639.97,5,4.5,Delivered
+ORD-1739,2026-10-21,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,65418.97,10,412139.51,63178.07,3,4.3,Delivered
+ORD-1740,2026-10-21,North,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,3,15682.67,0,47048.01,11156.2,5,4.4,Delivered
+ORD-1741,2026-10-21,West,Enterprise,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2747.74,10,14837.8,4182.59,3,5.0,In Transit
+ORD-1742,2026-10-24,South,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2923.64,0,5847.28,2184.8,4,3.6,Delivered
+ORD-1743,2026-10-24,North,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1254.61,5,5959.4,2285.47,3,3.7,In Transit
+ORD-1744,2026-10-25,North,Enterprise,Home Appliances,Espresso Maker,SmartHome Labs,4,15446.72,0,61786.88,14264.23,7,4.5,Delivered
+ORD-1745,2026-10-25,South,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,6,3164.17,0,18985.02,5057.6,2,3.7,Delivered
+ORD-1746,2026-10-26,South,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,4,59646.7,0,238586.8,35376.84,6,3.6,Delivered
+ORD-1747,2026-10-27,South,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,6,12339.47,0,74036.82,22853.52,5,4.3,Delivered
+ORD-1748,2026-10-27,South,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,5,4554.33,10,20494.48,3896.64,3,4.6,Delivered
+ORD-1749,2026-10-27,North,Enterprise,Accessories,Laptop Backpack,VoltEdge Gear,5,2417.08,0,12085.4,4444.83,2,4.5,Returned
+ORD-1750,2026-10-27,North,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,1,3104.92,20,2483.94,122.19,3,4.6,Delivered
+ORD-1751,2026-10-28,South,Consumer,Accessories,USB-C Fast Charger,VoltEdge Gear,3,1181.75,0,3545.25,1332.65,8,4.3,Delivered
+ORD-1752,2026-10-28,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,6,11739.68,5,66916.18,14006.85,5,3.7,Delivered
+ORD-1753,2026-10-29,South,Consumer,Home Appliances,Robot Vacuum,SmartHome Labs,7,22384.93,0,156694.51,37195.34,2,3.7,Delivered
+ORD-1754,2026-10-29,East,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,7,2351.44,10,14814.07,3832.97,5,4.2,Delivered
+ORD-1755,2026-10-30,South,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,3,2322.73,10,6271.37,1585.16,5,4.7,In Transit
+ORD-1756,2026-11-03,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,2,2441.05,5,4638.0,1540.49,6,3.9,In Transit
+ORD-1757,2026-11-04,South,Consumer,Computers,27-inch 4K Monitor,VisionDisplay Co,5,24097.59,5,114463.55,16888.62,6,3.8,Returned
+ORD-1758,2026-11-05,North,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,6,16771.16,20,80501.57,9272.33,3,4.3,Delivered
+ORD-1759,2026-11-05,North,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,4,2843.64,10,10237.1,2633.18,4,3.7,Delivered
+ORD-1760,2026-11-05,West,Small Business,Electronics,Smartwatch Pro,PulseWear Inc,6,12593.95,10,68007.33,19053.37,2,4.7,In Transit
+ORD-1761,2026-11-07,East,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4466.57,0,17866.28,5368.12,5,3.8,Delivered
+ORD-1762,2026-11-08,South,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,7,14375.58,0,100629.06,23175.63,5,4.3,Delivered
+ORD-1763,2026-11-08,West,Consumer,Electronics,Smartwatch Pro,PulseWear Inc,5,11979.76,20,47919.04,6486.5,1,5.0,Delivered
+ORD-1764,2026-11-09,North,Small Business,Computers,Mechanical Keyboard,NovaPC Corp,1,5739.41,5,5452.44,1617.33,7,5.0,Delivered
+ORD-1765,2026-11-10,East,Small Business,Electronics,Bluetooth Speaker,AudioTech Ltd,7,3322.27,0,23255.89,6364.41,4,4.5,Delivered
+ORD-1766,2026-11-12,East,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,6,63834.67,0,383008.02,82448.41,3,3.9,Delivered
+ORD-1767,2026-11-12,West,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,3,2357.06,10,6364.06,1734.8,5,3.5,Delivered
+ORD-1768,2026-11-12,West,Small Business,Electronics,Wireless Headphones,AudioTech Ltd,6,4553.68,0,27322.08,8569.44,9,4.3,Delivered
+ORD-1769,2026-11-13,North,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,5,14673.0,5,69696.75,16462.51,6,3.6,Delivered
+ORD-1770,2026-11-13,North,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,2,2536.44,15,4311.95,1260.12,5,4.1,Delivered
+ORD-1771,2026-11-13,West,Consumer,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,61137.65,0,183412.95,34809.57,5,4.9,Delivered
+ORD-1772,2026-11-13,West,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,3,16675.45,5,47525.03,12572.52,1,4.2,Delivered
+ORD-1773,2026-11-14,East,Consumer,Electronics,Bluetooth Speaker,AudioTech Ltd,4,3074.52,0,12298.08,2866.2,4,5.0,Delivered
+ORD-1774,2026-11-14,North,Enterprise,Electronics,Wireless Headphones,AudioTech Ltd,5,4702.52,0,23512.6,7000.6,9,4.2,Delivered
+ORD-1775,2026-11-15,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,4,1251.28,0,5005.12,1965.55,6,4.4,Delivered
+ORD-1776,2026-11-15,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,2,2738.83,5,5203.78,1595.78,6,4.3,Delivered
+ORD-1777,2026-11-18,South,Enterprise,Home Appliances,Air Purifier HEPA,PureAir Systems,6,13941.28,10,75282.91,6950.38,4,3.3,Delivered
+ORD-1778,2026-11-18,West,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,7,11701.06,10,73716.68,16658.67,5,4.6,Delivered
+ORD-1779,2026-11-18,East,Consumer,Accessories,Laptop Backpack,VoltEdge Gear,4,2413.58,5,9171.6,2787.02,1,4.0,Delivered
+ORD-1780,2026-11-19,North,Consumer,Home Appliances,Air Purifier HEPA,PureAir Systems,4,15161.78,0,60647.12,17152.57,4,3.4,Delivered
+ORD-1781,2026-11-20,North,Consumer,Accessories,Ergonomic Mouse,VisionDisplay Co,6,2694.11,5,15356.43,4494.6,5,3.7,Delivered
+ORD-1782,2026-11-20,East,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,6,5337.61,0,32025.66,8616.9,5,4.8,Delivered
+ORD-1783,2026-11-20,West,Consumer,Computers,Mechanical Keyboard,NovaPC Corp,6,5439.66,0,32637.96,10618.18,3,4.0,Delivered
+ORD-1784,2026-11-21,East,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,6,4565.97,10,24656.24,5192.42,4,5.0,Delivered
+ORD-1785,2026-11-21,East,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,5,2860.01,0,14300.05,5044.93,5,4.6,Delivered
+ORD-1786,2026-11-22,North,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,3,65026.07,5,185324.3,26840.22,7,4.0,Delivered
+ORD-1787,2026-11-24,East,Small Business,Accessories,Laptop Backpack,VoltEdge Gear,2,2510.54,0,5021.08,2011.2,2,4.8,Delivered
+ORD-1788,2026-11-24,North,Small Business,Accessories,Ergonomic Mouse,VisionDisplay Co,1,2718.65,0,2718.65,932.9,6,3.8,Delivered
+ORD-1789,2026-11-27,North,Small Business,Home Appliances,Espresso Maker,SmartHome Labs,6,15249.89,10,82349.41,12831.28,3,4.7,Delivered
+ORD-1790,2026-11-29,West,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,6,16936.46,0,101618.76,34035.0,6,3.5,Delivered
+ORD-1791,2026-11-30,West,Consumer,Home Appliances,Espresso Maker,SmartHome Labs,6,16072.06,5,91610.74,22897.24,7,4.4,Delivered
+ORD-1792,2026-12-02,East,Enterprise,Accessories,USB-C Fast Charger,VoltEdge Gear,5,1158.54,0,5792.7,2012.02,5,3.8,Delivered
+ORD-1793,2026-12-04,South,Small Business,Home Appliances,Robot Vacuum,SmartHome Labs,4,21804.89,15,74136.63,6445.18,5,4.5,Delivered
+ORD-1794,2026-12-05,South,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4638.86,0,18555.44,5596.92,4,4.7,Delivered
+ORD-1795,2026-12-06,North,Enterprise,Electronics,Smartwatch Pro,PulseWear Inc,1,11774.35,0,11774.35,3441.58,1,3.4,Delivered
+ORD-1796,2026-12-06,North,Small Business,Accessories,USB-C Fast Charger,VoltEdge Gear,7,1183.79,5,7872.2,2617.12,2,4.2,Delivered
+ORD-1797,2026-12-08,East,Small Business,Computers,Ultrabook Laptop 14-inch,NovaPC Corp,7,65265.71,0,456859.97,111353.17,6,3.5,Delivered
+ORD-1798,2026-12-09,North,Small Business,Computers,27-inch 4K Monitor,VisionDisplay Co,3,24904.77,20,59771.45,853.26,5,4.6,Delivered
+ORD-1799,2026-12-09,North,Consumer,Electronics,Wireless Headphones,AudioTech Ltd,4,4566.19,0,18264.76,5342.33,7,3.7,Delivered
+ORD-1800,2026-12-10,East,Enterprise,Computers,27-inch 4K Monitor,VisionDisplay Co,4,24810.38,10,89317.37,14488.54,5,5.0,Delivered

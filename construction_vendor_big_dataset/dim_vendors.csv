@@ -1,0 +1,251 @@
+Vendor_ID,Vendor_Name,Primary_Category,Vendor_Tier,City,State,Region,GSTIN,Payment_Terms_Days,ISO_9001_Certified,MSME_Registered,Onboarding_Date,Risk_Rating,Vendor_Status,Annual_Capacity_INR_Cr
+VND-0001,Deccan Logistics & Rentals,HVAC & Fire Fighting,Tier-1 Strategic,Jaipur,Rajasthan,North,08FINCK4733V1Z1,45,Yes,Yes,2024-04-15,Low,Active,109.49
+VND-0002,Kulkarni Engineering Works,"Tiles, Marble & Flooring",Tier-3 Standard,Surat,Gujarat,West,24VKQOH9375F1Z1,60,No,No,2024-11-16,Medium,Active,14.7
+VND-0003,Reliable Associates,Steel & TMT Bars,Tier-2 Preferred,Chennai,Tamil Nadu,South,33TQXLA1182L1Z2,45,No,No,2022-07-01,Medium,Active,33.04
+VND-0004,Deccan Systems Pvt Ltd,Steel & TMT Bars,Tier-2 Preferred,Hyderabad,Telangana,South,36XDWFD3470D1Z4,15,No,No,2022-08-13,Medium,Active,18.04
+VND-0005,Metro BuildTech Solutions,Steel & TMT Bars,Tier-2 Preferred,Kolkata,West Bengal,East,19INNAD2456F1Z1,60,No,Yes,2023-06-28,Low,Active,27.69
+VND-0006,Crown Constructions,Equipment & Scaffolding Rental,Tier-2 Preferred,Chennai,Tamil Nadu,South,33IOIIM5935I1Z2,45,Yes,Yes,2020-11-01,Medium,Active,35.96
+VND-0007,Mehta Logistics & Rentals,Electrical & MEP,Tier-1 Strategic,Surat,Gujarat,West,24KAMYK1974S1Z2,60,Yes,Yes,2020-09-10,Low,Active,102.51
+VND-0008,Prestige BuildTech Solutions,Civil & Earthwork Subcontractor,Tier-1 Strategic,Kolkata,West Bengal,East,19FDWZO6558Q1Z5,30,Yes,No,2024-08-30,Low,On Hold,83.38
+VND-0009,Agarwal Engineering Works,Equipment & Scaffolding Rental,Tier-4 Ad-hoc,Pune,Maharashtra,West,27OZTCK9769K1Z2,45,Yes,Yes,2020-09-19,High,Active,4.98
+VND-0010,Prestige Materials Corp,"Aggregates, Sand & Bricks",Tier-1 Strategic,Kolkata,West Bengal,East,19WQOKD4455L1Z8,60,Yes,Yes,2024-10-08,Low,On Hold,50.46
+VND-0011,Prime Constructions,"Glass, Aluminum & Facade",Tier-3 Standard,Nashik,Maharashtra,West,27HDLZM4411R1Z6,45,No,Yes,2023-07-02,Medium,Active,8.17
+VND-0012,Reddy Industries,Civil & Earthwork Subcontractor,Tier-3 Standard,Thane,Maharashtra,West,27HZPBK9304K1Z5,30,No,Yes,2026-03-25,High,On Hold,3.32
+VND-0013,Mahalaxmi Logistics & Rentals,"Aggregates, Sand & Bricks",Tier-2 Preferred,Jaipur,Rajasthan,North,08PSWDN5799D1Z6,45,No,Yes,2023-12-26,Medium,Active,39.9
+VND-0014,Crown Engineering Works,Electrical & MEP,Tier-2 Preferred,Noida,Uttar Pradesh,North,09DLIEV3196G1Z7,45,No,Yes,2019-07-20,High,Active,14.58
+VND-0015,United Traders & Co,"Aggregates, Sand & Bricks",Tier-3 Standard,Kolkata,West Bengal,East,19WAHSU9993O1Z1,90,Yes,No,2023-04-02,High,Active,11.13
+VND-0016,Deccan Contractors LLP,Cement & Ready-Mix Concrete,Tier-3 Standard,Noida,Uttar Pradesh,North,09WEDRP1539E1Z5,30,Yes,Yes,2021-05-01,Medium,Active,3.73
+VND-0017,Bajaj Infra Supplies Pvt Ltd,Cement & Ready-Mix Concrete,Tier-2 Preferred,Chennai,Tamil Nadu,South,33GRKPM4286I1Z6,30,No,Yes,2025-08-26,Medium,Active,33.95
+VND-0018,Patil Logistics & Rentals,"Tiles, Marble & Flooring",Tier-2 Preferred,Ahmedabad,Gujarat,West,24NPPFX6067S1Z8,60,No,No,2021-11-12,Low,Active,37.26
+VND-0019,Ganga Industries,Electrical & MEP,Tier-2 Preferred,Mumbai,Maharashtra,West,27YRUMT3893S1Z1,45,No,No,2023-10-05,Low,Active,31.93
+VND-0020,Prime Logistics & Rentals,Electrical & MEP,Tier-2 Preferred,Pune,Maharashtra,West,27XGRAE9878V1Z2,60,No,Yes,2021-02-01,Medium,Active,28.8
+VND-0021,Sharma Materials Corp,Civil & Earthwork Subcontractor,Tier-3 Standard,Thane,Maharashtra,West,27DVZER3552T1Z4,45,Yes,Yes,2019-10-08,Medium,On Hold,4.15
+VND-0022,Bharat Constructions,HVAC & Fire Fighting,Tier-2 Preferred,Mumbai,Maharashtra,West,27DIOUA9618Q1Z8,30,No,Yes,2022-08-12,Low,Active,25.31
+VND-0023,Joshi Logistics & Rentals,"Tiles, Marble & Flooring",Tier-2 Preferred,Bengaluru,Karnataka,South,29YDCUE2331M1Z8,60,Yes,Yes,2025-09-08,Low,Active,25.28
+VND-0024,Rao Traders & Co,Civil & Earthwork Subcontractor,Tier-4 Ad-hoc,Noida,Uttar Pradesh,North,09UNFIR2413N1Z1,30,Yes,No,2023-01-04,High,Active,13.81
+VND-0025,Zenith Engineering Works,Plumbing & Sanitary,Tier-1 Strategic,Kolkata,West Bengal,East,19IGRXD8174R1Z8,30,Yes,No,2025-07-17,Medium,Active,148.36
+VND-0026,Global Infra Supplies Pvt Ltd,Electrical & MEP,Tier-2 Preferred,Bengaluru,Karnataka,South,29XCTPC3314Y1Z5,45,Yes,Yes,2023-03-15,Low,Active,35.68
+VND-0027,Crown BuildTech Solutions,"Safety, PPE & Site Consumables",Tier-3 Standard,Indore,Madhya Pradesh,Central,23IIVHE6164Z1Z2,60,No,No,2025-12-26,Medium,Active,11.08
+VND-0028,Rao Systems Pvt Ltd,Civil & Earthwork Subcontractor,Tier-1 Strategic,Kolkata,West Bengal,East,19GMFQG2153G1Z8,60,Yes,No,2021-10-31,Medium,Active,56.85
+VND-0029,Triveni Systems Pvt Ltd,"Tiles, Marble & Flooring",Tier-1 Strategic,Jaipur,Rajasthan,North,08YNKVF6884R1Z6,30,Yes,No,2024-03-13,Low,Active,42.81
+VND-0030,Zenith Constructions,Steel & TMT Bars,Tier-1 Strategic,Surat,Gujarat,West,24FSPWE6521V1Z3,30,Yes,No,2024-12-23,Low,Active,107.91
+VND-0031,Mahalaxmi Enterprises,"Paint, Waterproofing & Finishing",Tier-4 Ad-hoc,Thane,Maharashtra,West,27TCSPF1597T1Z2,90,No,Yes,2026-04-20,High,Active,8.27
+VND-0032,Kothari Materials Corp,Equipment & Scaffolding Rental,Tier-1 Strategic,Kolkata,West Bengal,East,19MBZOY2442F1Z5,30,Yes,No,2020-01-21,Low,Active,90.4
+VND-0033,Bharat Engineering Works,Steel & TMT Bars,Tier-2 Preferred,Nagpur,Maharashtra,West,27PUYVD3785X1Z5,30,Yes,Yes,2020-06-02,Low,Active,24.23
+VND-0034,Verma Traders & Co,HVAC & Fire Fighting,Tier-1 Strategic,Surat,Gujarat,West,24WOBMV6895D1Z2,30,Yes,No,2020-08-08,Low,On Hold,102.51
+VND-0035,United BuildTech Solutions,Civil & Earthwork Subcontractor,Tier-1 Strategic,Pune,Maharashtra,West,27WZTCQ8462Q1Z5,45,Yes,Yes,2026-01-03,Low,Active,63.88
+VND-0036,Sharma Engineering Works,Steel & TMT Bars,Tier-3 Standard,Noida,Uttar Pradesh,North,09MGHTB1760K1Z7,60,Yes,Yes,2023-12-02,High,Active,11.59
+VND-0037,National Traders & Co,Electrical & MEP,Tier-2 Preferred,Chennai,Tamil Nadu,South,33RPNCI1715T1Z7,60,Yes,Yes,2019-06-17,Low,Active,23.05
+VND-0038,Navkar Systems Pvt Ltd,"Paint, Waterproofing & Finishing",Tier-3 Standard,Pune,Maharashtra,West,27GHIXM7857L1Z6,60,Yes,Yes,2022-04-11,Medium,Active,11.9
+VND-0039,Triveni Engineering Works,"Aggregates, Sand & Bricks",Tier-3 Standard,Nagpur,Maharashtra,West,27NHWSU9532G1Z1,30,No,Yes,2025-07-03,Medium,Blacklisted,12.17
+VND-0040,Deshmukh Systems Pvt Ltd,Electrical & MEP,Tier-3 Standard,Hyderabad,Telangana,South,36PILGK4538J1Z6,30,Yes,No,2025-05-31,Medium,Active,11.45
+VND-0041,Deccan Enterprises,Electrical & MEP,Tier-1 Strategic,Hyderabad,Telangana,South,36PMCOE3827K1Z2,45,Yes,No,2024-07-15,Low,Active,113.11
+VND-0042,Reddy Logistics & Rentals,"Aggregates, Sand & Bricks",Tier-4 Ad-hoc,Jaipur,Rajasthan,North,08KGWWA6421Q1Z4,30,Yes,No,2019-06-14,Medium,Active,4.82
+VND-0043,Reliable Logistics & Rentals,"Tiles, Marble & Flooring",Tier-3 Standard,Nagpur,Maharashtra,West,27MUJBJ3284J1Z2,30,No,No,2025-03-17,Low,Active,7.56
+VND-0044,Agarwal Materials Corp,Civil & Earthwork Subcontractor,Tier-1 Strategic,Indore,Madhya Pradesh,Central,23DZDSS6559X1Z1,30,Yes,No,2019-12-13,Low,On Hold,108.56
+VND-0045,Kothari Enterprises,Steel & TMT Bars,Tier-3 Standard,Surat,Gujarat,West,24HEPQX4417G1Z8,30,Yes,Yes,2021-07-24,Medium,Active,13.87
+VND-0046,Surya Systems Pvt Ltd,"Safety, PPE & Site Consumables",Tier-4 Ad-hoc,Jaipur,Rajasthan,North,08RTLLK7744F1Z8,45,Yes,Yes,2019-10-24,High,Active,6.26
+VND-0047,Kulkarni BuildTech Solutions,"Glass, Aluminum & Facade",Tier-2 Preferred,Nagpur,Maharashtra,West,27ELIQR9267U1Z2,60,No,Yes,2020-07-01,Low,Active,23.53
+VND-0048,Agarwal Traders & Co,"Aggregates, Sand & Bricks",Tier-4 Ad-hoc,Mumbai,Maharashtra,West,27FXMCV6835A1Z7,15,No,No,2024-01-16,High,Active,3.29
+VND-0049,Verma Infra Supplies Pvt Ltd,"Paint, Waterproofing & Finishing",Tier-2 Preferred,Mumbai,Maharashtra,West,27PPWML6555F1Z2,45,Yes,No,2020-06-26,Low,Active,25.71
+VND-0050,Verma Logistics & Rentals,Steel & TMT Bars,Tier-3 Standard,Ahmedabad,Gujarat,West,24VFNHF6379U1Z4,60,Yes,No,2025-03-18,Medium,Active,1.73
+VND-0051,United Systems Pvt Ltd,"Safety, PPE & Site Consumables",Tier-4 Ad-hoc,Kolkata,West Bengal,East,19DGEWI4364B1Z4,60,No,Yes,2024-05-03,High,Active,11.39
+VND-0052,Ganga Logistics & Rentals,Equipment & Scaffolding Rental,Tier-2 Preferred,Mumbai,Maharashtra,West,27XKQED7583B1Z4,60,No,Yes,2024-11-27,Medium,Active,21.89
+VND-0053,Navkar Engineering Works,Equipment & Scaffolding Rental,Tier-3 Standard,Ahmedabad,Gujarat,West,24IANZB8341O1Z6,30,Yes,Yes,2025-06-21,Medium,Active,4.6
+VND-0054,Prestige Contractors LLP,Steel & TMT Bars,Tier-2 Preferred,Pune,Maharashtra,West,27CWAXR4037A1Z5,60,Yes,Yes,2025-10-12,Low,Active,17.47
+VND-0055,Apex BuildTech Solutions,"Glass, Aluminum & Facade",Tier-3 Standard,Indore,Madhya Pradesh,Central,23CPUGG2997F1Z1,30,No,Yes,2025-01-30,Medium,On Hold,8.49
+VND-0056,Surya BuildTech Solutions,Steel & TMT Bars,Tier-3 Standard,Delhi NCR,Delhi,North,07GRHUV7847O1Z3,30,No,Yes,2025-07-25,Medium,Active,1.2
+VND-0057,Reliable Systems Pvt Ltd,Cement & Ready-Mix Concrete,Tier-2 Preferred,Noida,Uttar Pradesh,North,09YFMLT5920U1Z8,30,No,Yes,2023-09-12,Medium,Active,26.09
+VND-0058,Patil Contractors LLP,Cement & Ready-Mix Concrete,Tier-2 Preferred,Delhi NCR,Delhi,North,07KWEXE8651K1Z8,45,No,No,2025-11-30,Low,Active,23.79
+VND-0059,Navkar Industries,Civil & Earthwork Subcontractor,Tier-2 Preferred,Chennai,Tamil Nadu,South,33DMXBG1751I1Z4,30,No,Yes,2025-12-26,Low,Active,38.86
+VND-0060,Navkar Contractors LLP,Cement & Ready-Mix Concrete,Tier-1 Strategic,Noida,Uttar Pradesh,North,09QGEEY9577F1Z2,30,Yes,No,2019-04-29,High,Active,133.36
+VND-0061,Verma Enterprises,"Tiles, Marble & Flooring",Tier-1 Strategic,Mumbai,Maharashtra,West,27BYSTH6767B1Z6,60,Yes,No,2025-10-18,Low,Active,68.25
+VND-0062,Patel Infra Supplies Pvt Ltd,Equipment & Scaffolding Rental,Tier-2 Preferred,Jaipur,Rajasthan,North,08PISQL2680A1Z8,30,Yes,Yes,2025-11-22,Medium,Active,18.85
+VND-0063,Godavari Traders & Co,Steel & TMT Bars,Tier-1 Strategic,Noida,Uttar Pradesh,North,09HHRGJ7399P1Z6,30,Yes,No,2026-03-18,Medium,Active,50.92
+VND-0064,Ganga Materials Corp,Steel & TMT Bars,Tier-1 Strategic,Noida,Uttar Pradesh,North,09ALMQD2435T1Z6,30,Yes,No,2025-06-22,Medium,Active,95.01
+VND-0065,Godavari Associates,Steel & TMT Bars,Tier-3 Standard,Ahmedabad,Gujarat,West,24VHZHQ2459X1Z3,30,Yes,Yes,2022-08-21,High,Active,3.61
+VND-0066,Apex Traders & Co,Equipment & Scaffolding Rental,Tier-3 Standard,Jaipur,Rajasthan,North,08UIULB2713R1Z2,30,No,No,2020-06-28,Medium,Active,2.93
+VND-0067,Agarwal Infra Supplies Pvt Ltd,"Paint, Waterproofing & Finishing",Tier-3 Standard,Ahmedabad,Gujarat,West,24HOGDQ7199T1Z8,30,Yes,Yes,2021-02-25,Medium,Active,4.32
+VND-0068,Patil Enterprises,Cement & Ready-Mix Concrete,Tier-2 Preferred,Mumbai,Maharashtra,West,27DLGXO1884R1Z1,30,Yes,No,2022-04-06,Medium,Active,36.96
+VND-0069,Reliable Industries,"Paint, Waterproofing & Finishing",Tier-4 Ad-hoc,Indore,Madhya Pradesh,Central,23HSNTO8586O1Z1,60,No,No,2025-10-25,High,Active,5.31
+VND-0070,Sahyadri Contractors LLP,Steel & TMT Bars,Tier-3 Standard,Nagpur,Maharashtra,West,27BUBJA3729P1Z2,90,No,No,2020-11-14,Medium,Active,13.63
+VND-0071,Prestige Logistics & Rentals,"Paint, Waterproofing & Finishing",Tier-1 Strategic,Pune,Maharashtra,West,27MZBBH8442K1Z6,45,Yes,No,2026-02-27,Low,Active,88.77
+VND-0072,Godavari Industries,"Tiles, Marble & Flooring",Tier-1 Strategic,Chennai,Tamil Nadu,South,33ATBSD8725H1Z2,45,Yes,Yes,2021-11-25,Medium,Active,29.5
+VND-0073,Mahalaxmi Materials Corp,Civil & Earthwork Subcontractor,Tier-3 Standard,Nagpur,Maharashtra,West,27IAEPH4184U1Z1,60,No,No,2023-06-28,Medium,Active,9.06
+VND-0074,National Infra Supplies Pvt Ltd,Civil & Earthwork Subcontractor,Tier-1 Strategic,Jaipur,Rajasthan,North,08KEMIB1632W1Z1,90,Yes,Yes,2020-02-05,Medium,Active,57.94
+VND-0075,Sahyadri BuildTech Solutions,"Paint, Waterproofing & Finishing",Tier-3 Standard,Surat,Gujarat,West,24UXMIU9839D1Z8,45,No,Yes,2024-03-21,Medium,Active,12.6
+VND-0076,Reddy Systems Pvt Ltd,Steel & TMT Bars,Tier-4 Ad-hoc,Mumbai,Maharashtra,West,27YDBSC6406B1Z6,60,No,No,2021-11-05,High,Active,4.31
+VND-0077,Mehta BuildTech Solutions,Cement & Ready-Mix Concrete,Tier-1 Strategic,Kolkata,West Bengal,East,19GCBEO1689U1Z5,60,Yes,No,2023-04-09,Medium,Active,87.21
+VND-0078,Kothari Contractors LLP,Steel & TMT Bars,Tier-1 Strategic,Bengaluru,Karnataka,South,29HZRRE7396O1Z8,60,Yes,No,2022-09-06,High,Active,36.65
+VND-0079,Triveni BuildTech Solutions,Plumbing & Sanitary,Tier-4 Ad-hoc,Nagpur,Maharashtra,West,27MRIBD8802T1Z3,45,Yes,No,2019-09-10,Medium,On Hold,1.57
+VND-0080,Global Systems Pvt Ltd,Civil & Earthwork Subcontractor,Tier-3 Standard,Delhi NCR,Delhi,North,07SAANQ9432T1Z3,15,No,Yes,2021-04-24,Medium,Active,5.41
+VND-0081,Global Engineering Works,Equipment & Scaffolding Rental,Tier-1 Strategic,Bengaluru,Karnataka,South,29VMVEA1519Z1Z1,15,Yes,No,2023-06-14,Medium,Active,48.86
+VND-0082,Prime Materials Corp,"Paint, Waterproofing & Finishing",Tier-4 Ad-hoc,Mumbai,Maharashtra,West,27YSDWD2289O1Z3,45,Yes,Yes,2023-03-20,High,Blacklisted,13.77
+VND-0083,Surya Enterprises,Cement & Ready-Mix Concrete,Tier-4 Ad-hoc,Noida,Uttar Pradesh,North,09HFPAG5980M1Z6,45,No,Yes,2021-05-16,High,Active,2.53
+VND-0084,Joshi Industries,Civil & Earthwork Subcontractor,Tier-3 Standard,Surat,Gujarat,West,24FQTKG5994P1Z1,30,No,Yes,2023-12-11,Medium,Active,7.41
+VND-0085,Deshmukh Materials Corp,Cement & Ready-Mix Concrete,Tier-3 Standard,Delhi NCR,Delhi,North,07OEOYN7852I1Z8,45,Yes,Yes,2025-03-22,Medium,Active,6.34
+VND-0086,Narmada BuildTech Solutions,"Aggregates, Sand & Bricks",Tier-2 Preferred,Indore,Madhya Pradesh,Central,23VXTQN9353W1Z4,45,No,Yes,2023-01-26,High,Active,36.54
+VND-0087,Zenith BuildTech Solutions,Civil & Earthwork Subcontractor,Tier-1 Strategic,Chennai,Tamil Nadu,South,33CAGBF1985Z1Z1,60,Yes,No,2025-12-08,Low,Active,134.47
+VND-0088,National Constructions,"Safety, PPE & Site Consumables",Tier-3 Standard,Delhi NCR,Delhi,North,07QJESZ8115Z1Z5,30,No,Yes,2025-03-17,Medium,Active,1.28
+VND-0089,Zenith Associates,Equipment & Scaffolding Rental,Tier-2 Preferred,Nagpur,Maharashtra,West,27RDWTG4192P1Z1,30,No,No,2023-05-29,Low,Active,16.15
+VND-0090,United Enterprises,Steel & TMT Bars,Tier-3 Standard,Nagpur,Maharashtra,West,27VHBIV3467O1Z7,60,Yes,No,2020-09-16,High,Active,14.63
+VND-0091,Reddy Constructions,Equipment & Scaffolding Rental,Tier-3 Standard,Surat,Gujarat,West,24ATHSE2250U1Z7,60,No,Yes,2020-10-26,Medium,Active,10.15
+VND-0092,Reddy Engineering Works,Steel & TMT Bars,Tier-1 Strategic,Jaipur,Rajasthan,North,08ZRMFH6832I1Z4,90,Yes,Yes,2024-07-21,Low,Active,114.36
+VND-0093,Rao Enterprises,"Glass, Aluminum & Facade",Tier-3 Standard,Bengaluru,Karnataka,South,29ELGCD5664J1Z1,60,No,Yes,2023-05-26,Medium,Active,8.39
+VND-0094,Deccan BuildTech Solutions,Civil & Earthwork Subcontractor,Tier-2 Preferred,Ahmedabad,Gujarat,West,24NEADL9586G1Z3,60,No,Yes,2025-04-28,Medium,Active,32.53
+VND-0095,Sahyadri Engineering Works,Cement & Ready-Mix Concrete,Tier-4 Ad-hoc,Noida,Uttar Pradesh,North,09GJSIR9083Y1Z5,30,No,Yes,2021-01-03,High,On Hold,3.09
+VND-0096,Sharma Traders & Co,Steel & TMT Bars,Tier-2 Preferred,Jaipur,Rajasthan,North,08SXUHD2033W1Z5,30,Yes,Yes,2024-08-28,Medium,Active,11.85
+VND-0097,Mehta Enterprises,Cement & Ready-Mix Concrete,Tier-3 Standard,Indore,Madhya Pradesh,Central,23HIHUP8913H1Z4,30,No,Yes,2020-09-09,Medium,Active,1.63
+VND-0098,Verma Contractors LLP,"Safety, PPE & Site Consumables",Tier-3 Standard,Thane,Maharashtra,West,27DZNOK3438Y1Z4,45,No,Yes,2020-05-20,High,Active,12.54
+VND-0099,Crown Traders & Co,Electrical & MEP,Tier-2 Preferred,Delhi NCR,Delhi,North,07RAHUC1912V1Z3,90,No,No,2021-06-25,Low,Blacklisted,30.98
+VND-0100,United Associates,Civil & Earthwork Subcontractor,Tier-3 Standard,Hyderabad,Telangana,South,36HOFBA1713E1Z6,30,Yes,No,2024-01-21,High,Active,6.81
+VND-0101,Shree Logistics & Rentals,Equipment & Scaffolding Rental,Tier-3 Standard,Surat,Gujarat,West,24HBAMV4047B1Z2,45,No,Yes,2019-08-04,Medium,Active,5.58
+VND-0102,Joshi Engineering Works,HVAC & Fire Fighting,Tier-3 Standard,Ahmedabad,Gujarat,West,24MEZTI9562I1Z2,30,Yes,Yes,2021-07-03,Medium,Active,14.57
+VND-0103,Western Industries,Cement & Ready-Mix Concrete,Tier-3 Standard,Pune,Maharashtra,West,27YYIPE6774R1Z6,30,No,Yes,2021-10-16,Low,Active,3.45
+VND-0104,Vanguard Industries,"Tiles, Marble & Flooring",Tier-4 Ad-hoc,Thane,Maharashtra,West,27OSOVE5350K1Z5,30,Yes,No,2020-04-13,High,Active,3.12
+VND-0105,Deccan Industries,"Aggregates, Sand & Bricks",Tier-2 Preferred,Hyderabad,Telangana,South,36DIYCQ6981M1Z1,15,No,No,2020-02-07,Low,Active,30.37
+VND-0106,Deshmukh BuildTech Solutions,HVAC & Fire Fighting,Tier-3 Standard,Indore,Madhya Pradesh,Central,23AHCCE2716V1Z6,90,No,Yes,2025-11-13,Medium,Blacklisted,10.22
+VND-0107,Rao Materials Corp,Civil & Earthwork Subcontractor,Tier-1 Strategic,Jaipur,Rajasthan,North,08AQDKA1811D1Z4,30,Yes,No,2020-02-07,Low,Active,79.01
+VND-0108,Reddy Infra Supplies Pvt Ltd,Equipment & Scaffolding Rental,Tier-3 Standard,Nashik,Maharashtra,West,27MJQSS6210O1Z4,60,No,Yes,2020-12-08,Medium,Active,4.3
+VND-0109,Prime Engineering Works,"Tiles, Marble & Flooring",Tier-3 Standard,Delhi NCR,Delhi,North,07GMAZJ7805Y1Z4,45,Yes,Yes,2024-12-10,Medium,Active,13.68
+VND-0110,Metro Enterprises,Cement & Ready-Mix Concrete,Tier-2 Preferred,Pune,Maharashtra,West,27WMDAD9481M1Z3,30,No,No,2024-03-20,Medium,Active,10.42
+VND-0111,Joshi BuildTech Solutions,Plumbing & Sanitary,Tier-1 Strategic,Delhi NCR,Delhi,North,07LGWZC7467I1Z1,30,Yes,No,2021-01-10,Low,Active,90.24
+VND-0112,Prime Industries,Electrical & MEP,Tier-4 Ad-hoc,Ahmedabad,Gujarat,West,24XBFAM6395I1Z1,60,Yes,Yes,2024-11-14,High,Active,1.57
+VND-0113,Western Constructions,Plumbing & Sanitary,Tier-2 Preferred,Surat,Gujarat,West,24DYUYN5913U1Z5,30,Yes,Yes,2023-03-07,Low,Active,16.55
+VND-0114,Godavari Contractors LLP,Steel & TMT Bars,Tier-3 Standard,Delhi NCR,Delhi,North,07LHMBF7636W1Z1,60,Yes,Yes,2021-06-26,Medium,Active,10.16
+VND-0115,Reliable Materials Corp,Cement & Ready-Mix Concrete,Tier-1 Strategic,Surat,Gujarat,West,24CCUII1112Z1Z4,30,Yes,No,2021-10-04,Low,Active,31.85
+VND-0116,Deshmukh Industries,"Aggregates, Sand & Bricks",Tier-4 Ad-hoc,Jaipur,Rajasthan,North,08USDUO6438F1Z7,45,No,Yes,2019-11-25,High,Active,4.33
+VND-0117,Western Infra Supplies Pvt Ltd,"Aggregates, Sand & Bricks",Tier-1 Strategic,Hyderabad,Telangana,South,36YKCWX5557P1Z2,60,Yes,Yes,2025-08-16,Low,Active,86.69
+VND-0118,Vanguard Constructions,Electrical & MEP,Tier-2 Preferred,Kolkata,West Bengal,East,19BYMHS1235C1Z2,30,Yes,No,2024-04-23,Low,On Hold,17.67
+VND-0119,Mahalaxmi Engineering Works,Equipment & Scaffolding Rental,Tier-4 Ad-hoc,Chennai,Tamil Nadu,South,33LJEJI5721O1Z8,30,No,Yes,2019-05-12,High,Active,7.43
+VND-0120,United Logistics & Rentals,Equipment & Scaffolding Rental,Tier-4 Ad-hoc,Thane,Maharashtra,West,27UHXNE4060T1Z7,90,Yes,Yes,2022-05-06,High,Active,9.9
+VND-0121,Bharat Infra Supplies Pvt Ltd,Electrical & MEP,Tier-2 Preferred,Noida,Uttar Pradesh,North,09JEECS5526L1Z6,30,No,Yes,2024-08-22,Medium,Active,31.97
+VND-0122,Ganga Engineering Works,Electrical & MEP,Tier-2 Preferred,Surat,Gujarat,West,24VUDPW7963I1Z4,30,Yes,Yes,2024-05-06,Medium,Active,33.19
+VND-0123,Reliable Constructions,Cement & Ready-Mix Concrete,Tier-3 Standard,Hyderabad,Telangana,South,36XANDX1348A1Z3,30,No,No,2023-12-29,High,Active,13.1
+VND-0124,Prime Contractors LLP,HVAC & Fire Fighting,Tier-4 Ad-hoc,Nashik,Maharashtra,West,27FMHJO6044Y1Z4,30,No,Yes,2022-06-13,High,Active,4.92
+VND-0125,Narmada Enterprises,"Aggregates, Sand & Bricks",Tier-2 Preferred,Pune,Maharashtra,West,27ORERW3862E1Z3,60,Yes,No,2024-05-20,Low,Active,21.53
+VND-0126,Crown Contractors LLP,Steel & TMT Bars,Tier-3 Standard,Hyderabad,Telangana,South,36HPWPD3831R1Z3,60,No,No,2021-12-18,Low,Active,2.57
+VND-0127,Patil Engineering Works,Electrical & MEP,Tier-3 Standard,Nashik,Maharashtra,West,27PSIQK2215J1Z4,30,No,Yes,2023-03-26,Medium,Active,5.04
+VND-0128,Ganga Infra Supplies Pvt Ltd,Plumbing & Sanitary,Tier-3 Standard,Kolkata,West Bengal,East,19AXNAW8695A1Z2,60,Yes,Yes,2022-01-17,Medium,Active,8.47
+VND-0129,Zenith Logistics & Rentals,Cement & Ready-Mix Concrete,Tier-3 Standard,Jaipur,Rajasthan,North,08JNSLP1091R1Z8,30,Yes,No,2025-04-24,Low,Active,8.35
+VND-0130,Shree Associates,HVAC & Fire Fighting,Tier-3 Standard,Delhi NCR,Delhi,North,07NLHYA3580D1Z7,15,No,Yes,2021-12-14,Medium,Active,12.91
+VND-0131,Western Contractors LLP,HVAC & Fire Fighting,Tier-1 Strategic,Noida,Uttar Pradesh,North,09MXRON2823O1Z6,45,Yes,No,2019-10-17,Low,Active,35.09
+VND-0132,Western BuildTech Solutions,Civil & Earthwork Subcontractor,Tier-4 Ad-hoc,Hyderabad,Telangana,South,36ZOYYN4953D1Z3,90,Yes,No,2025-06-16,High,Active,2.5
+VND-0133,Joshi Systems Pvt Ltd,Equipment & Scaffolding Rental,Tier-4 Ad-hoc,Mumbai,Maharashtra,West,27WDKSG9766Q1Z1,15,No,No,2024-01-29,High,Active,4.8
+VND-0134,Sahyadri Enterprises,Equipment & Scaffolding Rental,Tier-3 Standard,Ahmedabad,Gujarat,West,24GTWYW1672S1Z1,30,No,Yes,2021-06-13,High,Active,6.01
+VND-0135,Surya Industries,"Aggregates, Sand & Bricks",Tier-1 Strategic,Bengaluru,Karnataka,South,29BRMQW1619N1Z7,45,Yes,No,2021-12-30,Low,Active,36.9
+VND-0136,Mehta Systems Pvt Ltd,Civil & Earthwork Subcontractor,Tier-2 Preferred,Indore,Madhya Pradesh,Central,23LNMXB8901V1Z7,60,Yes,Yes,2021-08-02,Medium,Active,10.62
+VND-0137,Triveni Logistics & Rentals,HVAC & Fire Fighting,Tier-3 Standard,Nagpur,Maharashtra,West,27KNJGW5553S1Z1,15,No,No,2022-05-30,High,Active,12.99
+VND-0138,National BuildTech Solutions,Electrical & MEP,Tier-1 Strategic,Bengaluru,Karnataka,South,29URZDO5600N1Z1,30,Yes,No,2021-07-12,Low,Active,47.54
+VND-0139,Deshmukh Associates,Equipment & Scaffolding Rental,Tier-4 Ad-hoc,Ahmedabad,Gujarat,West,24MHQGL6579B1Z7,60,No,Yes,2022-01-20,High,Active,1.26
+VND-0140,Kalyani Infra Supplies Pvt Ltd,Electrical & MEP,Tier-2 Preferred,Nashik,Maharashtra,West,27SBBWH8746M1Z3,30,Yes,No,2025-11-22,Medium,Active,14.49
+VND-0141,Vanguard Contractors LLP,Plumbing & Sanitary,Tier-3 Standard,Pune,Maharashtra,West,27HRCKI2387J1Z5,30,No,No,2021-01-13,Medium,Active,9.65
+VND-0142,Crown Materials Corp,Civil & Earthwork Subcontractor,Tier-4 Ad-hoc,Ahmedabad,Gujarat,West,24RCWWR9317L1Z7,30,No,No,2023-03-22,High,Active,7.45
+VND-0143,Western Logistics & Rentals,"Glass, Aluminum & Facade",Tier-2 Preferred,Pune,Maharashtra,West,27SOEOX9860L1Z2,30,Yes,Yes,2026-01-21,Low,On Hold,35.39
+VND-0144,Metro Constructions,"Tiles, Marble & Flooring",Tier-2 Preferred,Pune,Maharashtra,West,27TBDOZ3958L1Z3,45,No,Yes,2023-06-29,Medium,Active,12.12
+VND-0145,Kulkarni Enterprises,Plumbing & Sanitary,Tier-3 Standard,Ahmedabad,Gujarat,West,24LAPPI3376T1Z2,60,No,No,2023-04-21,High,Active,6.76
+VND-0146,Deshmukh Contractors LLP,Plumbing & Sanitary,Tier-3 Standard,Nagpur,Maharashtra,West,27BBWJC8909D1Z3,45,Yes,No,2025-10-20,Low,Active,3.63
+VND-0147,Godavari Constructions,Civil & Earthwork Subcontractor,Tier-2 Preferred,Hyderabad,Telangana,South,36ARSTG3952Y1Z7,45,Yes,Yes,2019-04-13,Low,Active,38.69
+VND-0148,Prime BuildTech Solutions,"Aggregates, Sand & Bricks",Tier-3 Standard,Mumbai,Maharashtra,West,27ARVOQ1008A1Z1,90,No,Yes,2024-10-30,Medium,Active,5.5
+VND-0149,Crown Infra Supplies Pvt Ltd,"Paint, Waterproofing & Finishing",Tier-4 Ad-hoc,Thane,Maharashtra,West,27EZQUH9437F1Z8,30,Yes,Yes,2024-01-20,High,Active,9.25
+VND-0150,Western Engineering Works,Plumbing & Sanitary,Tier-2 Preferred,Surat,Gujarat,West,24AACUG5059M1Z7,30,Yes,Yes,2023-04-06,Low,On Hold,36.63
+VND-0151,Narmada Constructions,Steel & TMT Bars,Tier-2 Preferred,Kolkata,West Bengal,East,19JAKHT7761C1Z7,90,Yes,Yes,2020-06-14,Low,Active,18.49
+VND-0152,Vanguard Associates,Steel & TMT Bars,Tier-2 Preferred,Chennai,Tamil Nadu,South,33BQKHM3792U1Z8,30,Yes,Yes,2021-02-04,Low,Active,34.51
+VND-0153,Patil Associates,"Paint, Waterproofing & Finishing",Tier-2 Preferred,Indore,Madhya Pradesh,Central,23VLNLU5970M1Z4,60,Yes,Yes,2020-11-23,High,Active,30.58
+VND-0154,Kalyani Associates,Steel & TMT Bars,Tier-1 Strategic,Ahmedabad,Gujarat,West,24JORLU8439L1Z8,60,Yes,Yes,2024-09-21,Medium,On Hold,93.53
+VND-0155,National Industries,"Aggregates, Sand & Bricks",Tier-1 Strategic,Surat,Gujarat,West,24EYHOH4978I1Z6,15,Yes,No,2020-05-11,Low,Active,56.33
+VND-0156,Bajaj BuildTech Solutions,"Aggregates, Sand & Bricks",Tier-3 Standard,Surat,Gujarat,West,24CVXOO7299F1Z6,45,Yes,Yes,2020-06-22,High,Active,5.18
+VND-0157,Pinnacle Enterprises,Cement & Ready-Mix Concrete,Tier-2 Preferred,Indore,Madhya Pradesh,Central,23FRHTU2877Q1Z4,30,No,Yes,2023-02-05,High,Active,33.79
+VND-0158,Shree Constructions,"Aggregates, Sand & Bricks",Tier-4 Ad-hoc,Kolkata,West Bengal,East,19HPZAY8702N1Z5,30,Yes,Yes,2022-07-06,Medium,Blacklisted,4.43
+VND-0159,Narmada Traders & Co,Civil & Earthwork Subcontractor,Tier-2 Preferred,Kolkata,West Bengal,East,19JDOVG7452T1Z7,45,No,Yes,2026-02-27,Low,Active,39.95
+VND-0160,Bharat Logistics & Rentals,Steel & TMT Bars,Tier-1 Strategic,Noida,Uttar Pradesh,North,09IKKWX4725Z1Z5,30,Yes,No,2020-12-20,Low,Active,49.17
+VND-0161,Zenith Industries,"Paint, Waterproofing & Finishing",Tier-3 Standard,Bengaluru,Karnataka,South,29KAPQZ7462A1Z5,60,Yes,Yes,2019-07-14,Medium,On Hold,11.83
+VND-0162,Mehta Associates,"Paint, Waterproofing & Finishing",Tier-4 Ad-hoc,Hyderabad,Telangana,South,36TMLVP7131M1Z3,60,Yes,Yes,2023-01-13,High,Active,12.91
+VND-0163,Ganga Enterprises,Electrical & MEP,Tier-2 Preferred,Kolkata,West Bengal,East,19NYPSD9890G1Z8,60,No,No,2022-07-19,Medium,Active,16.35
+VND-0164,Godavari Logistics & Rentals,Cement & Ready-Mix Concrete,Tier-2 Preferred,Thane,Maharashtra,West,27LXXTX6484W1Z2,30,Yes,Yes,2022-11-05,Low,Active,11.26
+VND-0165,Global Contractors LLP,Equipment & Scaffolding Rental,Tier-2 Preferred,Ahmedabad,Gujarat,West,24BOVTN5687P1Z7,30,No,No,2025-10-31,High,Active,22.14
+VND-0166,Reliable BuildTech Solutions,Steel & TMT Bars,Tier-3 Standard,Indore,Madhya Pradesh,Central,23VCPJU5553Z1Z4,30,Yes,No,2021-12-24,Medium,Active,10.54
+VND-0167,Triveni Infra Supplies Pvt Ltd,Electrical & MEP,Tier-2 Preferred,Ahmedabad,Gujarat,West,24RCYDJ8537Z1Z4,30,No,No,2021-04-01,Medium,Active,18.67
+VND-0168,Prime Traders & Co,"Tiles, Marble & Flooring",Tier-2 Preferred,Nagpur,Maharashtra,West,27MBZAA5260A1Z2,90,No,Yes,2019-10-08,Low,Active,31.0
+VND-0169,Ganga BuildTech Solutions,"Safety, PPE & Site Consumables",Tier-1 Strategic,Hyderabad,Telangana,South,36QSHUP3054S1Z5,30,Yes,No,2019-10-03,Low,Active,88.86
+VND-0170,Shree Systems Pvt Ltd,Civil & Earthwork Subcontractor,Tier-3 Standard,Thane,Maharashtra,West,27VEGHI8998T1Z5,30,No,Yes,2022-11-24,Medium,Active,5.44
+VND-0171,Reddy Contractors LLP,"Aggregates, Sand & Bricks",Tier-4 Ad-hoc,Indore,Madhya Pradesh,Central,23OXLFD3969Q1Z4,60,Yes,No,2019-07-19,High,Active,10.16
+VND-0172,Mahalaxmi Traders & Co,Civil & Earthwork Subcontractor,Tier-3 Standard,Indore,Madhya Pradesh,Central,23KMZZE2029G1Z7,30,Yes,Yes,2022-08-19,Medium,Active,7.74
+VND-0173,Agarwal BuildTech Solutions,Civil & Earthwork Subcontractor,Tier-3 Standard,Thane,Maharashtra,West,27LWQOH4095D1Z5,15,Yes,No,2021-10-26,Medium,Active,8.04
+VND-0174,Navkar Constructions,Electrical & MEP,Tier-1 Strategic,Bengaluru,Karnataka,South,29HHBUY5484N1Z8,30,Yes,Yes,2022-02-08,Low,Active,74.09
+VND-0175,Deccan Materials Corp,Equipment & Scaffolding Rental,Tier-2 Preferred,Kolkata,West Bengal,East,19NQLNN7398P1Z5,45,No,No,2019-04-06,Medium,Active,37.29
+VND-0176,Vanguard Engineering Works,Steel & TMT Bars,Tier-2 Preferred,Noida,Uttar Pradesh,North,09BXXEH9759I1Z7,60,Yes,Yes,2021-02-18,Low,Active,16.49
+VND-0177,Prestige Industries,Cement & Ready-Mix Concrete,Tier-3 Standard,Nagpur,Maharashtra,West,27UWAMO8533F1Z3,30,No,Yes,2025-07-25,Medium,On Hold,2.98
+VND-0178,Prestige Enterprises,Plumbing & Sanitary,Tier-4 Ad-hoc,Hyderabad,Telangana,South,36ETZDG3763X1Z4,60,No,Yes,2025-11-28,High,Active,6.13
+VND-0179,Patel Contractors LLP,Cement & Ready-Mix Concrete,Tier-4 Ad-hoc,Chennai,Tamil Nadu,South,33HIPKD8380K1Z3,60,Yes,Yes,2023-06-27,High,Active,1.68
+VND-0180,Rao Engineering Works,Cement & Ready-Mix Concrete,Tier-4 Ad-hoc,Chennai,Tamil Nadu,South,33STEBB7890Q1Z7,60,No,Yes,2022-09-22,High,Active,1.41
+VND-0181,Rao Logistics & Rentals,"Paint, Waterproofing & Finishing",Tier-4 Ad-hoc,Mumbai,Maharashtra,West,27QKPSK9235X1Z7,30,No,Yes,2021-08-18,High,Active,14.86
+VND-0182,Reliable Engineering Works,"Safety, PPE & Site Consumables",Tier-4 Ad-hoc,Thane,Maharashtra,West,27ZKCMT8013K1Z3,15,No,Yes,2022-12-21,High,Blacklisted,7.91
+VND-0183,Kulkarni Logistics & Rentals,HVAC & Fire Fighting,Tier-1 Strategic,Jaipur,Rajasthan,North,08LUBIF8253M1Z1,60,Yes,No,2022-09-25,Low,Active,85.07
+VND-0184,Patil Infra Supplies Pvt Ltd,"Paint, Waterproofing & Finishing",Tier-1 Strategic,Nagpur,Maharashtra,West,27GBMZO8824T1Z8,30,Yes,Yes,2019-10-25,Low,Active,57.47
+VND-0185,Surya Logistics & Rentals,"Safety, PPE & Site Consumables",Tier-2 Preferred,Thane,Maharashtra,West,27IYGLR3581G1Z2,45,Yes,No,2024-01-09,Low,Active,23.35
+VND-0186,National Contractors LLP,Cement & Ready-Mix Concrete,Tier-3 Standard,Thane,Maharashtra,West,27ANZFL9419U1Z1,60,No,Yes,2022-11-20,Medium,Active,4.53
+VND-0187,Triveni Associates,Electrical & MEP,Tier-1 Strategic,Nashik,Maharashtra,West,27NDGGP2790G1Z2,30,Yes,Yes,2022-06-05,Low,Active,70.84
+VND-0188,Rao Industries,Electrical & MEP,Tier-3 Standard,Nashik,Maharashtra,West,27JRKIN6534A1Z8,60,Yes,Yes,2023-01-25,Medium,Active,4.97
+VND-0189,Western Materials Corp,Steel & TMT Bars,Tier-3 Standard,Ahmedabad,Gujarat,West,24XPOSL4289J1Z2,90,No,Yes,2019-06-25,Medium,Blacklisted,1.99
+VND-0190,Sahyadri Materials Corp,Civil & Earthwork Subcontractor,Tier-3 Standard,Indore,Madhya Pradesh,Central,23VIHZN6595G1Z3,60,Yes,Yes,2019-07-11,High,Active,10.57
+VND-0191,Sahyadri Industries,Electrical & MEP,Tier-1 Strategic,Mumbai,Maharashtra,West,27SLDVK7015I1Z5,30,Yes,No,2022-09-29,High,Active,93.4
+VND-0192,Narmada Associates,Plumbing & Sanitary,Tier-2 Preferred,Thane,Maharashtra,West,27UXFRX6783D1Z2,60,No,No,2023-03-12,Medium,Active,20.51
+VND-0193,Ganga Traders & Co,Cement & Ready-Mix Concrete,Tier-1 Strategic,Mumbai,Maharashtra,West,27FCTZN6389U1Z4,45,Yes,No,2022-03-14,Low,Active,128.52
+VND-0194,Godavari Systems Pvt Ltd,Cement & Ready-Mix Concrete,Tier-4 Ad-hoc,Hyderabad,Telangana,South,36MPHBO8398B1Z2,60,No,No,2025-02-16,High,Active,11.45
+VND-0195,Agarwal Logistics & Rentals,"Glass, Aluminum & Facade",Tier-3 Standard,Nagpur,Maharashtra,West,27GUNNQ3488S1Z1,60,No,Yes,2023-05-15,Medium,Active,11.78
+VND-0196,Global Industries,Steel & TMT Bars,Tier-3 Standard,Noida,Uttar Pradesh,North,09CVREL1466R1Z7,60,No,Yes,2024-11-13,High,Active,11.14
+VND-0197,Metro Logistics & Rentals,Cement & Ready-Mix Concrete,Tier-2 Preferred,Hyderabad,Telangana,South,36HJGKH3223L1Z7,30,Yes,Yes,2025-05-23,Medium,Active,38.2
+VND-0198,National Enterprises,"Aggregates, Sand & Bricks",Tier-2 Preferred,Noida,Uttar Pradesh,North,09THYFX3782O1Z2,30,Yes,Yes,2025-09-28,Low,Active,28.82
+VND-0199,Kothari Constructions,Plumbing & Sanitary,Tier-2 Preferred,Chennai,Tamil Nadu,South,33TIWCN2426X1Z4,30,No,Yes,2022-03-19,Low,Active,25.61
+VND-0200,Patel BuildTech Solutions,HVAC & Fire Fighting,Tier-3 Standard,Surat,Gujarat,West,24RWNBF2913X1Z8,45,Yes,No,2026-06-03,Medium,Active,4.4
+VND-0201,Vanguard Enterprises,Plumbing & Sanitary,Tier-3 Standard,Jaipur,Rajasthan,North,08MXGRK3164G1Z4,45,No,No,2021-10-16,Medium,Active,4.84
+VND-0202,Navkar BuildTech Solutions,Steel & TMT Bars,Tier-2 Preferred,Bengaluru,Karnataka,South,29IFIDZ4419C1Z5,45,Yes,Yes,2023-04-30,Low,Active,34.59
+VND-0203,Sharma Infra Supplies Pvt Ltd,Cement & Ready-Mix Concrete,Tier-4 Ad-hoc,Kolkata,West Bengal,East,19WJVPT3665A1Z3,30,Yes,Yes,2023-10-18,High,Active,3.25
+VND-0204,Metro Traders & Co,"Paint, Waterproofing & Finishing",Tier-1 Strategic,Kolkata,West Bengal,East,19YUUWJ3897Y1Z5,60,Yes,No,2020-11-27,Low,Active,123.64
+VND-0205,Prestige Systems Pvt Ltd,Equipment & Scaffolding Rental,Tier-4 Ad-hoc,Hyderabad,Telangana,South,36HHWBB7639A1Z2,60,No,Yes,2022-07-24,High,Active,11.57
+VND-0206,Verma Materials Corp,Equipment & Scaffolding Rental,Tier-1 Strategic,Delhi NCR,Delhi,North,07ZLSMC2660T1Z1,30,Yes,No,2021-03-01,Low,Active,111.9
+VND-0207,Agarwal Enterprises,Equipment & Scaffolding Rental,Tier-2 Preferred,Nagpur,Maharashtra,West,27PJJYP6535J1Z4,60,Yes,No,2021-05-03,Medium,Active,35.61
+VND-0208,Verma Associates,Civil & Earthwork Subcontractor,Tier-3 Standard,Jaipur,Rajasthan,North,08RBGPQ1830U1Z5,45,No,No,2026-03-12,High,On Hold,9.06
+VND-0209,Global Traders & Co,Steel & TMT Bars,Tier-1 Strategic,Delhi NCR,Delhi,North,07GTZLH3694P1Z1,45,Yes,Yes,2024-11-17,Medium,Active,74.11
+VND-0210,Bajaj Traders & Co,Electrical & MEP,Tier-2 Preferred,Indore,Madhya Pradesh,Central,23MABLT8949C1Z2,30,Yes,Yes,2022-05-03,Medium,Active,26.52
+VND-0211,Kalyani Traders & Co,Plumbing & Sanitary,Tier-2 Preferred,Thane,Maharashtra,West,27KOZRN1547C1Z2,60,Yes,No,2019-06-06,Medium,Active,28.56
+VND-0212,Kulkarni Contractors LLP,"Aggregates, Sand & Bricks",Tier-2 Preferred,Noida,Uttar Pradesh,North,09RIGRV4950W1Z6,90,No,No,2025-04-26,Medium,On Hold,11.77
+VND-0213,Narmada Materials Corp,"Paint, Waterproofing & Finishing",Tier-3 Standard,Bengaluru,Karnataka,South,29SWETY9929P1Z7,60,Yes,Yes,2025-09-01,High,Blacklisted,12.88
+VND-0214,Shree Materials Corp,Plumbing & Sanitary,Tier-4 Ad-hoc,Nashik,Maharashtra,West,27XWXVJ7571K1Z7,60,No,Yes,2019-09-04,High,Active,3.67
+VND-0215,Triveni Contractors LLP,Civil & Earthwork Subcontractor,Tier-4 Ad-hoc,Nashik,Maharashtra,West,27VYPME6743O1Z5,90,No,No,2019-06-28,High,Active,12.5
+VND-0216,Deccan Associates,"Paint, Waterproofing & Finishing",Tier-2 Preferred,Hyderabad,Telangana,South,36RWDLS8376U1Z7,30,Yes,No,2025-03-23,Low,Active,32.24
+VND-0217,Sahyadri Infra Supplies Pvt Ltd,Plumbing & Sanitary,Tier-3 Standard,Thane,Maharashtra,West,27WZPGO7385C1Z7,45,Yes,Yes,2023-07-18,Low,Active,7.85
+VND-0218,Mahalaxmi Constructions,"Glass, Aluminum & Facade",Tier-2 Preferred,Pune,Maharashtra,West,27OYFXL6161R1Z5,45,Yes,No,2021-12-06,Medium,Active,37.61
+VND-0219,Sharma BuildTech Solutions,HVAC & Fire Fighting,Tier-2 Preferred,Surat,Gujarat,West,24XESZF3294M1Z6,90,Yes,Yes,2025-01-09,High,Active,13.05
+VND-0220,Agarwal Associates,"Paint, Waterproofing & Finishing",Tier-1 Strategic,Chennai,Tamil Nadu,South,33YUULQ2900M1Z2,15,Yes,No,2024-02-01,Medium,Active,59.28
+VND-0221,Surya Constructions,"Aggregates, Sand & Bricks",Tier-4 Ad-hoc,Thane,Maharashtra,West,27AWUNA1811C1Z6,30,No,Yes,2023-08-04,High,Active,12.9
+VND-0222,National Logistics & Rentals,Plumbing & Sanitary,Tier-4 Ad-hoc,Kolkata,West Bengal,East,19FGWWT3785P1Z2,60,Yes,Yes,2021-10-28,High,Active,14.74
+VND-0223,Patel Logistics & Rentals,Plumbing & Sanitary,Tier-3 Standard,Noida,Uttar Pradesh,North,09WCTNT5056E1Z7,30,No,Yes,2024-03-19,High,Active,10.41
+VND-0224,Deshmukh Logistics & Rentals,Steel & TMT Bars,Tier-3 Standard,Bengaluru,Karnataka,South,29QMJIM3354H1Z3,60,Yes,Yes,2023-06-20,Medium,Active,11.77
+VND-0225,Rao BuildTech Solutions,Electrical & MEP,Tier-3 Standard,Kolkata,West Bengal,East,19AYGED9892M1Z3,30,Yes,Yes,2024-05-07,High,Active,8.08
+VND-0226,Agarwal Contractors LLP,"Tiles, Marble & Flooring",Tier-3 Standard,Surat,Gujarat,West,24KCIGU1525L1Z7,90,Yes,Yes,2020-12-22,Medium,Active,13.78
+VND-0227,Reddy Materials Corp,Equipment & Scaffolding Rental,Tier-3 Standard,Nashik,Maharashtra,West,27VNFIF6957H1Z6,60,No,Yes,2025-04-30,Medium,Active,10.01
+VND-0228,Sharma Industries,Cement & Ready-Mix Concrete,Tier-2 Preferred,Mumbai,Maharashtra,West,27RYJYK7125R1Z7,30,No,Yes,2024-10-08,Low,Active,34.35
+VND-0229,Bharat BuildTech Solutions,"Aggregates, Sand & Bricks",Tier-1 Strategic,Kolkata,West Bengal,East,19MUJMM7339Q1Z1,60,Yes,Yes,2024-08-19,Low,Active,37.62
+VND-0230,Patel Traders & Co,Cement & Ready-Mix Concrete,Tier-1 Strategic,Kolkata,West Bengal,East,19VTCZR1764M1Z7,30,Yes,Yes,2019-12-05,Medium,Active,120.6
+VND-0231,National Materials Corp,Steel & TMT Bars,Tier-4 Ad-hoc,Noida,Uttar Pradesh,North,09HYKFJ5722R1Z8,45,No,No,2019-08-26,High,Active,11.22
+VND-0232,Prime Systems Pvt Ltd,"Tiles, Marble & Flooring",Tier-3 Standard,Pune,Maharashtra,West,27FYNDY4140Q1Z6,45,Yes,Yes,2022-11-02,Medium,Active,3.84
+VND-0233,Kalyani Enterprises,Electrical & MEP,Tier-4 Ad-hoc,Thane,Maharashtra,West,27AFRIA1209V1Z2,60,No,Yes,2025-04-21,High,Active,3.96
+VND-0234,Verma Constructions,"Aggregates, Sand & Bricks",Tier-1 Strategic,Mumbai,Maharashtra,West,27CODQO6839M1Z7,15,Yes,Yes,2021-01-01,Low,Active,65.4
+VND-0235,Joshi Associates,HVAC & Fire Fighting,Tier-3 Standard,Mumbai,Maharashtra,West,27QKAHD1140H1Z2,30,Yes,Yes,2022-11-23,High,Active,7.08
+VND-0236,Reddy Enterprises,Steel & TMT Bars,Tier-2 Preferred,Nagpur,Maharashtra,West,27BINEH1181B1Z2,60,No,Yes,2020-04-30,Medium,Active,36.32
+VND-0237,United Contractors LLP,"Aggregates, Sand & Bricks",Tier-2 Preferred,Hyderabad,Telangana,South,36LRUQQ9420G1Z7,45,Yes,No,2023-11-04,Low,Active,25.59
+VND-0238,Bharat Enterprises,Civil & Earthwork Subcontractor,Tier-1 Strategic,Mumbai,Maharashtra,West,27YOVDW6076F1Z1,45,Yes,Yes,2019-04-06,Low,Active,138.15
+VND-0239,Patel Systems Pvt Ltd,Equipment & Scaffolding Rental,Tier-1 Strategic,Kolkata,West Bengal,East,19SLIKZ4849C1Z3,15,Yes,Yes,2020-08-20,Low,Active,61.88
+VND-0240,Prestige Associates,"Safety, PPE & Site Consumables",Tier-4 Ad-hoc,Surat,Gujarat,West,24DRUVQ7915K1Z6,30,Yes,No,2024-10-26,Medium,Active,13.92
+VND-0241,Kothari BuildTech Solutions,Equipment & Scaffolding Rental,Tier-2 Preferred,Nagpur,Maharashtra,West,27CNOAO7505J1Z5,60,No,Yes,2021-03-22,Low,Active,29.68
+VND-0242,Narmada Industries,Plumbing & Sanitary,Tier-3 Standard,Bengaluru,Karnataka,South,29HHDIU9419Q1Z5,15,No,No,2024-05-14,Medium,Active,10.12
+VND-0243,Prestige Constructions,Civil & Earthwork Subcontractor,Tier-2 Preferred,Noida,Uttar Pradesh,North,09PMKQU4723O1Z4,30,No,Yes,2023-12-01,Low,Active,36.77
+VND-0244,Mahalaxmi Industries,"Glass, Aluminum & Facade",Tier-2 Preferred,Thane,Maharashtra,West,27HHCLS7169Z1Z1,90,No,Yes,2024-08-17,Low,On Hold,30.75
+VND-0245,Triveni Constructions,Civil & Earthwork Subcontractor,Tier-3 Standard,Mumbai,Maharashtra,West,27TULHJ7142W1Z6,15,No,Yes,2021-07-13,High,Active,13.0
+VND-0246,Mehta Industries,"Safety, PPE & Site Consumables",Tier-2 Preferred,Mumbai,Maharashtra,West,27NQBPB9630X1Z5,60,No,Yes,2024-07-16,Medium,Active,19.42
+VND-0247,Shree Contractors LLP,Civil & Earthwork Subcontractor,Tier-4 Ad-hoc,Jaipur,Rajasthan,North,08JTQSN3126B1Z3,30,Yes,No,2021-11-04,High,Active,2.49
+VND-0248,Joshi Contractors LLP,"Glass, Aluminum & Facade",Tier-3 Standard,Pune,Maharashtra,West,27NLNHY4300W1Z4,60,Yes,Yes,2022-03-31,Low,Active,14.63
+VND-0249,Kothari Logistics & Rentals,Steel & TMT Bars,Tier-3 Standard,Chennai,Tamil Nadu,South,33LPGFJ8237D1Z4,60,No,No,2021-01-14,High,Active,13.1
+VND-0250,Prestige Engineering Works,Civil & Earthwork Subcontractor,Tier-2 Preferred,Ahmedabad,Gujarat,West,24RSLCA5229V1Z1,60,No,No,2019-04-19,Medium,Active,26.26
