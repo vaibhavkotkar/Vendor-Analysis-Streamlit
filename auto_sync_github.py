@@ -67,6 +67,14 @@ def sync_changes(git_bin: str, changed_lines: list[str]) -> None:
         return
 
     push_res = run_git(git_bin, "push", "origin", "main")
+    if push_res.returncode != 0:
+        pull_res = run_git(git_bin, "pull", "--rebase", "--autostash", "origin", "main")
+        if pull_res.returncode == 0:
+            push_res = run_git(git_bin, "push", "origin", "main")
+        else:
+            print(f"[{ts}] git pull --rebase failed: {pull_res.stderr.strip()}", flush=True)
+            return
+
     if push_res.returncode == 0:
         print(f"[{ts}] Synced to GitHub -> {msg}", flush=True)
     else:
