@@ -464,7 +464,7 @@ def render_code_editor_page() -> None:
             entered_pw = st.text_input("Editor Password", type="password", placeholder="Enter password")
             submitted = st.form_submit_button("Unlock Editor", type="primary")
         if submitted:
-            if hmac.compare_digest(entered_pw, _get_secret_or_env("EDITOR_PASSWORD", "admin123")):
+            if hmac.compare_digest(entered_pw, _get_secret_or_env("EDITOR_PASSWORD", "vbk")):
                 st.session_state["editor_unlocked"] = True
                 st.rerun()
             else:
