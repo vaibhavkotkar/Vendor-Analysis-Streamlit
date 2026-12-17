@@ -1,3 +1,5 @@
+import hmac
+import os
 from pathlib import Path
 import pandas as pd
 import plotly.express as px
@@ -332,16 +334,46 @@ def render_bar_chart_page(fdf: pd.DataFrame) -> None:
     )
 
 
+def _get_editor_password() -> str:
+    """Read editor password from Streamlit Secrets, environment variable, or default fallback."""
+    try:
+        if "EDITOR_PASSWORD" in st.secrets:
+            return str(st.secrets["EDITOR_PASSWORD"])
+    except Exception:
+        pass
+    return os.environ.get("EDITOR_PASSWORD", "admin123")
+
+
 def render_code_editor_page() -> None:
-    """Render an in-dashboard Python code editor that saves and applies live changes."""
+    """Render a password-protected Python code editor that saves and applies live changes."""
+    st.subheader("Live Python Code Editor")
+
+    if not st.session_state.get("editor_unlocked", False):
+        st.info("This tab is password-protected. Enter the editor password to open and edit the code.")
+        with st.form("editor_unlock_form"):
+            entered_pw = st.text_input("Editor Password", type="password", placeholder="Enter password")
+            submitted = st.form_submit_button("Unlock Editor", type="primary")
+        if submitted:
+            if hmac.compare_digest(entered_pw, _get_editor_password()):
+                st.session_state["editor_unlocked"] = True
+                st.rerun()
+            else:
+                st.error("Incorrect password. Please try again.")
+        return
+
     app_path = Path(__file__).resolve()
     disk_code = app_path.read_text(encoding="utf-8")
 
-    st.subheader("Live Python Code Editor")
-    st.info(
-        "Edit the Python code below and click **Save & Apply Changes**. "
-        "Syntax is checked automatically before saving so the dashboard won't break on typos."
-    )
+    top_info, lock_col = st.columns([3, 1])
+    with top_info:
+        st.info(
+            "Edit the Python code below and click **Save & Apply Changes**. "
+            "Syntax is checked automatically before saving so the dashboard won't break on typos."
+        )
+    with lock_col:
+        if st.button("Lock Editor", width="stretch"):
+            st.session_state["editor_unlocked"] = False
+            st.rerun()
 
     if "editor_code" not in st.session_state:
         st.session_state["editor_code"] = disk_code
