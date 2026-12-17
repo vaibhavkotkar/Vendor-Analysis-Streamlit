@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import re
+import tempfile
 import tomllib
 import urllib.error
 import urllib.request
@@ -356,46 +357,92 @@ AI_PROVIDERS = {
 
 
 SECRETS_FILE = Path(__file__).resolve().parent / ".streamlit" / "secrets.toml"
+SECRETS_CANDIDATES = [
+    SECRETS_FILE,
+    Path.home() / ".retail_dashboard_secrets.toml",
+    Path(tempfile.gettempdir()) / "retail_dashboard_secrets.toml",
+]
 
 
 def _load_local_secrets() -> dict[str, str]:
-    """Read key/value secrets from local .streamlit/secrets.toml if present."""
-    if not SECRETS_FILE.exists():
-        return {}
-    try:
-        data = tomllib.loads(SECRETS_FILE.read_text(encoding="utf-8"))
-        return {str(k): str(v) for k, v in data.items()}
-    except Exception:
-        return {}
+    """Read key/value secrets from writable secrets files if present."""
+    merged: dict[str, str] = {}
+    for candidate in reversed(SECRETS_CANDIDATES):
+        if candidate.exists():
+            try:
+                data = tomllib.loads(candidate.read_text(encoding="utf-8"))
+                for k, v in data.items():
+                    merged[str(k)] = str(v)
+            except Exception:
+                pass
+    return merged
 
 
-def _save_secret_key(key: str, value: str) -> None:
-    """Persist or remove a secret key in local .streamlit/secrets.toml (gitignored)."""
-    secrets_map = _load_local_secrets()
+def _save_secret_key(key: str, value: str) -> str:
+    """Persist or remove a secret key safely (supports local disk and read-only Streamlit Cloud)."""
     clean_val = value.strip()
+    session_k = f"session_secret_{key}"
+    removed_k = f"removed_secret_{key}"
+
+    if clean_val:
+        st.session_state[session_k] = clean_val
+        st.session_state[removed_k] = False
+    else:
+        st.session_state.pop(session_k, None)
+        st.session_state[removed_k] = True
+
+    secrets_map = _load_local_secrets()
     if clean_val:
         secrets_map[key] = clean_val
     else:
         secrets_map.pop(key, None)
 
-    SECRETS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    lines = [f"{k} = {json.dumps(v)}" for k, v in sorted(secrets_map.items())]
-    SECRETS_FILE.write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
+    content = "\n".join(f"{k} = {json.dumps(v)}" for k, v in sorted(secrets_map.items()))
+    if content:
+        content += "\n"
+
+    for candidate in SECRETS_CANDIDATES:
+        try:
+            candidate.parent.mkdir(parents=True, exist_ok=True)
+            candidate.write_text(content, encoding="utf-8")
+            return "cloud_home" if candidate != SECRETS_FILE else "local"
+        except OSError:
+            continue
+
+    return "session"
 
 
 def _get_secret_or_env(key: str, default: str = "") -> str:
-    """Read a secret from local secrets.toml, Streamlit Secrets, env var, or default."""
-    if SECRETS_FILE.exists():
-        local_secrets = _load_local_secrets()
-        if key in local_secrets and local_secrets[key]:
-            return local_secrets[key]
+    """Read a secret from session state, local secrets files, Streamlit Secrets, or env var."""
+    if st.session_state.get(f"removed_secret_{key}", False):
         return os.environ.get(key, default)
+
+    session_val = st.session_state.get(f"session_secret_{key}", "")
+    if session_val:
+        return str(session_val)
+
+    local_secrets = _load_local_secrets()
+    if key in local_secrets and local_secrets[key]:
+        return local_secrets[key]
+
+    if SECRETS_FILE.exists():
+        return os.environ.get(key, default)
+
     try:
         if key in st.secrets:
             return str(st.secrets[key])
     except Exception:
         pass
     return os.environ.get(key, default)
+
+
+def _write_dashboard_code(app_path: Path, code_text: str) -> bool:
+    """Write updated code to disk; return False cleanly if mounted read-only on Cloud."""
+    try:
+        app_path.write_text(code_text, encoding="utf-8")
+        return True
+    except OSError:
+        return False
 
 
 def _strip_code_fences(raw_text: str) -> str:
@@ -605,8 +652,13 @@ def render_code_editor_page() -> None:
                             st.session_state["editor_code"] = new_code
                             if auto_apply:
                                 st.session_state["previous_saved_code"] = disk_code
-                                app_path.write_text(new_code, encoding="utf-8")
-                                st.success("AI code generated, saved, and applied!")
+                                if _write_dashboard_code(app_path, new_code):
+                                    st.success("AI code generated, saved, and applied!")
+                                else:
+                                    st.warning(
+                                        "AI generated the code below, but Streamlit Cloud repo files are read-only. "
+                                        "Use Download .py or apply locally."
+                                    )
                             else:
                                 st.success("AI updated the code below! Review it and click Save & Apply Changes.")
                             st.rerun()
@@ -627,9 +679,14 @@ def render_code_editor_page() -> None:
                 st.error(f"Syntax error on line {err.lineno}: {err.msg}")
             else:
                 st.session_state["previous_saved_code"] = disk_code
-                app_path.write_text(edited_code, encoding="utf-8")
-                st.success("Saved! Updating dashboard...")
-                st.rerun()
+                if _write_dashboard_code(app_path, edited_code):
+                    st.success("Saved! Updating dashboard...")
+                    st.rerun()
+                else:
+                    st.warning(
+                        "Streamlit Cloud mounts the repository as read-only, so direct file overwrite is blocked on Cloud. "
+                        "Click 'Download .py' or edit locally so auto-sync pushes to GitHub."
+                    )
     with b2:
         if st.button("Reload from Disk", width="stretch"):
             st.session_state["editor_code"] = disk_code
@@ -637,10 +694,12 @@ def render_code_editor_page() -> None:
     with b3:
         prev_code = st.session_state.get("previous_saved_code")
         if st.button("Undo Last Save", disabled=prev_code is None, width="stretch"):
-            app_path.write_text(prev_code, encoding="utf-8")
-            st.session_state["editor_code"] = prev_code
-            st.session_state["previous_saved_code"] = None
-            st.rerun()
+            if _write_dashboard_code(app_path, prev_code):
+                st.session_state["editor_code"] = prev_code
+                st.session_state["previous_saved_code"] = None
+                st.rerun()
+            else:
+                st.warning("Cannot overwrite read-only repository file on Streamlit Cloud.")
     with b4:
         st.download_button(
             "Download .py",
