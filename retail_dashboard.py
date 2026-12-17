@@ -385,9 +385,11 @@ def _save_secret_key(key: str, value: str) -> None:
 
 def _get_secret_or_env(key: str, default: str = "") -> str:
     """Read a secret from local secrets.toml, Streamlit Secrets, env var, or default."""
-    local_secrets = _load_local_secrets()
-    if key in local_secrets and local_secrets[key]:
-        return local_secrets[key]
+    if SECRETS_FILE.exists():
+        local_secrets = _load_local_secrets()
+        if key in local_secrets and local_secrets[key]:
+            return local_secrets[key]
+        return os.environ.get(key, default)
     try:
         if key in st.secrets:
             return str(st.secrets[key])
