@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import re
 import tempfile
+import time
 import tomllib
 import urllib.error
 import urllib.request
@@ -453,6 +454,15 @@ def _strip_code_fences(raw_text: str) -> str:
     return raw_text.strip()
 
 
+class APIStatusError(RuntimeError):
+    """HTTP error raised by an AI provider with its numeric status code."""
+
+    def __init__(self, status_code: int, detail: str) -> None:
+        self.status_code = status_code
+        self.detail = detail
+        super().__init__(f"HTTP {status_code}: {detail}")
+
+
 def _post_json(url: str, headers: dict[str, str], payload: dict) -> dict:
     """Send a JSON POST request using Python standard library urllib."""
     req = urllib.request.Request(
@@ -466,28 +476,17 @@ def _post_json(url: str, headers: dict[str, str], payload: dict) -> dict:
             return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as err:
         detail = err.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"HTTP {err.code}: {detail[:300]}") from err
+        raise APIStatusError(err.code, detail[:300]) from err
 
 
-def _call_ai_code_assistant(
+def _invoke_single_model(
     provider: str,
     model: str,
     api_key: str,
-    current_code: str,
-    instruction: str,
+    system_prompt: str,
+    user_prompt: str,
 ) -> str:
-    """Call Gemini, ChatGPT (OpenAI), or Claude (Anthropic) to update retail_dashboard.py."""
-    system_prompt = (
-        "You are an expert Python & Streamlit developer. Update the provided single-file "
-        "Streamlit dashboard script according to the user's request. Keep existing features, "
-        "password protection, and responsive layout intact unless asked to change them. "
-        "Return ONLY the complete valid Python code without explanations."
-    )
-    user_prompt = (
-        f"Requested change:\n{instruction}\n\n"
-        f"Current retail_dashboard.py:\n```python\n{current_code}\n```"
-    )
-
+    """Send a single completion request to the specified provider and model."""
     if provider == "Gemini (Google)":
         url = (
             f"https://generativelanguage.googleapis.com/v1beta/models/"
@@ -502,8 +501,8 @@ def _call_ai_code_assistant(
                 "generationConfig": {"temperature": 0.2},
             },
         )
-        text = data["candidates"][0]["content"]["parts"][0]["text"]
-    elif provider == "ChatGPT (OpenAI)":
+        return data["candidates"][0]["content"]["parts"][0]["text"]
+    if provider == "ChatGPT (OpenAI)":
         data = _post_json(
             "https://api.openai.com/v1/chat/completions",
             headers={"Authorization": f"Bearer {api_key}"},
@@ -516,8 +515,8 @@ def _call_ai_code_assistant(
                 ],
             },
         )
-        text = data["choices"][0]["message"]["content"]
-    elif provider == "Claude (Anthropic)":
+        return data["choices"][0]["message"]["content"]
+    if provider == "Claude (Anthropic)":
         data = _post_json(
             "https://api.anthropic.com/v1/messages",
             headers={"x-api-key": api_key, "anthropic-version": "2023-06-01"},
@@ -528,11 +527,57 @@ def _call_ai_code_assistant(
                 "messages": [{"role": "user", "content": user_prompt}],
             },
         )
-        text = data["content"][0]["text"]
-    else:
-        raise ValueError(f"Unsupported AI provider: {provider}")
+        return data["content"][0]["text"]
+    raise ValueError(f"Unsupported AI provider: {provider}")
 
-    return _strip_code_fences(text)
+
+def _call_ai_code_assistant(
+    provider: str,
+    model: str,
+    api_key: str,
+    current_code: str,
+    instruction: str,
+) -> tuple[str, str]:
+    """Call AI provider with automatic retry and fallback on HTTP 429/404."""
+    system_prompt = (
+        "You are an expert Python & Streamlit developer. Update the provided single-file "
+        "Streamlit dashboard script according to the user's request. Keep existing features, "
+        "password protection, and responsive layout intact unless asked to change them. "
+        "Return ONLY the complete valid Python code without explanations."
+    )
+    user_prompt = (
+        f"Requested change:\n{instruction}\n\n"
+        f"Current retail_dashboard.py:\n```python\n{current_code}\n```"
+    )
+
+    candidate_models = [model]
+    for fallback in AI_PROVIDERS[provider]["models"]:
+        if fallback not in candidate_models:
+            candidate_models.append(fallback)
+
+    last_err: Exception | None = None
+    for idx, candidate in enumerate(candidate_models):
+        attempts = 2 if idx == len(candidate_models) - 1 else 1
+        for attempt in range(attempts):
+            try:
+                raw = _invoke_single_model(provider, candidate, api_key, system_prompt, user_prompt)
+                return _strip_code_fences(raw), candidate
+            except APIStatusError as err:
+                last_err = err
+                if err.status_code == 429 and attempt == 0 and attempts > 1:
+                    time.sleep(2.0)
+                    continue
+                if err.status_code in (404, 429):
+                    break
+                raise
+
+    if isinstance(last_err, APIStatusError) and last_err.status_code == 429:
+        raise RuntimeError(
+            "Quota / rate limit reached (HTTP 429) on all models for this API key. "
+            "Check your Google AI Studio / provider billing & quota at aistudio.google.com/rate-limit, "
+            "wait 60 seconds, or switch to ChatGPT / Claude."
+        ) from last_err
+    raise last_err if last_err else RuntimeError("AI request failed.")
 
 
 def render_code_editor_page() -> None:
@@ -682,7 +727,7 @@ def render_code_editor_page() -> None:
                         st.session_state[change_flag] = False
                     with st.spinner(f"Asking {provider} ({model}) to update code..."):
                         try:
-                            new_code = _call_ai_code_assistant(
+                            new_code, used_model = _call_ai_code_assistant(
                                 provider=provider,
                                 model=model,
                                 api_key=active_key,
@@ -696,6 +741,8 @@ def render_code_editor_page() -> None:
                             st.error(f"AI request failed: {err}")
                         else:
                             st.session_state["editor_code"] = new_code
+                            if used_model != model:
+                                st.info(f"`{model}` hit quota/availability limits; automatically used `{used_model}`.")
                             if auto_apply:
                                 st.session_state["previous_saved_code"] = disk_code
                                 if _write_dashboard_code(app_path, new_code):
