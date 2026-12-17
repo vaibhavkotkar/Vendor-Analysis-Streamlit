@@ -5,16 +5,68 @@ import plotly.graph_objects as go
 import streamlit as st
 
 # -----------------------------------------------------------------------------
-# 1. PAGE CONFIGURATION
+# 1. PAGE CONFIGURATION (Auto sidebar: expanded on laptop, collapsed on mobile)
 # -----------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Retails Sales Analytics Dashboard",
+    page_title="Retail Sales Analytics Dashboard",
     page_icon="📊",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="auto",
 )
 
 DATA_FILE = Path(__file__).resolve().parent / "simple_retail_data" / "retail_sales.csv"
+
+
+def apply_responsive_styles() -> None:
+    """Apply responsive CSS so metrics, charts, and tables auto-adjust on mobile and laptop."""
+    st.markdown(
+        """
+        <style>
+        .block-container {
+            padding-top: 1.25rem;
+            padding-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+            max-width: 100%;
+        }
+
+        /* Tablet & small laptop: wrap 4-column metric rows neatly into 2x2 */
+        @media (max-width: 1100px) {
+            div[data-testid="stHorizontalBlock"] {
+                flex-wrap: wrap !important;
+                gap: 0.75rem !important;
+            }
+            div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {
+                flex: 1 1 46% !important;
+                min-width: 240px !important;
+            }
+        }
+
+        /* Mobile phones: maximize width, compact padding, readable KPI font size */
+        @media (max-width: 768px) {
+            .block-container {
+                padding-top: 0.75rem;
+                padding-left: 0.75rem;
+                padding-right: 0.75rem;
+            }
+            h1 {
+                font-size: 1.45rem !important;
+            }
+            div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {
+                flex: 1 1 100% !important;
+                min-width: 100% !important;
+            }
+            div[data-testid="stMetricValue"] {
+                font-size: 1.25rem !important;
+            }
+            div[data-testid="stMetricLabel"] {
+                font-size: 0.82rem !important;
+            }
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
 
 
 # -----------------------------------------------------------------------------
@@ -40,11 +92,26 @@ def format_inr(value: float) -> str:
     return f"{sign}₹{amount:,.0f}"
 
 
-def style_chart(fig: go.Figure, title: str, height: int = 380) -> go.Figure:
+def style_pie_chart(fig: go.Figure, title: str) -> go.Figure:
+    """Configure Pie chart layout with bottom legend so it fits cleanly on mobile and laptop."""
+    fig.update_traces(
+        textposition="inside",
+        textinfo="percent+label",
+        insidetextorientation="radial",
+    )
     fig.update_layout(
-        title=title,
-        height=height,
-        margin=dict(l=14, r=14, t=46, b=20),
+        title=dict(text=title, x=0.0, font=dict(size=15)),
+        height=360,
+        margin=dict(l=8, r=8, t=46, b=44),
+        uniformtext_minsize=10,
+        uniformtext_mode="hide",
+        legend=dict(
+            orientation="h",
+            yanchor="top",
+            y=-0.05,
+            xanchor="center",
+            x=0.5,
+        ),
     )
     return fig
 
@@ -74,6 +141,7 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
     st.divider()
 
     # --- Pie Charts ---
+    plotly_config = {"responsive": True, "displayModeBar": False}
     chart_col1, chart_col2 = st.columns(2)
 
     with chart_col1:
@@ -88,9 +156,8 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
             values="Revenue_INR",
             color_discrete_sequence=["#2563EB", "#0D9488", "#F59E0B", "#7C3AED"],
         )
-        fig_cat.update_traces(textposition="inside", textinfo="percent+label")
-        style_chart(fig_cat, "Revenue Share by Category (Pie Chart)")
-        st.plotly_chart(fig_cat, width="stretch")
+        style_pie_chart(fig_cat, "Revenue Share by Category")
+        st.plotly_chart(fig_cat, width="stretch", config=plotly_config)
 
     with chart_col2:
         reg_df = (
@@ -105,9 +172,8 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
             hole=0.38,
             color_discrete_sequence=["#0F172A", "#2563EB", "#10B981", "#D97706"],
         )
-        fig_reg.update_traces(textposition="inside", textinfo="percent+label")
-        style_chart(fig_reg, "Revenue Share by Region (Pie Chart)")
-        st.plotly_chart(fig_reg, width="stretch")
+        style_pie_chart(fig_reg, "Revenue Share by Region")
+        st.plotly_chart(fig_reg, width="stretch", config=plotly_config)
 
     st.divider()
 
@@ -160,7 +226,7 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
             "Customer_Rating",
             "Order_Status",
         ]
-        st.caption(f"Showing {len(view_df):,} rows")
+        st.caption(f"Showing {len(view_df):,} rows (scroll horizontally on mobile)")
         st.dataframe(
             view_df[display_cols].style.format(
                 {
@@ -175,7 +241,7 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
             ),
             width="stretch",
             hide_index=True,
-            height=420,
+            height=400,
         )
 
     with tab_summary:
@@ -214,6 +280,7 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
 # 4. MAIN APP & DROPDOWN FILTERS
 # -----------------------------------------------------------------------------
 def main() -> None:
+    apply_responsive_styles()
     df = load_data()
 
     with st.sidebar:
@@ -251,8 +318,8 @@ def main() -> None:
 
     st.title("Retail Sales Analytics Dashboard")
     st.caption(
-        f"Pure Python Streamlit Dashboard | Dataset: simple_retail_data/retail_sales.csv | "
-        f"Showing {len(fdf):,} of {len(df):,} orders | Revenue: {format_inr(fdf['Revenue_INR'].sum())}"
+        f"Responsive Mobile & Laptop Dashboard | {len(fdf):,} of {len(df):,} orders | "
+        f"Revenue: {format_inr(fdf['Revenue_INR'].sum())} | Open top-left menu (>) for Dropdown Filters"
     )
 
     if show_code:
