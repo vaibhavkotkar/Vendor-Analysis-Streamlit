@@ -186,6 +186,32 @@ def render_dashboard(fdf: pd.DataFrame) -> None:
 
     st.divider()
 
+    # --- Bar Chart on Overview Page ---
+    prod_bar_df = (
+        fdf.groupby("Product", as_index=False)
+        .agg(Revenue_INR=("Revenue_INR", "sum"), Profit_INR=("Profit_INR", "sum"))
+        .sort_values("Revenue_INR", ascending=False)
+    )
+    fig_overview_bar = px.bar(
+        prod_bar_df,
+        x="Product",
+        y="Revenue_INR",
+        color="Profit_INR",
+        color_continuous_scale="Teal",
+        text_auto=".2s",
+    )
+    fig_overview_bar.update_layout(
+        title=dict(text="Revenue by Product (Bar Chart)", x=0.0, font=dict(size=15)),
+        height=390,
+        margin=dict(l=10, r=10, t=46, b=30),
+        xaxis_title="Product",
+        yaxis_title="Revenue (₹)",
+        coloraxis_colorbar=dict(title="Profit (₹)"),
+    )
+    st.plotly_chart(fig_overview_bar, width="stretch", config=plotly_config)
+
+    st.divider()
+
     # --- Table View ---
     st.subheader("Table View")
     tab_orders, tab_summary = st.tabs(["Detailed Orders Table", "Category & Supplier Summary Table"])
@@ -849,7 +875,7 @@ def main() -> None:
         f"Revenue: {format_inr(fdf['Revenue_INR'].sum())} | Open top-left menu (>) for Dropdown Filters"
     )
 
-    page_options = ["Overview (Metrics, Pie & Table)", "Bar Chart", "Live Code Editor"]
+    page_options = ["Overview (Metrics, Pie, Bar & Table)", "Bar Chart", "Live Code Editor"]
     page = st.segmented_control(
         "Select Page",
         page_options,
