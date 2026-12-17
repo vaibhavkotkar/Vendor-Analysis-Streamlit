@@ -1,6 +1,10 @@
 import hmac
+import json
 import os
 from pathlib import Path
+import re
+import urllib.error
+import urllib.request
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -334,18 +338,124 @@ def render_bar_chart_page(fdf: pd.DataFrame) -> None:
     )
 
 
-def _get_editor_password() -> str:
-    """Read editor password from Streamlit Secrets, environment variable, or default fallback."""
+AI_PROVIDERS = {
+    "Gemini (Google)": {
+        "env_key": "GEMINI_API_KEY",
+        "models": ["gemini-2.5-flash", "gemini-2.5-pro"],
+    },
+    "ChatGPT (OpenAI)": {
+        "env_key": "OPENAI_API_KEY",
+        "models": ["gpt-4o-mini", "gpt-4o"],
+    },
+    "Claude (Anthropic)": {
+        "env_key": "ANTHROPIC_API_KEY",
+        "models": ["claude-sonnet-4-20250514", "claude-3-5-haiku-latest"],
+    },
+}
+
+
+def _get_secret_or_env(key: str, default: str = "") -> str:
+    """Read a secret from Streamlit Secrets, environment variable, or fallback default."""
     try:
-        if "EDITOR_PASSWORD" in st.secrets:
-            return str(st.secrets["EDITOR_PASSWORD"])
+        if key in st.secrets:
+            return str(st.secrets[key])
     except Exception:
         pass
-    return os.environ.get("EDITOR_PASSWORD", "admin123")
+    return os.environ.get(key, default)
+
+
+def _strip_code_fences(raw_text: str) -> str:
+    """Remove optional ```python ... ``` markdown fences from an LLM response."""
+    match = re.search(r"```(?:python)?\s*\n(.*?)```", raw_text, flags=re.DOTALL)
+    if match:
+        return match.group(1).strip()
+    return raw_text.strip()
+
+
+def _post_json(url: str, headers: dict[str, str], payload: dict) -> dict:
+    """Send a JSON POST request using Python standard library urllib."""
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json", **headers},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as err:
+        detail = err.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"HTTP {err.code}: {detail[:300]}") from err
+
+
+def _call_ai_code_assistant(
+    provider: str,
+    model: str,
+    api_key: str,
+    current_code: str,
+    instruction: str,
+) -> str:
+    """Call Gemini, ChatGPT (OpenAI), or Claude (Anthropic) to update retail_dashboard.py."""
+    system_prompt = (
+        "You are an expert Python & Streamlit developer. Update the provided single-file "
+        "Streamlit dashboard script according to the user's request. Keep existing features, "
+        "password protection, and responsive layout intact unless asked to change them. "
+        "Return ONLY the complete valid Python code without explanations."
+    )
+    user_prompt = (
+        f"Requested change:\n{instruction}\n\n"
+        f"Current retail_dashboard.py:\n```python\n{current_code}\n```"
+    )
+
+    if provider == "Gemini (Google)":
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{model}:generateContent?key={api_key}"
+        )
+        data = _post_json(
+            url,
+            headers={},
+            payload={
+                "systemInstruction": {"parts": [{"text": system_prompt}]},
+                "contents": [{"parts": [{"text": user_prompt}]}],
+                "generationConfig": {"temperature": 0.2},
+            },
+        )
+        text = data["candidates"][0]["content"]["parts"][0]["text"]
+    elif provider == "ChatGPT (OpenAI)":
+        data = _post_json(
+            "https://api.openai.com/v1/chat/completions",
+            headers={"Authorization": f"Bearer {api_key}"},
+            payload={
+                "model": model,
+                "temperature": 0.2,
+                "messages": [
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+            },
+        )
+        text = data["choices"][0]["message"]["content"]
+    elif provider == "Claude (Anthropic)":
+        data = _post_json(
+            "https://api.anthropic.com/v1/messages",
+            headers={"x-api-key": api_key, "anthropic-version": "2023-06-01"},
+            payload={
+                "model": model,
+                "max_tokens": 8192,
+                "system": system_prompt,
+                "messages": [{"role": "user", "content": user_prompt}],
+            },
+        )
+        text = data["content"][0]["text"]
+    else:
+        raise ValueError(f"Unsupported AI provider: {provider}")
+
+    return _strip_code_fences(text)
 
 
 def render_code_editor_page() -> None:
-    """Render a password-protected Python code editor that saves and applies live changes."""
+    """Render a password-protected Python code editor with Gemini/ChatGPT/Claude AI assistant."""
     st.subheader("Live Python Code Editor")
 
     if not st.session_state.get("editor_unlocked", False):
@@ -354,7 +464,7 @@ def render_code_editor_page() -> None:
             entered_pw = st.text_input("Editor Password", type="password", placeholder="Enter password")
             submitted = st.form_submit_button("Unlock Editor", type="primary")
         if submitted:
-            if hmac.compare_digest(entered_pw, _get_editor_password()):
+            if hmac.compare_digest(entered_pw, _get_secret_or_env("EDITOR_PASSWORD", "admin123")):
                 st.session_state["editor_unlocked"] = True
                 st.rerun()
             else:
@@ -367,8 +477,8 @@ def render_code_editor_page() -> None:
     top_info, lock_col = st.columns([3, 1])
     with top_info:
         st.info(
-            "Edit the Python code below and click **Save & Apply Changes**. "
-            "Syntax is checked automatically before saving so the dashboard won't break on typos."
+            "Use the **AI Code Assistant** (Gemini, ChatGPT, or Claude) or edit Python directly below, "
+            "then click **Save & Apply Changes**."
         )
     with lock_col:
         if st.button("Lock Editor", width="stretch"):
@@ -377,6 +487,62 @@ def render_code_editor_page() -> None:
 
     if "editor_code" not in st.session_state:
         st.session_state["editor_code"] = disk_code
+
+    # --- AI Code Assistant (Gemini / ChatGPT / Claude) ---
+    with st.expander("AI Code Assistant (Gemini / ChatGPT / Claude)", expanded=True):
+        ai_c1, ai_c2, ai_c3 = st.columns([1.1, 1.1, 1.4])
+        with ai_c1:
+            provider = st.selectbox("AI Provider", list(AI_PROVIDERS.keys()))
+        cfg = AI_PROVIDERS[provider]
+        with ai_c2:
+            model = st.selectbox("Model", cfg["models"])
+        with ai_c3:
+            default_key = _get_secret_or_env(cfg["env_key"], "")
+            api_key = st.text_input(
+                f"{provider.split(' ')[0]} API Key",
+                value=default_key,
+                type="password",
+                placeholder=f"Paste {cfg['env_key']} or set in Streamlit Secrets",
+            )
+
+        ai_prompt = st.text_area(
+            "Describe what you want to change on the dashboard",
+            placeholder="e.g. Add a Monthly Revenue line chart below the pie charts, or change bar colors to teal",
+            height=80,
+        )
+        gen_c1, gen_c2 = st.columns([1.5, 1.0])
+        with gen_c1:
+            auto_apply = st.checkbox("Auto-save & apply immediately after AI generates valid code", value=False)
+        with gen_c2:
+            if st.button("Generate Code with AI", type="primary", width="stretch"):
+                if not api_key.strip():
+                    st.error(f"Please enter your {provider} API key (or set {cfg['env_key']} in Secrets).")
+                elif not ai_prompt.strip():
+                    st.warning("Please enter what change you want the AI to make.")
+                else:
+                    with st.spinner(f"Asking {provider} ({model}) to update code..."):
+                        try:
+                            new_code = _call_ai_code_assistant(
+                                provider=provider,
+                                model=model,
+                                api_key=api_key.strip(),
+                                current_code=st.session_state["editor_code"],
+                                instruction=ai_prompt.strip(),
+                            )
+                            compile(new_code, str(app_path), "exec")
+                        except SyntaxError as err:
+                            st.error(f"AI returned invalid Python syntax on line {err.lineno}: {err.msg}")
+                        except Exception as err:
+                            st.error(f"AI request failed: {err}")
+                        else:
+                            st.session_state["editor_code"] = new_code
+                            if auto_apply:
+                                st.session_state["previous_saved_code"] = disk_code
+                                app_path.write_text(new_code, encoding="utf-8")
+                                st.success("AI code generated, saved, and applied!")
+                            else:
+                                st.success("AI updated the code below! Review it and click Save & Apply Changes.")
+                            st.rerun()
 
     edited_code = st.text_area(
         "Edit retail_dashboard.py",
