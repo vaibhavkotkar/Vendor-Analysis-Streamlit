@@ -366,7 +366,7 @@ def _get_secret_or_env(key: str, default: str = "") -> str:
 
 def _strip_code_fences(raw_text: str) -> str:
     """Remove optional ```python ... ``` markdown fences from an LLM response."""
-    match = re.search(r"```(?:python)?\s*\n(.*?)```", raw_text, flags=re.DOTALL)
+    match = re.search(r"```(?:python)?\s*(.*?)```", raw_text, flags=re.DOTALL)
     if match:
         return match.group(1).strip()
     return raw_text.strip()
